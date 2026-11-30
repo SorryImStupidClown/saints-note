@@ -363,22 +363,26 @@
     </button>
     <header class="modal-head catalog-head">
       <div>
-        <p class="eyebrow">Каталог недвижимости</p>
-        <h2 id="prop-title">Выберите объект</h2>
+        <p class="eyebrow" id="prop-kicker">Шаг 1 из 3</p>
+        <h2 id="prop-title">Тип объекта</h2>
       </div>
-      <div class="catalog-controls">
-        <label class="search search-sm">
+      <div class="catalog-controls" id="prop-controls">
+        <label class="search search-sm" id="prop-search-wrap">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input type="search" id="prop-search" placeholder="Поиск: бункер, ночной клуб…" autocomplete="off" aria-label="Поиск по недвижимости">
         </label>
         <select id="prop-types" aria-label="Тип объекта"><option value="all">Все типы</option></select>
       </div>
     </header>
-    <div id="prop-list" class="prop-list"></div>
+    <div id="prop-step-type" class="prop-types-grid"></div>
+    <div id="prop-step-address" class="prop-list" hidden></div>
+    <div id="prop-step-upgrades" class="pick-list" hidden></div>
     <footer class="catalog-foot">
-      <div class="muted">Цены из GTA Wiki — их можно поправить в карточке</div>
+      <button type="button" class="btn btn-ghost btn-sm" id="prop-back" hidden>← Назад</button>
+      <span class="prop-hint" id="prop-hint"></span>
       <span class="spacer"></span>
       <button class="btn btn-ghost" data-action="add-property">Свой объект</button>
+      <button type="button" class="btn btn-primary" id="prop-add" hidden>Добавить</button>
     </footer>
   </div>
 </div>

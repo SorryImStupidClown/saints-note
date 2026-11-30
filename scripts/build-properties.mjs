@@ -69,7 +69,10 @@ function rowsOf(table) {
       }
     }
     if (current !== null) cells.push(current);
-    return cells.map(strip).filter((c) => c && !/^(\d+px|thumb|center)/.test(c));
+    const arr = cells.map(strip).filter((c) => c && !/^(\d+px|thumb|center)/.test(c));
+    const file = (r.match(/\[\[File:([^|\]]+)/) || [])[1] || '';
+    arr.image = file.trim();
+    return arr;
   }).filter((cells) => cells.length);
 }
 
@@ -91,6 +94,7 @@ const REJECT = /(option|customization|interior|lighting|style|scheme|mural|floor
 
 const properties = [];
 const upgrades = {};
+const images = {};
 const report = [];
 const perPageCount = {};
 
@@ -111,6 +115,7 @@ function add(name, type, price, extra = {}) {
   };
   if (properties.some((x) => x.id === p.id)) return false;
   properties.push(p);
+  if (extra.image) images[p.id] = extra.image;
   return true;
 }
 
@@ -129,7 +134,7 @@ for (const [page, type] of Object.entries(TYPE_BY_PAGE)) {
     for (const cells of rowsOf(table)) {
       const priceCell = cells.find((c) => /\$\s*[\d,]{3,}/.test(c));
       if (!priceCell) continue;
-      if (add(cells[0], type, money(priceCell), { page })) added++;
+      if (add(cells[0], type, money(priceCell), { page, image: cells.image })) added++;
     }
   }
   perPageCount[page] = added;
@@ -179,7 +184,7 @@ for (const [page, text] of Object.entries(texts)) {
     : /house|mansion|villa/i.test(style) ? 'Дом'
     : TYPE_BY_PAGE[page] || 'Дом';
   const title = field('name').replace(/^\d+px\s*/i, '') || page;
-  add(title || page, type, price, { page, capacity });
+  add(title || page, type, price, { page, capacity, image: field('image') });
   report.push(`${page} (infobox) → ${type}`);
 }
 
@@ -189,6 +194,10 @@ for (const p of properties) if (!p.capacity && CAP[p.type]) p.capacity = CAP[p.t
 
 properties.sort((a, b) => a.type.localeCompare(b.type, 'ru') || a.name.localeCompare(b.name, 'ru'));
 await fs.writeFile('data/properties.json', JSON.stringify({ properties, upgrades }, null, 1));
+await fs.writeFile('data/property-images.json', JSON.stringify(images, null, 1));
+
+const withImg = properties.filter((p) => images[p.id]).length;
+console.log('images', withImg, '/', properties.length);
 
 const byType = {};
 for (const p of properties) byType[p.type] = (byType[p.type] || 0) + 1;

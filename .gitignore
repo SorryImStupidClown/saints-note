@@ -10,6 +10,7 @@ data/image-urls.json
 data/download-report.json
 data/properties-wikitext.json
 data/properties-redirects.json
+data/property-image-urls.json
 
 # системное
 Thumbs.db

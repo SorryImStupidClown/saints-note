@@ -13,8 +13,12 @@
   const UPG = window.GTA_UPGRADES || {};
   const LARGE = window.GTA_LARGE || {};
   const GROUPS = window.GTA_GROUPS || {};
+  const TYPE_IMAGES = window.GTA_TYPE_IMAGES || {};
   const CAT_BY_ID = new Map(CATALOG.map((c) => [c.id, c]));
   const STORAGE_KEY = 'gta-garage-v2';
+
+  const UPG_ALIAS = { 'Автосалон': 'Автомастерская', 'Пентхаус': 'Апартаменты', 'Фабрика': 'Склад' };
+  const presetFor = (type) => UPG[type] || UPG[UPG_ALIAS[type]] || [];
 
   const CLASS_COLORS = {
     'Open Wheel': '#ef233c', Super: '#ff4fa3', Sports: '#d946ef', 'Sports Classics': '#ffb703',
@@ -89,7 +93,9 @@
       price: Math.max(0, Number(p?.price) || 0),
       priceMax: Math.max(0, Number(p?.priceMax) || 0),
       owned: p?.owned !== false,
-      upgrades: normalizeUpgrades(p?.upgrades),
+      upgrades: Array.isArray(p?.upgrades)
+        ? normalizeUpgrades(p.upgrades)
+        : presetFor(String(p?.type || '')).map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: false })),
     }));
     const ids = new Set(properties.map((p) => p.id));
     const vehicles = (Array.isArray(raw?.vehicles) ? raw.vehicles : []).map((v, i) => {
@@ -160,6 +166,7 @@
   const vehicleById = (id) => state.vehicles.find((v) => v.id === id) || null;
   const usedIn = (propertyId) => state.vehicles.filter((v) => (v.propertyId || null) === propertyId).length;
   const vehicleImage = (v) => v.image || CAT_BY_ID.get(v.catalogId)?.i || '';
+  const propertyImage = (p) => p.image || TYPE_IMAGES[p.type] || '';
   const propertyName = (v) => propertyById(v.propertyId)?.name || 'Без гаража';
   const groupOf = (v) => v.group || CAT_BY_ID.get(v.catalogId)?.g || 'car';
   const preferredProperty = () => (ui.propertyId !== 'all' && ui.propertyId !== UNASSIGNED ? ui.propertyId : state.properties[0]?.id || '');
@@ -284,8 +291,8 @@
       const full = cap > 0 && used >= cap;
       html += `
         <div class="property-card has-edit ${ui.propertyId === p.id ? 'is-active' : ''}" data-property="${esc(p.id)}" role="button" tabindex="0">
-          ${p.image
-            ? `<img class="property-thumb" src="${esc(p.image)}" alt="" loading="lazy">`
+          ${propertyImage(p)
+            ? `<img class="property-thumb" src="${esc(propertyImage(p))}" alt="" loading="lazy">`
             : `<div class="property-thumb is-empty" aria-hidden="true">${propertyIcon(p.type)}</div>`}
           <div class="property-main">
             <span class="property-name">${esc(p.name)}</span>
@@ -502,8 +509,10 @@
       const bought = (p.upgrades || []).filter((u) => u.bought);
       const upSum = upgradesSum(p.upgrades);
       const total = propertyValue(p);
+      const img = propertyImage(p);
       return `
         <article class="realty-card ${p.owned ? 'is-owned' : ''} ${p.owned ? '' : 'is-off'}" data-realty="${esc(p.id)}">
+          ${img ? `<div class="realty-thumb"><img src="${esc(img)}" alt="${esc(p.name)}" loading="lazy"></div>` : ''}
           <header class="realty-head">
             <span class="realty-type">${esc(p.type)}</span>
             <button class="icon-btn" data-edit-property="${esc(p.id)}" aria-label="Изменить">
@@ -617,9 +626,6 @@
   }
 
   /* ---------------- upgrades editor ---------------- */
-
-  const UPG_ALIAS = { 'Автосалон': 'Автомастерская', 'Пентхаус': 'Апартаменты', 'Фабрика': 'Склад' };
-  const presetFor = (type) => UPG[type] || UPG[UPG_ALIAS[type]] || [];
 
   function upgradesFor(kind, id) {
     if (kind === 'property') {
@@ -777,52 +783,113 @@
     updateCatalogSelection();
   }
 
-  /* ---------------- property picker ---------------- */
+  /* ---------------- property wizard: тип → адрес → улучшения ---------------- */
+
+  const pick = { step: 1, type: '', propId: null, q: '', upgrades: [] };
 
   function openPropertyPicker() {
-    ui.pickQ = '';
-    ui.pickType = 'all';
+    pick.step = 1;
+    pick.type = '';
+    pick.propId = null;
+    pick.q = '';
+    pick.upgrades = [];
     $('#prop-search').value = '';
-    renderPropertyPicker();
+    renderPropWizard();
     openModal('modal-propcatalog');
-    setTimeout(() => $('#prop-search').focus({ preventScroll: true }), 80);
   }
 
-  function renderPropertyPicker() {
-    const q = ui.pickQ.toLowerCase().trim();
-    let list = PROPS.slice();
-    if (ui.pickType !== 'all') list = list.filter((p) => p.type === ui.pickType);
-    if (q) list = list.filter((p) => (p.name + ' ' + p.type + ' ' + (p.location || '')).toLowerCase().includes(q));
-    list.sort((a, b) => a.type.localeCompare(b.type, 'ru') || a.name.localeCompare(b.name, 'ru'));
-
-    $('#prop-types').innerHTML = '<option value="all">Все типы</option>' +
-      [...new Set(PROPS.map((p) => p.type))].sort((a, b) => a.localeCompare(b, 'ru'))
-        .map((t) => `<option value="${esc(t)}" ${ui.pickType === t ? 'selected' : ''}>${esc(t)}</option>`).join('');
-
-    const owned = new Set(state.properties.map((p) => p.id));
-    $('#prop-list').innerHTML = list.slice(0, 200).map((p) => `
-      <button type="button" class="prop-row ${owned.has(p.id) ? 'is-owned' : ''}" data-add-prop="${esc(p.id)}">
-        <span class="prop-row-main">
-          <b>${esc(p.name)}</b>
-          <small>${esc(p.type)}${p.capacity ? ' · ' + p.capacity + ' мест' : ''}</small>
-        </span>
-        <span class="prop-row-price">${p.price ? fmtMoney(p.price) : '—'}</span>
-      </button>`).join('') || '<p class="print-empty">Ничего не найдено</p>';
+  function typeCounts() {
+    const counts = new Map();
+    for (const p of PROPS) counts.set(p.type, (counts.get(p.type) || 0) + 1);
+    return [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], 'ru'));
   }
 
-  function addPropertyFromCatalog(id) {
-    const p = PROPS.find((x) => x.id === id);
+  function renderPropWizard() {
+    const step = pick.step;
+    $('#prop-kicker').textContent = `Шаг ${step} из 3`;
+    $('#prop-step-type').hidden = step !== 1;
+    $('#prop-step-address').hidden = step !== 2;
+    $('#prop-step-upgrades').hidden = step !== 3;
+    $('#prop-controls').hidden = step !== 2;
+    $('#prop-back').hidden = step === 1;
+    $('#prop-add').hidden = step !== 3;
+
+    if (step === 1) {
+      $('#prop-title').textContent = 'Тип объекта';
+      $('#prop-step-type').innerHTML = typeCounts().map(([type, n]) => `
+        <button type="button" class="prop-type-chip" data-pick-type="${esc(type)}">
+          <span class="pt-name">${esc(type)}</span>
+          <span class="pt-count">${n} ${plural(n, 'объект', 'объекта', 'объектов')}</span>
+        </button>`).join('');
+      $('#prop-hint').textContent = 'Выберите тип — например, «Байк-клуб»';
+      return;
+    }
+
+    if (step === 2) {
+      const q = pick.q.toLowerCase().trim();
+      let list = PROPS.filter((p) => p.type === pick.type);
+      if (q) list = list.filter((p) => (p.name + ' ' + (p.location || '')).toLowerCase().includes(q));
+      list.sort((a, b) => (a.price || 0) - (b.price || 0) || a.name.localeCompare(b.name, 'ru'));
+      $('#prop-title').textContent = pick.type;
+      $('#prop-types').innerHTML = typeCounts()
+        .map(([t]) => `<option value="${esc(t)}" ${t === pick.type ? 'selected' : ''}>${esc(t)}</option>`).join('');
+      $('#prop-types').value = pick.type;
+      $('#prop-step-address').innerHTML = list.map((p) => {
+        const owned = state.properties.some((x) => x.name.toLowerCase() === p.name.toLowerCase());
+        return `<button type="button" class="prop-row ${owned ? 'is-owned' : ''}" data-add-prop="${esc(p.id)}">
+          ${p.image ? `<img class="prop-row-img" src="${esc(p.image)}" alt="" loading="lazy">` : ''}
+          <span class="prop-row-main">
+            <b>${esc(p.name)}</b>
+            <small>${esc(p.type)}${p.capacity ? ' · ' + p.capacity + ' мест' : ''}${owned ? ' · уже добавлен' : ''}</small>
+          </span>
+          <span class="prop-row-price">${p.price ? fmtMoney(p.price) : '—'}</span>
+        </button>`;
+      }).join('') || '<p class="print-empty">Ничего не найдено</p>';
+      $('#prop-hint').textContent = `${list.length} ${plural(list.length, 'адрес', 'адреса', 'адресов')} · цены из GTA Wiki`;
+      return;
+    }
+
+    const p = PROPS.find((x) => x.id === pick.propId);
+    if (!p) { pick.step = 1; renderPropWizard(); return; }
+    if (!pick.upgrades.length) {
+      pick.upgrades = presetFor(p.type).map((u) => ({ name: u.name, price: u.price, bought: false }));
+    }
+    $('#prop-title').textContent = p.name;
+    $('#prop-kicker').textContent = `${p.type} · ${p.price ? fmtMoney(p.price) : 'цена не указана'}`;
+    $('#prop-step-upgrades').innerHTML = pick.upgrades.map((u, i) => `
+      <label class="pick-row ${u.bought ? 'is-on' : ''}">
+        <input type="checkbox" data-pick-up="${i}" ${u.bought ? 'checked' : ''}>
+        <span class="pick-name">${esc(u.name)}</span>
+        <span class="pick-price">${u.price ? fmtMoney(u.price) : '—'}</span>
+      </label>`).join('') || '<p class="print-empty">У этого типа нет готовых улучшений — их можно добавить потом в карточке.</p>';
+    $('#prop-add').textContent = 'Добавить объект';
+    updatePickTotal();
+  }
+
+  function updatePickTotal() {
+    const p = PROPS.find((x) => x.id === pick.propId);
+    const bought = pick.upgrades.filter((u) => u.bought);
+    const sum = bought.reduce((s, u) => s + (Number(u.price) || 0), 0);
+    const total = (p?.price || 0) + sum;
+    $('#prop-hint').textContent = bought.length
+      ? `Улучшений: ${bought.length} на ${fmtCompact(sum)} · итого ${fmtCompact(total)}`
+      : `Улучшения не выбраны · итого ${fmtCompact(p?.price || 0)}`;
+  }
+
+  function addPickedProperty() {
+    const p = PROPS.find((x) => x.id === pick.propId);
     if (!p) return;
     if (state.properties.some((x) => x.id === p.id)) { toast('Этот объект уже добавлен', { type: 'warn' }); return; }
+    const upgrades = pick.upgrades.map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: Boolean(u.bought) }));
+    const probe = { price: p.price || 0, owned: true, upgrades };
     state.properties.push({
       id: p.id, name: p.name, type: p.type, location: p.location || '', capacity: p.capacity || 0,
-      image: '', note: '', price: p.price || 0, priceMax: p.priceMax || 0, owned: true,
-      upgrades: presetFor(p.type).map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: false })),
+      image: p.image || '', note: '', price: p.price || 0, priceMax: p.priceMax || 0, owned: true, upgrades,
     });
     saveState();
     renderAll();
     closeModal($('#modal-propcatalog'));
-    toast(`${p.name} добавлен${(UPG[p.type] || []).length ? ' · улучшения в комплекте' : ''}`, { type: 'ok' });
+    toast(`${p.name} → ${fmtCompact(propertyValue(probe))}${upgrades.some((u) => u.bought) ? ' (с улучшениями)' : ''}`, { type: 'ok' });
   }
 
   /* ---------------- vehicle form ---------------- */
@@ -1259,8 +1326,24 @@
       const upDel = event.target.closest('[data-up-del]');
       if (upDel) { upDel.closest('.upgrade-row').remove(); updateUpgradeTotal(); return; }
 
+      const pickType = event.target.closest('[data-pick-type]');
+      if (pickType) {
+        pick.type = pickType.dataset.pickType;
+        pick.step = 2;
+        pick.q = '';
+        $('#prop-search').value = '';
+        renderPropWizard();
+        return;
+      }
+
       const addProp = event.target.closest('[data-add-prop]');
-      if (addProp) { addPropertyFromCatalog(addProp.dataset.addProp); return; }
+      if (addProp) {
+        pick.propId = addProp.dataset.addProp;
+        pick.step = 3;
+        pick.upgrades = [];
+        renderPropWizard();
+        return;
+      }
 
       const propertyEl = event.target.closest('[data-property]');
       if (propertyEl) { ui.propertyId = propertyEl.dataset.property; renderSidebar(); renderVehicles(); renderCollectionHeader(); return; }
@@ -1297,7 +1380,14 @@
         toast(`Перемещено: ${propertyName(v)}`, { type: 'ok', duration: 2000 });
         return;
       }
-      if (event.target.id === 'prop-types') { ui.pickType = event.target.value; renderPropertyPicker(); }
+      if (event.target.id === 'prop-types') { pick.type = event.target.value; pick.step = 2; renderPropWizard(); return; }
+      if (event.target.matches('[data-pick-up]')) {
+        const i = Number(event.target.dataset.pickUp);
+        if (pick.upgrades[i]) pick.upgrades[i].bought = event.target.checked;
+        event.target.closest('.pick-row')?.classList.toggle('is-on', event.target.checked);
+        updatePickTotal();
+        return;
+      }
     });
 
     document.addEventListener('input', (event) => {
@@ -1370,7 +1460,13 @@
     $('#catalog-more-btn').addEventListener('click', () => { ui.catalogLimit += 60; renderCatalog(); });
     $('#catalog-add').addEventListener('click', addFromCatalog);
 
-    $('#prop-search').addEventListener('input', (event) => { ui.pickQ = event.target.value; renderPropertyPicker(); });
+    $('#prop-search').addEventListener('input', (event) => { pick.q = event.target.value; renderPropWizard(); });
+    $('#prop-back').addEventListener('click', () => {
+      if (pick.step === 3) { pick.step = 2; pick.upgrades = []; pick.propId = null; }
+      else if (pick.step === 2) { pick.step = 1; pick.type = ''; }
+      renderPropWizard();
+    });
+    $('#prop-add').addEventListener('click', addPickedProperty);
 
     $('#upgrades-add').addEventListener('click', () => {
       const rows = readUpgradeRows();

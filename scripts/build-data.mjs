@@ -31,6 +31,13 @@ const GROUPS = {
   realty: { id: 'realty', title: 'Недвижимость', kicker: 'Объекты и улучшения', icon: 'realty' },
 };
 
+// фото объектов + картинка-заглушка по типу (для своих объектов без адреса)
+const catalogProps = properties.properties.map((p) => ({ ...p, image: `assets/props/${p.id}.webp` }));
+const typeImages = {};
+for (const p of [...catalogProps].sort((a, b) => (b.price || 0) - (a.price || 0))) {
+  if (!typeImages[p.type]) typeImages[p.type] = p.image;
+}
+
 /* ------------------------------------------------------------------ */
 /*  Демонстрационная коллекция (кнопка «сбросить к демо»)              */
 /* ------------------------------------------------------------------ */
@@ -129,7 +136,8 @@ const out = [
   '/* Сгенерировано scripts/build-data.mjs. Каталог: GTA Wiki (gta.wiki). */',
   `window.GTA_GROUPS = ${JSON.stringify(GROUPS)};`,
   `window.GTA_CATALOG = ${JSON.stringify(slim)};`,
-  `window.GTA_PROPERTIES = ${JSON.stringify(properties.properties)};`,
+  `window.GTA_PROPERTIES = ${JSON.stringify(catalogProps)};`,
+  `window.GTA_TYPE_IMAGES = ${JSON.stringify(typeImages)};`,
   `window.GTA_UPGRADES = ${JSON.stringify(properties.upgrades)};`,
   `window.GTA_LARGE = ${JSON.stringify(large)};`,
   `window.GTA_DEMO = ${JSON.stringify({ properties: demoProperties, vehicles: demoVehicles })};`,
