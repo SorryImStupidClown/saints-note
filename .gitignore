@@ -1,0 +1,14 @@
+# временные файлы сборки каталога
+_probe/
+_tmp_images/
+_tmp_props/
+data/wikitext.json
+data/wikitext-vehicles.json
+data/vehicles.raw.json
+data/redirects.json
+data/image-urls.json
+data/download-report.json
+
+# системное
+Thumbs.db
+.DS_Store
