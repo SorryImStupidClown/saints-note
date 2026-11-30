@@ -18,7 +18,7 @@ async function api(params, tries = 4) {
 }
 
 const sections = JSON.parse(await fs.readFile('data/gallery.json', 'utf8'));
-const EXCLUDE = new Set(['Emergency', 'Industrial', 'Utility - Trailers', 'Trains', 'Boats', 'Helicopters', 'Planes']);
+const EXCLUDE = new Set(['Emergency', 'Industrial', 'Utility - Trailers', 'Trains']);
 const wanted = sections.filter((s) => !EXCLUDE.has(s.header));
 
 const entries = [];

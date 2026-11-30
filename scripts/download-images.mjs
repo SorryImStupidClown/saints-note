@@ -39,7 +39,16 @@ await fs.mkdir('_tmp_images', { recursive: true });
 
 let done = 0;
 let failed = [];
-const queue = catalog.filter((c) => c.image && urlByFile[c.image]);
+const already = async (id) => {
+  try { await fs.access(path.join('assets/vehicles', id + '.webp')); return true; } catch { return false; }
+};
+const queue = [];
+for (const c of catalog) {
+  if (!c.image || !urlByFile[c.image]) continue;
+  if (await already(c.id)) continue;
+  queue.push(c);
+}
+console.log('to download', queue.length);
 
 async function worker() {
   while (queue.length) {

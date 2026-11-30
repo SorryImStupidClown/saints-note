@@ -8,6 +8,7 @@
 <meta name="description" content="Saints Note — личная коллекция транспорта GTA Online: объекты, гаражи и машины с картинками из игры.">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/sections.css">
 </head>
 <body>
 <div class="ambient" aria-hidden="true"></div>
@@ -57,6 +58,8 @@
       <div class="hero-stats" id="stats"></div>
     </section>
 
+    <nav class="section-nav" id="section-nav" aria-label="Разделы коллекции"></nav>
+
     <section class="workspace">
       <aside class="sidebar">
         <div class="panel-head">
@@ -75,22 +78,29 @@
         <div class="collection-head">
           <div class="collection-title">
             <p class="eyebrow" id="collection-kicker">Все объекты</p>
-            <h2 id="collection-title">Автопарк <span id="collection-count" class="count-badge">0</span></h2>
+            <h2 id="collection-title">Автопарк <span id="collection-count" class="count-badge">0</span> <span id="collection-total" class="collection-total">—</span></h2>
           </div>
           <div class="toolbar">
             <label class="search">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
               <input type="search" id="search" placeholder="Поиск: Adder, Pegassi, номер…" autocomplete="off" aria-label="Поиск по коллекции">
             </label>
-            <select id="class-filter" aria-label="Фильтр по классу">
-              <option value="all">Все классы</option>
-            </select>
-            <select id="sort" aria-label="Сортировка">
-              <option value="added">Сначала новые</option>
-              <option value="name">По названию</option>
-              <option value="price-desc">Дороже</option>
-              <option value="price-asc">Дешевле</option>
-            </select>
+            <div id="collection-toolbar-vehicles" class="toolbar-group">
+              <select id="class-filter" aria-label="Фильтр по классу">
+                <option value="all">Все классы</option>
+              </select>
+              <select id="sort" aria-label="Сортировка">
+                <option value="added">Сначала новые</option>
+                <option value="name">По названию</option>
+                <option value="price-desc">Дороже</option>
+                <option value="price-asc">Дешевле</option>
+              </select>
+            </div>
+            <div id="collection-toolbar-realty" class="toolbar-group" hidden>
+              <select id="type-filter" aria-label="Тип объекта">
+                <option value="all">Все типы</option>
+              </select>
+            </div>
           </div>
         </div>
 
@@ -142,6 +152,7 @@
     <form id="vehicle-form" class="form" novalidate>
       <input type="hidden" name="id">
       <input type="hidden" name="catalogId">
+      <input type="hidden" name="group" id="form-group" value="car">
       <input type="hidden" name="image" id="form-image">
       <div class="form-media">
         <img id="form-preview" alt="" hidden>
@@ -174,7 +185,7 @@
           <span>Цена, $</span>
           <input name="price" type="number" min="0" step="1000" placeholder="1000000" inputmode="numeric">
         </label>
-        <label class="field">
+        <label class="field" id="form-property-row">
           <span>Объект</span>
           <select name="propertyId" id="form-property"></select>
         </label>
@@ -231,7 +242,7 @@
     </div>
     <footer class="catalog-foot">
       <div class="catalog-selected" id="catalog-selected">Машина не выбрана</div>
-      <label class="field field-inline">
+      <label class="field field-inline" id="catalog-property-row">
         <span>В гараж</span>
         <select id="catalog-property"></select>
       </label>
@@ -286,8 +297,16 @@
           <input name="capacity" type="number" min="0" max="200" step="1" value="10" inputmode="numeric">
         </label>
         <label class="field">
+          <span>Цена покупки, $</span>
+          <input name="price" type="number" min="0" step="1000" placeholder="1500000" inputmode="numeric">
+        </label>
+        <label class="field">
           <span>Заметка</span>
           <input name="note" placeholder="Три этажа по 20 мест" autocomplete="off">
+        </label>
+        <label class="field field-check">
+          <input name="owned" type="checkbox" checked>
+          <span>Куплено</span>
         </label>
       </div>
       <footer class="form-actions">
@@ -297,6 +316,59 @@
         <button type="submit" class="btn btn-primary">Сохранить</button>
       </footer>
     </form>
+  </div>
+</div>
+
+<div class="modal" id="modal-upgrades" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel form-panel" role="dialog" aria-modal="true" aria-labelledby="upgrades-title">
+    <button class="modal-close" data-close aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <header class="modal-head">
+      <p class="eyebrow" id="upgrades-kicker">Улучшения объекта</p>
+      <h2 id="upgrades-title">Объект</h2>
+      <p class="modal-sub" id="upgrades-summary"></p>
+    </header>
+    <div class="upgrades-head">
+      <span>Куплено</span><span>Название</span><span>Цена, $</span><span></span>
+    </div>
+    <div id="upgrades-list" class="upgrades-list"></div>
+    <footer class="upgrades-foot">
+      <button type="button" class="btn btn-ghost btn-sm" id="upgrades-add">+ Улучшение</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="upgrades-preset">Вернуть пресет</button>
+      <span class="spacer"></span>
+      <span class="upgrades-total">Итого: <b id="upgrades-total">—</b></span>
+      <button type="button" class="btn btn-primary" id="upgrades-save">Сохранить</button>
+    </footer>
+  </div>
+</div>
+
+<div class="modal" id="modal-propcatalog" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel catalog-panel" role="dialog" aria-modal="true" aria-labelledby="prop-title">
+    <button class="modal-close" data-close aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <header class="modal-head catalog-head">
+      <div>
+        <p class="eyebrow">Каталог недвижимости</p>
+        <h2 id="prop-title">Выберите объект</h2>
+      </div>
+      <div class="catalog-controls">
+        <label class="search search-sm">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="prop-search" placeholder="Поиск: бункер, ночной клуб…" autocomplete="off" aria-label="Поиск по недвижимости">
+        </label>
+        <select id="prop-types" aria-label="Тип объекта"><option value="all">Все типы</option></select>
+      </div>
+    </header>
+    <div id="prop-list" class="prop-list"></div>
+    <footer class="catalog-foot">
+      <div class="muted">Цены из GTA Wiki — их можно поправить в карточке</div>
+      <span class="spacer"></span>
+      <button class="btn btn-ghost" data-action="add-property">Свой объект</button>
+    </footer>
   </div>
 </div>
 
@@ -314,6 +386,7 @@
 
 <datalist id="classes"></datalist>
 <datalist id="manufacturers"></datalist>
+<datalist id="type-list"></datalist>
 <datalist id="property-types">
   <option value="Апартаменты"></option>
   <option value="Пентхаус"></option>

@@ -8,6 +8,8 @@ data/vehicles.raw.json
 data/redirects.json
 data/image-urls.json
 data/download-report.json
+data/properties-wikitext.json
+data/properties-redirects.json
 
 # системное
 Thumbs.db

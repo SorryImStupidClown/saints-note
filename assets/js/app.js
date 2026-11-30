@@ -1,5 +1,6 @@
 /* ============================================================
    Saints Note — GTA Online collection tracker
+   Разделы: машины · воздух · вода · крупный транспорт · недвижимость
    Vanilla JS, localStorage, no build step.
    ============================================================ */
 (() => {
@@ -8,38 +9,30 @@
   const CATALOG = window.GTA_CATALOG || [];
   const SEED = window.GTA_SEED || { properties: [], vehicles: [] };
   const DEMO = window.GTA_DEMO || null;
+  const PROPS = window.GTA_PROPERTIES || [];
+  const UPG = window.GTA_UPGRADES || {};
+  const LARGE = window.GTA_LARGE || {};
+  const GROUPS = window.GTA_GROUPS || {};
   const CAT_BY_ID = new Map(CATALOG.map((c) => [c.id, c]));
   const STORAGE_KEY = 'gta-garage-v2';
 
   const CLASS_COLORS = {
-    'Open Wheel': '#ef233c',
-    Super: '#ff4fa3',
-    Sports: '#d946ef',
-    'Sports Classics': '#ffb703',
-    Sedans: '#8ecae6',
-    Muscle: '#ff6b35',
-    Coupes: '#c77dff',
-    Compacts: '#ffd166',
-    SUVs: '#8b9dc3',
-    Motorcycles: '#f72585',
-    'Off-Road': '#e0a96d',
-    Vans: '#adb5bd',
-    Commercial: '#ff9f1c',
-    Utility: '#b5838d',
-    Cycles: '#9d8df1',
-    Military: '#8d99ae',
-    Service: '#457b9d',
+    'Open Wheel': '#ef233c', Super: '#ff4fa3', Sports: '#d946ef', 'Sports Classics': '#ffb703',
+    Sedans: '#8ecae6', Muscle: '#ff6b35', Coupes: '#c77dff', Compacts: '#ffd166', SUVs: '#8b9dc3',
+    Motorcycles: '#f72585', 'Off-Road': '#e0a96d', Vans: '#adb5bd', Commercial: '#ff9f1c',
+    Utility: '#b5838d', Cycles: '#9d8df1', Military: '#8d99ae', Service: '#457b9d',
+    Planes: '#4cc9f0', Helicopters: '#72efdd', Boats: '#48cae4',
   };
-
   const CLASS_ORDER = Object.keys(CLASS_COLORS);
   const UNASSIGNED = 'none';
+  const SECTION_ORDER = ['cars', 'air', 'water', 'large', 'realty'];
+  const GROUP_BY_SECTION = { cars: 'car', air: 'air', water: 'water', large: 'large' };
+  const groupMeta = (key) => GROUPS[key] || GROUPS[GROUP_BY_SECTION[key]] || { title: key, kicker: '' };
+  const totalText = (value) => (value ? fmtCompact(value) : '$0');
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
-
-  const esc = (value) =>
-    String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-
+  const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   const uid = (prefix) => `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`;
 
   const moneyFmt = new Intl.NumberFormat('ru-RU');
@@ -50,8 +43,8 @@
     if (n >= 1e6) return '$' + (n / 1e6).toFixed(1).replace('.', ',') + ' млн';
     return fmtMoney(n);
   };
-
   const classColor = (cls) => CLASS_COLORS[cls] || '#ff4fa3';
+  const money = (el) => Math.max(0, Number(String(el?.value ?? '').replace(/[^\d]/g, '')) || 0);
 
   const PROPERTY_ICONS = {
     'Дом': '<path d="M4 11 12 4l8 7v9H4z"/><path d="M9 20v-6h6v6"/>',
@@ -62,25 +55,20 @@
     'Офис': '<path d="M5 21V4h9v17M14 9h5v12M8 8h3M8 12h3M8 16h3"/>',
     'Аркада': '<rect x="3" y="8" width="18" height="10" rx="4"/><path d="M8 13h2M9 12v2M15 13h.01M17 15h.01"/>',
     'Агентство': '<path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="m9 12 2 2 4-4"/>',
+    'Ночной клуб': '<path d="M9 18V6l10-2v12"/><circle cx="6" cy="19" r="3"/><circle cx="16" cy="17" r="3"/>',
+    'Ангар': '<path d="M3 20h18M5 20V11l7-5 7 5v9"/><path d="M9 20v-5h6v5"/>',
   };
-
-  function propertyIcon(type) {
-    const path = PROPERTY_ICONS[type] || '<path d="M4 20V8l8-4 8 4v12z"/><path d="M9 20v-6h6v6"/>';
-    return `<svg viewBox="0 0 24 24" aria-hidden="true">${path}</svg>`;
-  }
+  const propertyIcon = (type) => `<svg viewBox="0 0 24 24" aria-hidden="true">${PROPERTY_ICONS[type] || '<path d="M4 20V8l8-4 8 4v12z"/><path d="M9 20v-6h6v6"/>'}</svg>`;
 
   /* ---------------- state ---------------- */
 
-  function demoState() {
-    const clone = (obj) => JSON.parse(JSON.stringify(obj));
-    const source = DEMO || SEED;
-    return { properties: clone(source.properties), vehicles: clone(source.vehicles) };
-  }
-
-  function initialState() {
-    const clone = (obj) => JSON.parse(JSON.stringify(obj));
-    return { properties: clone(SEED.properties), vehicles: clone(SEED.vehicles) };
-  }
+  const normalizeUpgrades = (list) => (Array.isArray(list) ? list : []).map((u) => ({
+    id: String(u?.id || uid('up')),
+    name: String(u?.name || 'Улучшение'),
+    price: Math.max(0, Number(u?.price) || 0),
+    priceMax: Math.max(0, Number(u?.priceMax) || 0),
+    bought: u?.bought !== false,
+  }));
 
   function normalizeState(raw) {
     const properties = (Array.isArray(raw?.properties) ? raw.properties : []).map((p, i) => ({
@@ -91,24 +79,37 @@
       capacity: Math.max(0, Math.min(500, Number(p?.capacity) || 0)),
       image: typeof p?.image === 'string' ? p.image : '',
       note: String(p?.note || ''),
+      price: Math.max(0, Number(p?.price) || 0),
+      priceMax: Math.max(0, Number(p?.priceMax) || 0),
+      owned: p?.owned !== false,
+      upgrades: normalizeUpgrades(p?.upgrades),
     }));
     const ids = new Set(properties.map((p) => p.id));
-    const vehicles = (Array.isArray(raw?.vehicles) ? raw.vehicles : []).map((v, i) => ({
-      id: String(v?.id || uid('v') + i),
-      catalogId: v?.catalogId ? String(v.catalogId) : null,
-      name: String(v?.name || 'Машина'),
-      manufacturer: String(v?.manufacturer || ''),
-      class: String(v?.class || ''),
-      price: Math.max(0, Number(v?.price) || 0),
-      image: typeof v?.image === 'string' ? v.image : '',
-      propertyId: ids.has(v?.propertyId) ? v.propertyId : null,
-      plate: String(v?.plate || ''),
-      color: typeof v?.color === 'string' ? v.color : '',
-      note: String(v?.note || ''),
-      addedAt: Number(v?.addedAt) || Date.now() - i * 1000,
-    }));
+    const vehicles = (Array.isArray(raw?.vehicles) ? raw.vehicles : []).map((v, i) => {
+      const cat = v?.catalogId ? CAT_BY_ID.get(String(v.catalogId)) : null;
+      return {
+        id: String(v?.id || uid('v') + i),
+        catalogId: v?.catalogId ? String(v.catalogId) : null,
+        name: String(v?.name || 'Машина'),
+        manufacturer: String(v?.manufacturer || ''),
+        class: String(v?.class || cat?.c || ''),
+        group: v?.group || cat?.g || 'car',
+        price: Math.max(0, Number(v?.price) || 0),
+        image: typeof v?.image === 'string' ? v.image : '',
+        propertyId: ids.has(v?.propertyId) ? v.propertyId : null,
+        plate: String(v?.plate || ''),
+        color: typeof v?.color === 'string' ? v.color : '',
+        note: String(v?.note || ''),
+        addedAt: Number(v?.addedAt) || Date.now() - i * 1000,
+        upgrades: normalizeUpgrades(v?.upgrades),
+      };
+    });
     return { properties, vehicles };
   }
+
+  const clone = (obj) => JSON.parse(JSON.stringify(obj));
+  const initialState = () => normalizeState({ properties: SEED.properties, vehicles: SEED.vehicles });
+  const demoState = () => normalizeState(clone(DEMO || SEED));
 
   function loadState() {
     try {
@@ -123,74 +124,116 @@
 
   let quotaWarned = false;
   function saveState() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch (err) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (err) {
       console.warn('Не удалось сохранить', err);
       if (!quotaWarned) {
         quotaWarned = true;
-        toast('Не хватает места в браузере для сохранения. Уменьшите фото или сделайте экспорт.', { type: 'warn', duration: 6000 });
+        toast('Не хватает места в браузере для сохранения. Сделайте экспорт.', { type: 'warn', duration: 6000 });
       }
     }
   }
 
   let state = loadState();
-
   let hadSavedState = false;
   try { hadSavedState = localStorage.getItem(STORAGE_KEY) !== null; } catch { /* приватный режим */ }
 
   const ui = {
-    q: '',
-    propertyId: 'all',
-    cls: 'all',
-    sort: 'added',
-    catalogQ: '',
-    catalogCls: 'all',
-    catalogLimit: 48,
-    selected: null,
+    section: 'cars', q: '', propertyId: 'all', cls: 'all', sort: 'added',
+    catalogQ: '', catalogCls: 'all', catalogLimit: 48, selected: null,
+    propQ: '', propType: 'all', pickQ: '', pickType: 'all',
   };
 
   let currentDetailId = null;
   let confirmCallback = null;
   let pendingImport = null;
+  let upgradeTarget = null; // { kind:'property'|'vehicle', id }
 
   const propertyById = (id) => state.properties.find((p) => p.id === id) || null;
   const vehicleById = (id) => state.vehicles.find((v) => v.id === id) || null;
   const usedIn = (propertyId) => state.vehicles.filter((v) => (v.propertyId || null) === propertyId).length;
   const vehicleImage = (v) => v.image || CAT_BY_ID.get(v.catalogId)?.i || '';
   const propertyName = (v) => propertyById(v.propertyId)?.name || 'Без гаража';
-  const preferredProperty = () =>
-    ui.propertyId !== 'all' && ui.propertyId !== UNASSIGNED ? ui.propertyId : state.properties[0]?.id || '';
+  const groupOf = (v) => v.group || CAT_BY_ID.get(v.catalogId)?.g || 'car';
+  const preferredProperty = () => (ui.propertyId !== 'all' && ui.propertyId !== UNASSIGNED ? ui.propertyId : state.properties[0]?.id || '');
+  const isRealty = () => ui.section === 'realty';
+  const allowsProperty = () => ui.section === 'cars';
+
+  /* ---------------- totals ---------------- */
+
+  const upgradesSum = (list, onlyBought = true) =>
+    (list || []).reduce((sum, u) => sum + (onlyBought && !u.bought ? 0 : Number(u.price) || 0), 0);
+  const vehiclesValue = (list) => list.reduce((sum, v) => sum + (Number(v.price) || 0), 0);
+  const vehiclesUpgrades = (list) => list.reduce((sum, v) => sum + upgradesSum(v.upgrades), 0);
+  const sectionVehicles = (section) => state.vehicles.filter((v) => groupOf(v) === GROUP_BY_SECTION[section]);
+
+  function propertyValue(p) {
+    if (!p.owned) return 0;
+    return (Number(p.price) || 0) + upgradesSum(p.upgrades);
+  }
+  const ownedProperties = () => state.properties.filter((p) => p.owned);
+
+  function totals() {
+    const per = {};
+    for (const key of ['car', 'air', 'water', 'large']) {
+      const list = state.vehicles.filter((v) => groupOf(v) === key);
+      per[key] = { count: list.length, value: vehiclesValue(list) + vehiclesUpgrades(list) };
+    }
+    per.realty = {
+      count: ownedProperties().length,
+      value: ownedProperties().reduce((s, p) => s + propertyValue(p), 0),
+    };
+    const all = Object.values(per).reduce((s, x) => s + x.value, 0);
+    return { per, all };
+  }
 
   /* ---------------- rendering ---------------- */
 
   function renderAll() {
-    renderClassOptions();
+    renderNav();
     renderStats();
-    renderProperties();
-    renderVehicles();
-    renderCollectionHeader();
+    renderSidebar();
+    renderClassOptions();
+    renderCollection();
+  }
+
+  function renderNav() {
+    $('#section-nav').innerHTML = SECTION_ORDER.map((key) => {
+      const g = groupMeta(key);
+      const t = totals().per[GROUP_BY_SECTION[key] || 'realty'];
+      const value = t.value;
+      return `
+        <button class="section-tab ${ui.section === key ? 'is-active' : ''}" data-section="${key}" type="button">
+          <span class="st-name">${esc(g.title)}</span>
+          <span class="st-meta">${t.count} · ${totalText(value)}</span>
+        </button>`;
+    }).join('');
+
+    const label = { cars: 'Машина', air: 'Самолёт', water: 'Катер', large: 'Крупный', realty: 'Объект' }[ui.section];
+    const addBtn = $('[data-action="add-vehicle"] span');
+    if (addBtn) addBtn.textContent = label;
   }
 
   function renderStats() {
-    const cars = state.vehicles.length;
-    const value = state.vehicles.reduce((sum, v) => sum + (Number(v.price) || 0), 0);
+    const t = totals();
+    const cars = sectionVehicles('cars');
     const capacity = state.properties.reduce((sum, p) => sum + (Number(p.capacity) || 0), 0);
-    const pct = capacity ? Math.min(100, Math.round((cars / capacity) * 100)) : 0;
-    const free = Math.max(0, capacity - cars);
+    const pct = capacity ? Math.min(100, Math.round((cars.length / capacity) * 100)) : 0;
+    const free = Math.max(0, capacity - cars.length);
+    const vehiclesCount = state.vehicles.length;
 
     $('#stats').innerHTML = `
       <div class="stat">
-        <span class="stat-value">${cars}</span>
-        <span class="stat-label">машин в коллекции</span>
+        <span class="stat-value">${vehiclesCount}</span>
+        <span class="stat-label">единиц транспорта</span>
+      </div>
+      <div class="stat stat-accent">
+        <span class="stat-value">${fmtCompact(t.all)}</span>
+        <span class="stat-label">потрачено всего</span>
       </div>
       <div class="stat">
-        <span class="stat-value">${fmtCompact(value)}</span>
-        <span class="stat-label">общая стоимость</span>
-      </div>
-      <div class="stat">
-        <span class="stat-value">${state.properties.length}</span>
-        <span class="stat-label">объектов</span>
+        <span class="stat-value">${t.per.realty.count}</span>
+        <span class="stat-label">объектов куплено</span>
       </div>
       <div class="stat">
         <span class="stat-value">${free}</span>
@@ -198,26 +241,28 @@
       </div>
       <div class="stat stat-wide">
         <div>
-          <span class="stat-value">${cars}<span class="muted" style="font-size:0.55em"> / ${capacity}</span></span>
+          <span class="stat-value">${cars.length}<span class="muted" style="font-size:0.55em"> / ${capacity}</span></span>
           <span class="stat-label">мест занято</span>
         </div>
         <div class="cap">
           <div class="cap-track"><div class="cap-fill ${pct >= 100 ? 'is-full' : ''}" style="width:${pct}%"></div></div>
-          <div class="cap-text">${free} свободно${cars > capacity && capacity ? ' · есть переполнение' : ''}</div>
+          <div class="cap-text">${free} свободно${cars.length > capacity && capacity ? ' · есть переполнение' : ''}</div>
         </div>
       </div>`;
   }
 
-  function renderProperties() {
+  function renderSidebar() {
+    const sidebar = $('.sidebar');
+    sidebar.hidden = !allowsProperty();
+    if (!allowsProperty()) return;
+
     const list = $('#property-list');
-    const total = state.vehicles.length;
-    const unassigned = state.vehicles.filter((v) => !propertyById(v.propertyId)).length;
+    const total = state.vehicles.filter((v) => groupOf(v) === 'car').length;
+    const unassigned = state.vehicles.filter((v) => groupOf(v) === 'car' && !propertyById(v.propertyId)).length;
 
     let html = `
       <div class="property-card property-all ${ui.propertyId === 'all' ? 'is-active' : ''}" data-property="all" role="button" tabindex="0">
-        <div class="property-thumb" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </div>
+        <div class="property-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
         <div class="property-main">
           <span class="property-name">Все объекты</span>
           <span class="property-meta">вся коллекция целиком</span>
@@ -238,9 +283,7 @@
           <div class="property-main">
             <span class="property-name">${esc(p.name)}</span>
             <span class="property-meta">${esc(p.type)}${p.location ? ' · ' + esc(p.location) : ''}${p.note ? ' · ' + esc(p.note) : ''}</span>
-            <div class="property-cap">
-              <div class="cap-track"><div class="cap-fill ${full ? 'is-full' : ''}" style="width:${pct}%"></div></div>
-            </div>
+            <div class="property-cap"><div class="cap-track"><div class="cap-fill ${full ? 'is-full' : ''}" style="width:${pct}%"></div></div></div>
           </div>
           <span class="property-count">${used}</span>
           <button class="property-edit" data-edit-property="${esc(p.id)}" aria-label="Изменить ${esc(p.name)}" title="Изменить объект">
@@ -265,20 +308,49 @@
     $('#property-count').textContent = state.properties.length ? `· ${state.properties.length}` : '';
   }
 
+  function renderClassOptions() {
+    const used = new Set(state.vehicles.map((v) => v.class).filter(Boolean));
+    const classes = [...new Set([...CLASS_ORDER.filter((c) => used.has(c)), ...used])];
+    if (ui.cls !== 'all' && !classes.includes(ui.cls)) ui.cls = 'all';
+    $('#class-filter').innerHTML = '<option value="all">Все классы</option>' +
+      classes.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+    $('#class-filter').value = ui.cls;
+
+    const allClasses = [...new Set(CATALOG.map((c) => c.c))].sort((a, b) => {
+      const ia = CLASS_ORDER.indexOf(a), ib = CLASS_ORDER.indexOf(b);
+      return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) || a.localeCompare(b, 'ru');
+    });
+    $('#catalog-class').innerHTML = '<option value="all">Все классы</option>' +
+      allClasses.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+    $('#catalog-class').value = ui.catalogCls;
+
+    $('#classes').innerHTML = allClasses.map((c) => `<option value="${esc(c)}"></option>`).join('');
+    const makers = [...new Set(CATALOG.map((c) => c.m).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ru'));
+    $('#manufacturers').innerHTML = makers.map((m) => `<option value="${esc(m)}"></option>`).join('');
+
+    const propTypes = [...new Set([...PROPS.map((p) => p.type), ...state.properties.map((p) => p.type)])].sort((a, b) => a.localeCompare(b, 'ru'));
+    $('#type-filter').innerHTML = '<option value="all">Все типы</option>' +
+      propTypes.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
+    $('#type-filter').value = ui.propType;
+    $('#type-list').innerHTML = propTypes.map((t) => `<option value="${esc(t)}"></option>`).join('');
+  }
+
+  /* ---------------- vehicles view ---------------- */
+
   function filteredVehicles() {
     const q = ui.q.toLowerCase().trim();
-    let list = state.vehicles.slice();
+    const group = GROUP_BY_SECTION[ui.section] || 'car';
+    let list = state.vehicles.filter((v) => groupOf(v) === group);
 
-    if (ui.propertyId === UNASSIGNED) list = list.filter((v) => !propertyById(v.propertyId));
-    else if (ui.propertyId !== 'all') list = list.filter((v) => v.propertyId === ui.propertyId);
-
-    if (ui.cls !== 'all') list = list.filter((v) => v.class === ui.cls);
-
-    if (q) {
-      list = list.filter((v) =>
-        [v.name, v.manufacturer, v.plate, v.class, v.note].some((field) => String(field || '').toLowerCase().includes(q)));
+    if (group === 'car') {
+      if (ui.propertyId === UNASSIGNED) list = list.filter((v) => !propertyById(v.propertyId));
+      else if (ui.propertyId !== 'all') list = list.filter((v) => v.propertyId === ui.propertyId);
     }
-
+    if (ui.cls !== 'all') list = list.filter((v) => v.class === ui.cls);
+    if (q) {
+      list = list.filter((v) => [v.name, v.manufacturer, v.plate, v.class, v.note]
+        .some((field) => String(field || '').toLowerCase().includes(q)));
+    }
     const sorters = {
       added: (a, b) => b.addedAt - a.addedAt,
       name: (a, b) => a.name.localeCompare(b.name, 'ru'),
@@ -288,126 +360,176 @@
     return list.sort(sorters[ui.sort] || sorters.added);
   }
 
+  function renderCollection() {
+    const realty = isRealty();
+    $('#collection-toolbar-vehicles').hidden = realty;
+    $('#collection-toolbar-realty').hidden = !realty;
+    $('.workspace').classList.toggle('is-realty', realty);
+
+    const g = groupMeta(realty ? 'realty' : ui.section);
+    $('#collection-kicker').textContent = g.kicker || '';
+
+    if (realty) {
+      $('#search').placeholder = 'Поиск: ночной клуб, гараж, офис…';
+      renderRealty();
+    } else {
+      $('#search').placeholder = 'Поиск: Adder, Pegassi, номер…';
+      renderVehicles();
+    }
+    renderCollectionHeader();
+  }
+
+  function renderCollectionHeader() {
+    const realty = isRealty();
+    const g = groupMeta(realty ? 'realty' : ui.section);
+    const t = totals().per[realty ? 'realty' : GROUP_BY_SECTION[ui.section]];
+
+    if (realty) {
+      $('#collection-title').childNodes[0].nodeValue = (g.title || 'Недвижимость') + ' ';
+      $('#collection-count').textContent = t.count;
+      $('#collection-total').textContent = totalText(t.value);
+      return;
+    }
+
+    let title = g.title || 'Коллекция';
+    if (ui.section === 'cars') {
+      const prop = ui.propertyId === 'all' ? null : propertyById(ui.propertyId);
+      if (ui.propertyId === UNASSIGNED) { title = 'Без гаража'; $('#collection-kicker').textContent = 'Без привязки'; }
+      else if (prop) { title = prop.name; $('#collection-kicker').textContent = prop.type + (prop.location ? ' · ' + prop.location : ''); }
+    }
+    $('#collection-title').childNodes[0].nodeValue = title + ' ';
+    $('#collection-count').textContent = t.count;
+    $('#collection-total').textContent = totalText(t.value);
+  }
+
   function renderVehicles() {
     const list = filteredVehicles();
     const grid = $('#vehicle-grid');
     const empty = $('#empty-state');
-
-    $('#collection-count').textContent = list.length;
+    const t = totals().per[GROUP_BY_SECTION[ui.section]];
 
     if (!list.length) {
       grid.innerHTML = '';
       grid.hidden = true;
       empty.hidden = false;
-      const hasFilters = ui.q || ui.cls !== 'all' || ui.propertyId !== 'all';
+      const hasFilters = ui.q || ui.cls !== 'all' || (ui.section === 'cars' && ui.propertyId !== 'all');
       $('#empty-title').textContent = hasFilters ? 'Ничего не найдено' : 'Здесь пока пусто';
       $('#empty-text').textContent = hasFilters
         ? 'Попробуйте изменить фильтры или строку поиска.'
-        : 'Добавьте машину из каталога GTA Online — их там 738 штук.';
+        : {
+          cars: `Добавьте машину из каталога GTA Online — их там ${CATALOG.filter((c) => c.g === 'car').length} штук.`,
+          air: `Самолёты и вертолёты из каталога — ${CATALOG.filter((c) => c.g === 'air').length} моделей.`,
+          water: `Катера и лодки — ${CATALOG.filter((c) => c.g === 'water').length} моделей.`,
+          large: 'Terrorbyte, MOC, Avenger, Kosatka и другая крупная техника.',
+        }[ui.section];
       const btn = $('.empty .btn');
-      btn.textContent = hasFilters ? 'Сбросить фильтры' : 'Добавить машину';
+      btn.textContent = hasFilters ? 'Сбросить фильтры' : 'Добавить';
       btn.dataset.action = hasFilters ? 'clear-filters' : 'add-vehicle';
       return;
     }
 
     grid.hidden = false;
     empty.hidden = true;
+    grid.className = 'car-grid';
 
-    grid.innerHTML = list
-      .map((v, i) => {
-        const img = vehicleImage(v);
-        const delay = Math.min(i, 12) * 22;
-        return `
-          <article class="car-card" data-car="${esc(v.id)}" tabindex="0" role="button" aria-label="${esc(v.name)}" style="animation-delay:${delay}ms">
-            <div class="car-media ${img ? '' : 'is-empty'}">
-              ${img ? `<img src="${esc(img)}" alt="${esc(v.name)}">` : ''}
-              ${v.class ? `<span class="class-pill" style="--cls:${classColor(v.class)}">${esc(v.class)}</span>` : ''}
-              ${v.price ? `<span class="car-price">${fmtMoney(v.price)}</span>` : ''}
-            </div>
-            <div class="car-body">
-              <div class="car-name-row">
-                <h3 class="car-name">${esc(v.name)}</h3>
-              </div>
-              <p class="car-mfr">${esc(v.manufacturer || 'Неизвестный производитель')}</p>
-              ${v.note ? `<p class="car-note">${esc(v.note)}</p>` : ''}
-              <p class="car-garage">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
-                <b>${esc(propertyName(v))}</b>
-              </p>
-            </div>
-          </article>`;
-      })
-      .join('');
+    grid.innerHTML = list.map((v, i) => {
+      const img = vehicleImage(v);
+      const delay = Math.min(i, 12) * 22;
+      const up = (v.upgrades || []).filter((u) => u.bought);
+      const upSum = upgradesSum(v.upgrades);
+      return `
+        <article class="car-card" data-car="${esc(v.id)}" tabindex="0" role="button" aria-label="${esc(v.name)}" style="animation-delay:${delay}ms">
+          <div class="car-media ${img ? '' : 'is-empty'}">
+            ${img ? `<img src="${esc(img)}" alt="${esc(v.name)}">` : ''}
+            ${v.class ? `<span class="class-pill" style="--cls:${classColor(v.class)}">${esc(v.class)}</span>` : ''}
+            ${v.price ? `<span class="car-price">${fmtMoney(v.price)}</span>` : ''}
+          </div>
+          <div class="car-body">
+            <div class="car-name-row"><h3 class="car-name">${esc(v.name)}</h3></div>
+            <p class="car-mfr">${esc(v.manufacturer || 'Неизвестный производитель')}</p>
+            ${v.note ? `<p class="car-note">${esc(v.note)}</p>` : ''}
+            ${up.length ? `<p class="car-upgrades">+${up.length} улучш. · ${fmtCompact(upSum)}</p>` : ''}
+            <p class="car-garage">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+              <b>${esc(propertyName(v))}</b>
+            </p>
+          </div>
+        </article>`;
+    }).join('');
+
+    void t;
   }
 
-  function renderCollectionHeader() {
-    const prop = ui.propertyId === 'all' ? null : propertyById(ui.propertyId);
-    if (ui.propertyId === 'all') {
-      $('#collection-kicker').textContent = 'Все объекты';
-      $('#collection-title').childNodes[0].nodeValue = 'Автопарк ';
-    } else if (ui.propertyId === UNASSIGNED) {
-      $('#collection-kicker').textContent = 'Без привязки';
-      $('#collection-title').childNodes[0].nodeValue = 'Без гаража ';
-    } else if (prop) {
-      $('#collection-kicker').textContent = prop.type + (prop.location ? ' · ' + prop.location : '');
-      $('#collection-title').childNodes[0].nodeValue = prop.name + ' ';
+  /* ---------------- realty view ---------------- */
+
+  function filteredProperties() {
+    const q = ui.propQ.toLowerCase().trim();
+    let list = state.properties.slice();
+    if (ui.propType !== 'all') list = list.filter((p) => p.type === ui.propType);
+    if (q) list = list.filter((p) => [p.name, p.type, p.location, p.note].some((f) => String(f || '').toLowerCase().includes(q)));
+    return list.sort((a, b) => (Number(b.owned) - Number(a.owned)) || a.type.localeCompare(b.type, 'ru') || a.name.localeCompare(b.name, 'ru'));
+  }
+
+  function renderRealty() {
+    const list = filteredProperties();
+    const grid = $('#vehicle-grid');
+    const empty = $('#empty-state');
+
+    if (!list.length) {
+      grid.innerHTML = '';
+      grid.hidden = true;
+      empty.hidden = false;
+      $('#empty-title').textContent = ui.propQ || ui.propType !== 'all' ? 'Ничего не найдено' : 'Объектов пока нет';
+      $('#empty-text').textContent = 'Добавьте объект из каталога недвижимости GTA Online — там 163 объекта с ценами.';
+      const btn = $('.empty .btn');
+      btn.textContent = ui.propQ || ui.propType !== 'all' ? 'Сбросить фильтры' : 'Добавить объект';
+      btn.dataset.action = ui.propQ || ui.propType !== 'all' ? 'clear-filters' : 'add-property';
+      return;
     }
-  }
 
-  /* ---------------- filters ---------------- */
+    grid.hidden = false;
+    empty.hidden = true;
+    grid.className = 'realty-grid';
 
-  function setPropertyFilter(id) {
-    ui.propertyId = id;
-    renderProperties();
-    renderVehicles();
-    renderCollectionHeader();
-    if (window.innerWidth < 980) {
-      $('.collection').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }
-
-  function renderClassOptions() {
-    const used = new Set(state.vehicles.map((v) => v.class).filter(Boolean));
-    const classes = [...new Set([...CLASS_ORDER.filter((c) => used.has(c)), ...used])];
-    if (ui.cls !== 'all' && !classes.includes(ui.cls)) ui.cls = 'all';
-    $('#class-filter').innerHTML =
-      '<option value="all">Все классы</option>' +
-      classes.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
-    $('#class-filter').value = ui.cls;
-
-    const allClasses = [...new Set(CATALOG.map((c) => c.c))].sort((a, b) => {
-      const ia = CLASS_ORDER.indexOf(a), ib = CLASS_ORDER.indexOf(b);
-      return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) || a.localeCompare(b, 'ru');
-    });
-    $('#catalog-class').innerHTML =
-      '<option value="all">Все классы</option>' +
-      allClasses.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
-    $('#catalog-class').value = ui.catalogCls;
-
-    $('#classes').innerHTML = allClasses.map((c) => `<option value="${esc(c)}"></option>`).join('');
-    const makers = [...new Set(CATALOG.map((c) => c.m).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ru'));
-    $('#manufacturers').innerHTML = makers.map((m) => `<option value="${esc(m)}"></option>`).join('');
+    grid.innerHTML = list.map((p) => {
+      const bought = (p.upgrades || []).filter((u) => u.bought);
+      const upSum = upgradesSum(p.upgrades);
+      const total = propertyValue(p);
+      return `
+        <article class="realty-card ${p.owned ? 'is-owned' : ''} ${p.owned ? '' : 'is-off'}" data-realty="${esc(p.id)}">
+          <header class="realty-head">
+            <span class="realty-type">${esc(p.type)}</span>
+            <button class="icon-btn" data-edit-property="${esc(p.id)}" aria-label="Изменить">
+              <svg viewBox="0 0 24 24"><path d="M4 20h4l10-10-4-4L4 16v4zM14 6l4 4"/></svg>
+            </button>
+          </header>
+          <h3 class="realty-name">${esc(p.name)}</h3>
+          ${p.location ? `<p class="realty-loc">${esc(p.location)}</p>` : ''}
+          <dl class="realty-money">
+            <div><dt>Покупка</dt><dd>${p.price ? fmtMoney(p.price) : '—'}${p.priceMax ? `<span class="muted"> … ${fmtMoney(p.priceMax)}</span>` : ''}</dd></div>
+            <div><dt>Улучшения</dt><dd>${bought.length} из ${(p.upgrades || []).length} · ${fmtCompact(upSum)}</dd></div>
+            <div class="realty-total"><dt>Итого</dt><dd>${fmtCompact(total)}</dd></div>
+          </dl>
+          <footer class="realty-actions">
+            <label class="own-toggle">
+              <input type="checkbox" data-own="${esc(p.id)}" ${p.owned ? 'checked' : ''}>
+              <span>Куплено</span>
+            </label>
+            <button class="btn btn-ghost btn-sm" data-action="edit-upgrades" data-kind="property" data-id="${esc(p.id)}">Улучшения</button>
+          </footer>
+        </article>`;
+    }).join('');
   }
 
   /* ---------------- modals ---------------- */
 
-  function openModal(id) {
-    const modal = document.getElementById(id);
-    if (!modal) return;
-    modal.hidden = false;
-    document.body.classList.add('modal-open');
-  }
-
-  function closeModal(modal) {
+  const openModal = (id) => { const m = document.getElementById(id); if (m) { m.hidden = false; document.body.classList.add('modal-open'); } };
+  const closeModal = (modal) => {
     if (!modal) return;
     modal.hidden = true;
     if (!$$('.modal').some((m) => !m.hidden)) document.body.classList.remove('modal-open');
-  }
-
-  function closeAllModals() {
-    $$('.modal').forEach((m) => { m.hidden = true; });
-    document.body.classList.remove('modal-open');
-  }
+  };
+  function closeAllModals() { $$('.modal').forEach((m) => { m.hidden = true; }); document.body.classList.remove('modal-open'); }
 
   function askConfirm(title, text, okLabel, callback) {
     $('#confirm-title').textContent = title;
@@ -426,10 +548,7 @@
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.textContent = action;
-      btn.addEventListener('click', () => {
-        onAction?.();
-        dismiss();
-      });
+      btn.addEventListener('click', () => { onAction?.(); dismiss(); });
       el.appendChild(btn);
     }
     $('#toasts').appendChild(el);
@@ -456,10 +575,11 @@
   function renderDetail(v) {
     const img = vehicleImage(v);
     const p = propertyById(v.propertyId);
-    const options = [
-      `<option value="">Без гаража</option>`,
-      ...state.properties.map((prop) => `<option value="${esc(prop.id)}" ${prop.id === v.propertyId ? 'selected' : ''}>${esc(prop.name)}</option>`),
-    ].join('');
+    const group = groupOf(v);
+    const preset = LARGE[v.catalogId]?.upgrades || [];
+    const options = [`<option value="">Без гаража</option>`, ...state.properties.map((prop) =>
+      `<option value="${esc(prop.id)}" ${prop.id === v.propertyId ? 'selected' : ''}>${esc(prop.name)}</option>`)].join('');
+    const bought = (v.upgrades || []).filter((u) => u.bought);
 
     $('#detail-content').innerHTML = `
       <div class="detail-media ${img ? '' : 'is-empty'}">
@@ -474,10 +594,12 @@
           <div><dt>Стоимость</dt><dd>${fmtMoney(v.price)}</dd></div>
           <div><dt>Номер</dt><dd>${esc(v.plate || '—')}</dd></div>
           <div><dt>Цвет</dt><dd>${v.color ? `<i class="swatch" style="background:${esc(v.color)}"></i>${esc(v.color)}` : '—'}</dd></div>
+          ${bought.length ? `<div><dt>Улучшения</dt><dd>${bought.length} · ${fmtCompact(upgradesSum(v.upgrades))}</dd></div>` : ''}
         </dl>
         ${v.note ? `<p class="detail-note">«${esc(v.note)}»</p>` : ''}
         <div class="detail-actions">
           <button class="btn btn-primary" data-action="detail-edit" data-id="${esc(v.id)}">Редактировать</button>
+          ${group === 'large' ? `<button class="btn btn-ghost" data-action="edit-upgrades" data-kind="vehicle" data-id="${esc(v.id)}">Улучшения${preset.length ? '' : ''}</button>` : ''}
           <button class="btn btn-danger-ghost" data-action="detail-delete" data-id="${esc(v.id)}">Удалить</button>
         </div>
         <label class="move-row">
@@ -487,32 +609,233 @@
       </div>`;
   }
 
+  /* ---------------- upgrades editor ---------------- */
+
+  const UPG_ALIAS = { 'Автосалон': 'Автомастерская', 'Пентхаус': 'Апартаменты', 'Фабрика': 'Склад' };
+  const presetFor = (type) => UPG[type] || UPG[UPG_ALIAS[type]] || [];
+
+  function upgradesFor(kind, id) {
+    if (kind === 'property') {
+      const p = propertyById(id);
+      if (!p) return null;
+      return { title: p.name, type: p.type, list: p.upgrades, preset: presetFor(p.type) };
+    }
+    const v = vehicleById(id);
+    if (!v) return null;
+    return { title: v.name, type: v.class, list: v.upgrades, preset: LARGE[v.catalogId]?.upgrades || [] };
+  }
+
+  function openUpgrades(kind, id) {
+    const data = upgradesFor(kind, id);
+    if (!data) return;
+    upgradeTarget = { kind, id };
+    $('#upgrades-title').textContent = data.title;
+    $('#upgrades-kicker').textContent = kind === 'property' ? 'Улучшения объекта' : 'Улучшения транспорта';
+    $('#upgrades-summary').textContent = data.preset.length ? `В каталоге ${data.preset.length} типовых улучшений` : 'Готового набора нет — добавьте свои';
+    renderUpgradeRows(data.list);
+    openModal('modal-upgrades');
+  }
+
+  function renderUpgradeRows(list) {
+    $('#upgrades-list').innerHTML = (list || []).map((u) => `
+      <div class="upgrade-row">
+        <label class="up-check"><input type="checkbox" data-up-bought ${u.bought ? 'checked' : ''}></label>
+        <input class="up-name" data-up-name value="${esc(u.name)}" placeholder="Название" maxlength="60">
+        <input class="up-price" data-up-price value="${u.price || ''}" inputmode="numeric" placeholder="Цена">
+        <button type="button" class="icon-btn up-del" data-up-del aria-label="Удалить">
+          <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>`).join('') || '<p class="muted" style="padding:8px 0">Пока пусто — добавьте улучшение или верните пресет.</p>';
+    updateUpgradeTotal();
+  }
+
+  function updateUpgradeTotal() {
+    const sum = $$('.upgrade-row').reduce((acc, row) => {
+      const on = $('[data-up-bought]', row);
+      return acc + (on && on.checked ? money($('[data-up-price]', row)) : 0);
+    }, 0);
+    $('#upgrades-total').textContent = fmtCompact(sum);
+  }
+
+  function readUpgradeRows() {
+    return $$('.upgrade-row').map((row) => ({
+      id: uid('up'),
+      name: $('[data-up-name]', row).value.trim() || 'Улучшение',
+      price: money($('[data-up-price]', row)),
+      bought: $('[data-up-bought]', row).checked,
+    })).filter((u) => u.name || u.price);
+  }
+
+  function saveUpgrades() {
+    if (!upgradeTarget) return;
+    const list = readUpgradeRows();
+    const target = upgradeTarget.kind === 'property' ? propertyById(upgradeTarget.id) : vehicleById(upgradeTarget.id);
+    if (!target) return;
+    target.upgrades = list;
+    saveState();
+    closeModal($('#modal-upgrades'));
+    renderAll();
+    if (currentDetailId && upgradeTarget.kind === 'vehicle') renderDetail(vehicleById(currentDetailId));
+    toast('Улучшения сохранены', { type: 'ok' });
+    upgradeTarget = null;
+  }
+
+  function restorePreset() {
+    if (!upgradeTarget) return;
+    const data = upgradesFor(upgradeTarget.kind, upgradeTarget.id);
+    const preset = data?.preset || [];
+    if (!preset.length) { toast('Готового набора нет', { type: 'warn' }); return; }
+    const current = readUpgradeRows();
+    const merged = preset.map((u) => {
+      const was = current.find((c) => c.name.toLowerCase() === u.name.toLowerCase());
+      return { id: uid('up'), name: u.name, price: u.price, bought: was ? was.bought : false };
+    });
+    for (const c of current) if (!merged.some((m) => m.name.toLowerCase() === c.name.toLowerCase())) merged.push(c);
+    renderUpgradeRows(merged);
+  }
+
+  /* ---------------- vehicle catalog ---------------- */
+
+  function openCatalog() {
+    ui.catalogQ = '';
+    ui.catalogCls = 'all';
+    ui.catalogLimit = 48;
+    ui.selected = null;
+    ui.catalogGroup = GROUP_BY_SECTION[ui.section] || 'car';
+    $('#catalog-search').value = '';
+    $('#catalog-class').value = 'all';
+    const g = groupMeta(ui.section);
+    $('#catalog-title').textContent = 'Каталог · ' + (g.title || 'транспорт');
+    populatePropertySelect($('#catalog-property'), preferredProperty(), true);
+    $('#catalog-property-row').hidden = !allowsProperty();
+    renderCatalog();
+    updateCatalogSelection();
+    openModal('modal-catalog');
+    setTimeout(() => $('#catalog-search').focus({ preventScroll: true }), 80);
+  }
+
+  function catalogResults() {
+    const q = ui.catalogQ.toLowerCase().trim();
+    let list = CATALOG.filter((c) => c.g === ui.catalogGroup);
+    if (ui.catalogCls !== 'all') list = list.filter((c) => c.c === ui.catalogCls);
+    if (q) list = list.filter((c) => (c.n + ' ' + c.m + ' ' + c.c).toLowerCase().includes(q));
+    return list.sort((a, b) => a.n.localeCompare(b.n, 'ru'));
+  }
+
+  function renderCatalog() {
+    const list = catalogResults();
+    const shown = list.slice(0, ui.catalogLimit);
+    const owned = new Set(state.vehicles.map((v) => v.catalogId).filter(Boolean));
+
+    $('#catalog-grid').innerHTML = shown.map((c) => `
+      <div class="catalog-item ${ui.selected === c.id ? 'is-selected' : ''}" data-catalog-item="${esc(c.id)}" role="button" tabindex="0" aria-label="${esc(c.n)}">
+        <img src="${esc(c.i)}" alt="${esc(c.n)}" loading="lazy">
+        ${owned.has(c.id) ? '<span class="ci-owned">в гараже</span>' : ''}
+        <span class="ci-check"><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg></span>
+        <span class="ci-body">
+          <span class="ci-name">${esc(c.n)}</span>
+          <span class="ci-meta"><span>${esc(c.c)}</span><span class="ci-price">${c.p ? fmtMoney(c.p) : '—'}</span></span>
+        </span>
+      </div>`).join('');
+
+    const more = $('#catalog-more-btn');
+    more.hidden = list.length <= ui.catalogLimit;
+    more.textContent = `Показать ещё (${Math.max(0, list.length - ui.catalogLimit)})`;
+    if (!list.length) {
+      $('#catalog-grid').innerHTML = '<p class="print-empty" style="padding:20px;color:var(--muted)">Ничего не найдено. Попробуйте другое название.</p>';
+    }
+  }
+
+  function updateCatalogSelection() {
+    $$('.catalog-item').forEach((el) => el.classList.toggle('is-selected', el.dataset.catalogItem === ui.selected));
+    const c = ui.selected ? CAT_BY_ID.get(ui.selected) : null;
+    $('#catalog-selected').innerHTML = c ? `Выбрано: <b>${esc(c.n)}</b> · ${esc(c.c)}` : 'Ничего не выбрано';
+    $('#catalog-add').disabled = !c;
+  }
+
+  function addFromCatalog() {
+    const c = CAT_BY_ID.get(ui.selected);
+    if (!c) return;
+    const propertyId = allowsProperty() ? ($('#catalog-property').value || null) : null;
+    state.vehicles.push({
+      id: uid('v'), catalogId: c.id, name: c.n, manufacturer: c.m, class: c.c, group: c.g,
+      price: c.p || 0, image: c.i, propertyId, plate: '', color: '', note: '',
+      addedAt: Date.now(), upgrades: [],
+    });
+    saveState();
+    renderAll();
+    const where = propertyId ? propertyName({ propertyId }) : (allowsProperty() ? 'Без гаража' : (groupMeta(ui.section).title || ''));
+    toast(`${c.n} → ${where}`, { type: 'ok' });
+    ui.selected = null;
+    updateCatalogSelection();
+  }
+
+  /* ---------------- property picker ---------------- */
+
+  function openPropertyPicker() {
+    ui.pickQ = '';
+    ui.pickType = 'all';
+    $('#prop-search').value = '';
+    renderPropertyPicker();
+    openModal('modal-propcatalog');
+    setTimeout(() => $('#prop-search').focus({ preventScroll: true }), 80);
+  }
+
+  function renderPropertyPicker() {
+    const q = ui.pickQ.toLowerCase().trim();
+    let list = PROPS.slice();
+    if (ui.pickType !== 'all') list = list.filter((p) => p.type === ui.pickType);
+    if (q) list = list.filter((p) => (p.name + ' ' + p.type + ' ' + (p.location || '')).toLowerCase().includes(q));
+    list.sort((a, b) => a.type.localeCompare(b.type, 'ru') || a.name.localeCompare(b.name, 'ru'));
+
+    $('#prop-types').innerHTML = '<option value="all">Все типы</option>' +
+      [...new Set(PROPS.map((p) => p.type))].sort((a, b) => a.localeCompare(b, 'ru'))
+        .map((t) => `<option value="${esc(t)}" ${ui.pickType === t ? 'selected' : ''}>${esc(t)}</option>`).join('');
+
+    const owned = new Set(state.properties.map((p) => p.id));
+    $('#prop-list').innerHTML = list.slice(0, 200).map((p) => `
+      <button type="button" class="prop-row ${owned.has(p.id) ? 'is-owned' : ''}" data-add-prop="${esc(p.id)}">
+        <span class="prop-row-main">
+          <b>${esc(p.name)}</b>
+          <small>${esc(p.type)}${p.capacity ? ' · ' + p.capacity + ' мест' : ''}</small>
+        </span>
+        <span class="prop-row-price">${p.price ? fmtMoney(p.price) : '—'}</span>
+      </button>`).join('') || '<p class="print-empty">Ничего не найдено</p>';
+  }
+
+  function addPropertyFromCatalog(id) {
+    const p = PROPS.find((x) => x.id === id);
+    if (!p) return;
+    if (state.properties.some((x) => x.id === p.id)) { toast('Этот объект уже добавлен', { type: 'warn' }); return; }
+    state.properties.push({
+      id: p.id, name: p.name, type: p.type, location: p.location || '', capacity: p.capacity || 0,
+      image: '', note: '', price: p.price || 0, priceMax: p.priceMax || 0, owned: true,
+      upgrades: presetFor(p.type).map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: false })),
+    });
+    saveState();
+    renderAll();
+    closeModal($('#modal-propcatalog'));
+    toast(`${p.name} добавлен${(UPG[p.type] || []).length ? ' · улучшения в комплекте' : ''}`, { type: 'ok' });
+  }
+
   /* ---------------- vehicle form ---------------- */
 
   function populatePropertySelect(select, selectedId, includeNone = true) {
     const options = [];
-    if (includeNone) options.push(`<option value="">Без гаража</option>`);
+    if (includeNone) options.push('<option value="">Без гаража</option>');
     for (const p of state.properties) {
       options.push(`<option value="${esc(p.id)}" ${p.id === selectedId ? 'selected' : ''}>${esc(p.name)}</option>`);
     }
     select.innerHTML = options.join('');
-    if (selectedId && state.properties.some((p) => p.id === selectedId)) select.value = selectedId;
-    else select.value = '';
+    select.value = state.properties.some((p) => p.id === selectedId) ? selectedId : '';
   }
 
   function setFormImage(src) {
     $('#form-image').value = src || '';
     const img = $('#form-preview');
     const empty = $('#form-preview-empty');
-    if (src) {
-      img.src = src;
-      img.hidden = false;
-      empty.hidden = true;
-    } else {
-      img.removeAttribute('src');
-      img.hidden = true;
-      empty.hidden = false;
-    }
+    if (src) { img.src = src; img.hidden = false; empty.hidden = true; }
+    else { img.removeAttribute('src'); img.hidden = true; empty.hidden = false; }
   }
 
   function openVehicleForm(id, preset = {}) {
@@ -520,21 +843,14 @@
     form.reset();
     const v = id ? vehicleById(id) : null;
     const data = v || {
-      id: '',
-      catalogId: preset.catalogId || '',
-      name: preset.name || '',
-      manufacturer: preset.manufacturer || '',
-      class: preset.class || '',
-      price: preset.price || '',
-      image: preset.image || '',
-      propertyId: preset.propertyId || preferredProperty(),
-      plate: '',
-      color: '#ff4fa3',
-      note: '',
+      catalogId: preset.catalogId || '', name: preset.name || '', manufacturer: preset.manufacturer || '',
+      class: preset.class || '', price: preset.price || '', image: preset.image || '',
+      propertyId: preset.propertyId || preferredProperty(), plate: '', color: '#ff4fa3', note: '',
+      group: preset.group || GROUP_BY_SECTION[ui.section] || 'car',
     };
-
     form.elements.id.value = v ? v.id : '';
     form.elements.catalogId.value = data.catalogId || '';
+    form.elements.group.value = data.group || 'car';
     form.elements.name.value = data.name || '';
     form.elements.manufacturer.value = data.manufacturer || '';
     form.elements.class.value = data.class || '';
@@ -544,11 +860,10 @@
     form.elements.color.value = /^#[0-9a-f]{6}$/i.test(data.color || '') ? data.color : '#ff4fa3';
     form.elements.colorText.value = data.color || '#ff4fa3';
     populatePropertySelect($('#form-property'), data.propertyId || '');
-
+    $('#form-property-row').hidden = !allowsProperty();
     setFormImage(data.image || '');
-
     $('#form-kicker').textContent = v ? 'Редактирование' : 'Новый транспорт';
-    $('#form-title').textContent = v ? 'Изменить машину' : 'Добавить машину';
+    $('#form-title').textContent = v ? 'Изменить' : 'Добавить';
     $('#form-delete').hidden = !v;
     $('#form-delete').dataset.id = v ? v.id : '';
     openModal('modal-form');
@@ -559,34 +874,30 @@
     event.preventDefault();
     const form = $('#vehicle-form');
     const name = form.elements.name.value.trim();
-    if (!name) {
-      form.elements.name.focus();
-      toast('Укажите название машины', { type: 'warn' });
-      return;
-    }
+    if (!name) { form.elements.name.focus(); toast('Укажите название', { type: 'warn' }); return; }
     const id = form.elements.id.value;
     const colorText = form.elements.colorText.value.trim();
     const data = {
       catalogId: form.elements.catalogId.value || null,
+      group: form.elements.group.value || 'car',
       name,
       manufacturer: form.elements.manufacturer.value.trim(),
       class: form.elements.class.value.trim(),
-      price: Math.max(0, Number(form.elements.price.value) || 0),
+      price: money(form.elements.price),
       image: form.elements.image.value || '',
       propertyId: form.elements.propertyId.value || null,
       plate: form.elements.plate.value.trim().toUpperCase().slice(0, 8),
       color: /^#[0-9a-f]{6}$/i.test(colorText) ? colorText : form.elements.color.value,
       note: form.elements.note.value.trim(),
     };
-
     if (id) {
       const v = vehicleById(id);
       if (!v) return;
       Object.assign(v, data);
       toast('Изменения сохранены', { type: 'ok' });
     } else {
-      state.vehicles.push({ id: uid('v'), addedAt: Date.now(), ...data });
-      toast(`${name} добавлена в коллекцию`, { type: 'ok' });
+      state.vehicles.push({ id: uid('v'), addedAt: Date.now(), upgrades: [], ...data });
+      toast(`${name} добавлен`, { type: 'ok' });
     }
     saveState();
     closeModal($('#modal-form'));
@@ -601,13 +912,9 @@
     saveState();
     closeAllModals();
     renderAll();
-    toast(`${removed.name} удалена`, {
+    toast(`${removed.name} удалён`, {
       action: 'Отменить',
-      onAction: () => {
-        state.vehicles.splice(Math.min(index, state.vehicles.length), 0, removed);
-        saveState();
-        renderAll();
-      },
+      onAction: () => { state.vehicles.splice(Math.min(index, state.vehicles.length), 0, removed); saveState(); renderAll(); },
     });
   }
 
@@ -617,15 +924,8 @@
     $('#property-image').value = src || '';
     const img = $('#property-preview');
     const empty = $('#property-preview-empty');
-    if (src) {
-      img.src = src;
-      img.hidden = false;
-      empty.hidden = true;
-    } else {
-      img.removeAttribute('src');
-      img.hidden = true;
-      empty.hidden = false;
-    }
+    if (src) { img.src = src; img.hidden = false; empty.hidden = true; }
+    else { img.removeAttribute('src'); img.hidden = true; empty.hidden = false; }
   }
 
   function openPropertyForm(id = '') {
@@ -637,7 +937,9 @@
     form.elements.type.value = p?.type || '';
     form.elements.location.value = p?.location || '';
     form.elements.capacity.value = p ? p.capacity : 10;
+    form.elements.price.value = p?.price || '';
     form.elements.note.value = p?.note || '';
+    form.elements.owned.checked = p ? p.owned : true;
     setPropertyImage(p?.image || '');
     $('#property-title').textContent = p ? 'Изменить объект' : 'Новый объект';
     $('#property-delete').hidden = !p;
@@ -650,18 +952,16 @@
     event.preventDefault();
     const form = $('#property-form');
     const name = form.elements.name.value.trim();
-    if (!name) {
-      form.elements.name.focus();
-      toast('Укажите название объекта', { type: 'warn' });
-      return;
-    }
+    if (!name) { form.elements.name.focus(); toast('Укажите название объекта', { type: 'warn' }); return; }
     const data = {
       name,
       type: form.elements.type.value.trim() || 'Объект',
       location: form.elements.location.value.trim(),
       capacity: Math.max(0, Math.min(500, Number(form.elements.capacity.value) || 0)),
+      price: money(form.elements.price),
       note: form.elements.note.value.trim(),
       image: form.elements.image.value || '',
+      owned: form.elements.owned.checked,
     };
     const id = form.elements.id.value;
     if (id) {
@@ -669,7 +969,7 @@
       if (p) Object.assign(p, data);
       toast('Объект обновлён', { type: 'ok' });
     } else {
-      state.properties.push({ id: uid('p'), ...data });
+      state.properties.push({ id: uid('p'), upgrades: [], ...data });
       toast(`${name} добавлен`, { type: 'ok' });
     }
     saveState();
@@ -689,154 +989,41 @@
     if (ui.propertyId === id) ui.propertyId = 'all';
     renderAll();
     toast(`${removed.name} удалён · ${affected.length} машин переехали в «Без гаража»`, {
-      action: 'Отменить',
-      duration: 5000,
+      action: 'Отменить', duration: 5000,
       onAction: () => {
         state.properties.splice(Math.min(index, state.properties.length), 0, removed);
         affected.forEach((v) => { v.propertyId = id; });
-        saveState();
-        renderAll();
+        saveState(); renderAll();
       },
     });
   }
 
   function clearVehicles() {
-    if (!state.vehicles.length) {
-      toast('Коллекция уже пуста');
-      return;
-    }
-    askConfirm(
-      'Очистить коллекцию?',
-      `Все ${state.vehicles.length} машин будут удалены. Объекты и гаражи останутся — их можно заполнить заново.`,
-      'Очистить',
-      () => {
-        const backup = state.vehicles;
-        state.vehicles = [];
-        saveState();
-        renderAll();
-        toast('Машины удалены', {
-          action: 'Отменить',
-          duration: 5000,
-          onAction: () => {
-            state.vehicles = backup;
-            saveState();
-            renderAll();
-          },
-        });
-      },
-    );
-  }
-
-  /* ---------------- catalog ---------------- */
-
-  function openCatalog() {
-    ui.catalogQ = '';
-    ui.catalogCls = 'all';
-    ui.catalogLimit = 48;
-    ui.selected = null;
-    $('#catalog-search').value = '';
-    $('#catalog-class').value = 'all';
-    const defaultProperty = preferredProperty();
-    populatePropertySelect($('#catalog-property'), defaultProperty, true);
-    renderCatalog();
-    updateCatalogSelection();
-    openModal('modal-catalog');
-    setTimeout(() => $('#catalog-search').focus({ preventScroll: true }), 80);
-  }
-
-  function catalogResults() {
-    const q = ui.catalogQ.toLowerCase().trim();
-    let list = CATALOG;
-    if (ui.catalogCls !== 'all') list = list.filter((c) => c.c === ui.catalogCls);
-    if (q) list = list.filter((c) => (c.n + ' ' + c.m + ' ' + c.c).toLowerCase().includes(q));
-    return list.sort((a, b) => a.n.localeCompare(b.n, 'ru'));
-  }
-
-  function renderCatalog() {
-    const list = catalogResults();
-    const shown = list.slice(0, ui.catalogLimit);
-    const owned = new Set(state.vehicles.map((v) => v.catalogId).filter(Boolean));
-
-    $('#catalog-grid').innerHTML = shown
-      .map((c) => `
-        <div class="catalog-item ${ui.selected === c.id ? 'is-selected' : ''}" data-catalog-item="${esc(c.id)}" role="button" tabindex="0" aria-label="${esc(c.n)}">
-          <img src="${esc(c.i)}" alt="${esc(c.n)}" loading="lazy">
-          ${owned.has(c.id) ? '<span class="ci-owned">в гараже</span>' : ''}
-          <span class="ci-check"><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg></span>
-          <span class="ci-body">
-            <span class="ci-name">${esc(c.n)}</span>
-            <span class="ci-meta"><span>${esc(c.c)}</span><span class="ci-price">${c.p ? fmtMoney(c.p) : '—'}</span></span>
-          </span>
-        </div>`)
-      .join('');
-
-    const more = $('#catalog-more-btn');
-    more.hidden = list.length <= ui.catalogLimit;
-    more.textContent = `Показать ещё (${Math.max(0, list.length - ui.catalogLimit)})`;
-
-    if (!list.length) {
-      $('#catalog-grid').innerHTML = '<p class="print-empty" style="padding:20px;color:var(--muted)">Ничего не найдено. Попробуйте другое название.</p>';
-    }
-  }
-
-  function updateCatalogSelection() {
-    $$('.catalog-item').forEach((el) => {
-      el.classList.toggle('is-selected', el.dataset.catalogItem === ui.selected);
+    if (!state.vehicles.length) { toast('Коллекция уже пуста'); return; }
+    askConfirm('Очистить транспорт?', `Все ${state.vehicles.length} единиц будут удалены. Объекты останутся.`, 'Очистить', () => {
+      const backup = state.vehicles;
+      state.vehicles = [];
+      saveState(); renderAll();
+      toast('Транспорт удалён', {
+        action: 'Отменить', duration: 5000,
+        onAction: () => { state.vehicles = backup; saveState(); renderAll(); },
+      });
     });
-    const c = ui.selected ? CAT_BY_ID.get(ui.selected) : null;
-    $('#catalog-selected').innerHTML = c
-      ? `Выбрано: <b>${esc(c.n)}</b> · ${esc(c.c)}`
-      : 'Машина не выбрана';
-    $('#catalog-add').disabled = !c;
   }
 
-  function addFromCatalog() {
-    const c = CAT_BY_ID.get(ui.selected);
-    if (!c) return;
-    const propertyId = $('#catalog-property').value || null;
-    state.vehicles.push({
-      id: uid('v'),
-      catalogId: c.id,
-      name: c.n,
-      manufacturer: c.m,
-      class: c.c,
-      price: c.p || 0,
-      image: c.i,
-      propertyId,
-      plate: '',
-      color: '',
-      note: '',
-      addedAt: Date.now(),
-    });
-    saveState();
-    renderAll();
-    toast(`${c.n} → ${propertyId ? propertyName({ propertyId }) : 'Без гаража'}`, {
-      type: 'ok',
-      action: 'Открыть',
-      onAction: () => { closeAllModals(); openDetail(state.vehicles[state.vehicles.length - 1].id); },
-    });
-    ui.selected = null;
-    updateCatalogSelection();
-  }
-
-  /* ---------------- import / export ---------------- */
+  /* ---------------- export / import ---------------- */
 
   function exportData() {
     const payload = {
-      app: 'saints-note',
-      version: 1,
-      exportedAt: new Date().toISOString(),
-      properties: state.properties,
-      vehicles: state.vehicles,
+      app: 'saints-note', version: 2, exportedAt: new Date().toISOString(),
+      properties: state.properties, vehicles: state.vehicles,
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
     a.download = `saints-note-${new Date().toISOString().slice(0, 10)}.json`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
+    document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     toast('Резервная копия скачана', { type: 'ok' });
   }
@@ -846,26 +1033,18 @@
     reader.onload = () => {
       try {
         const parsed = JSON.parse(reader.result);
-        if (!Array.isArray(parsed?.properties) || !Array.isArray(parsed?.vehicles)) {
-          throw new Error('bad shape');
-        }
+        if (!Array.isArray(parsed?.properties) || !Array.isArray(parsed?.vehicles)) throw new Error('bad shape');
         pendingImport = normalizeState(parsed);
-        askConfirm(
-          'Импортировать данные?',
-          `Будет загружено ${pendingImport.properties.length} объектов и ${pendingImport.vehicles.length} машин. Текущая коллекция заменится.`,
-          'Импортировать',
-          () => {
-            state = pendingImport;
-            pendingImport = null;
-            ui.propertyId = 'all';
-            saveState();
-            renderAll();
-            toast('Коллекция импортирована', { type: 'ok' });
-          },
-        );
+        askConfirm('Импортировать данные?',
+          `Будет загружено ${pendingImport.properties.length} объектов и ${pendingImport.vehicles.length} единиц транспорта. Текущие данные заменятся.`,
+          'Импортировать', () => {
+            state = pendingImport; pendingImport = null; ui.propertyId = 'all';
+            saveState(); renderAll();
+            toast('Данные импортированы', { type: 'ok' });
+          });
       } catch (err) {
         console.warn(err);
-        toast('Не удалось прочитать файл. Нужен JSON, сделанный через «Экспорт».', { type: 'warn', duration: 5000 });
+        toast('Не удалось прочитать файл. Нужен JSON из «Экспорт».', { type: 'warn', duration: 5000 });
       }
     };
     reader.readAsText(file);
@@ -875,130 +1054,99 @@
 
   function buildPrintArea() {
     let area = $('#print-area');
-    if (!area) {
-      area = document.createElement('div');
-      area.id = 'print-area';
-      document.body.appendChild(area);
-    }
-    const groups = state.properties.map((p) => ({ p, cars: state.vehicles.filter((v) => v.propertyId === p.id) }));
-    const unassigned = state.vehicles.filter((v) => !propertyById(v.propertyId));
-    if (unassigned.length) groups.push({ p: { name: 'Без гаража', type: '—', location: '', capacity: 0 }, cars: unassigned });
-
-    const totalValue = state.vehicles.reduce((s, v) => s + (v.price || 0), 0);
+    if (!area) { area = document.createElement('div'); area.id = 'print-area'; document.body.appendChild(area); }
+    const t = totals();
+    const groups = { car: 'Машины', air: 'Воздух', water: 'Вода', large: 'Крупный транспорт' };
     const date = new Date().toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
 
     area.innerHTML = `
       <div class="print-head">
         <div>
           <h1>Saints Note · GTA Online</h1>
-          <p>${state.vehicles.length} машин · ${state.properties.length} объектов · ${fmtMoney(totalValue)}</p>
+          <p>${state.vehicles.length} единиц · ${t.per.realty.count} объектов · ${fmtMoney(t.all)}</p>
         </div>
         <p>${esc(date)}</p>
       </div>
-      ${groups
-        .map(({ p, cars }) => `
-        <section class="print-prop">
-          <div class="print-prop-head">
-            <h2>${esc(p.name)}${p.location ? ' · ' + esc(p.location) : ''}</h2>
-            <span>${cars.length}${p.capacity ? ' / ' + p.capacity : ''} мест</span>
-          </div>
-          ${cars.length
-            ? `<div class="print-cars">${cars.map((v) => `
-                <div class="print-car">
-                  ${vehicleImage(v) ? `<img src="${esc(vehicleImage(v))}" alt="">` : ''}
-                  <div>
-                    <div class="pc-name">${esc(v.name)}</div>
-                    <div class="pc-meta">${esc(v.manufacturer || '')}${v.plate ? ' · ' + esc(v.plate) : ''}${v.price ? ' · ' + fmtMoney(v.price) : ''}</div>
-                  </div>
-                </div>`).join('')}</div>`
-            : '<div class="print-empty">Гараж пуст</div>'}
-        </section>`)
-        .join('')}`;
+      ${Object.keys(groups).map((key) => {
+        const list = state.vehicles.filter((v) => groupOf(v) === key);
+        if (!list.length) return '';
+        return `<section class="print-prop">
+          <div class="print-prop-head"><h2>${groups[key]}</h2><span>${list.length} · ${fmtMoney(t.per[key].value)}</span></div>
+          <div class="print-cars">${list.map((v) => `
+            <div class="print-car">
+              ${vehicleImage(v) ? `<img src="${esc(vehicleImage(v))}" alt="">` : ''}
+              <div>
+                <div class="pc-name">${esc(v.name)}</div>
+                <div class="pc-meta">${esc(v.manufacturer || '')}${v.price ? ' · ' + fmtMoney(v.price) : ''}</div>
+              </div>
+            </div>`).join('')}</div>
+        </section>`;
+      }).join('')}
+      <section class="print-prop">
+        <div class="print-prop-head"><h2>Недвижимость</h2><span>${t.per.realty.count} · ${fmtMoney(t.per.realty.value)}</span></div>
+        <div class="print-cars">${state.properties.filter((p) => p.owned).map((p) => `
+          <div class="print-car"><div><div class="pc-name">${esc(p.name)}</div>
+          <div class="pc-meta">${esc(p.type)} · ${fmtMoney(propertyValue(p))}</div></div></div>`).join('')}</div>
+      </section>`;
   }
 
-  function printCollection() {
-    buildPrintArea();
-    setTimeout(() => window.print(), 450);
-  }
+  function printCollection() { buildPrintArea(); setTimeout(() => window.print(), 450); }
 
   /* ---------------- actions ---------------- */
 
+  function setSection(key) {
+    ui.section = key;
+    ui.q = '';
+    ui.cls = 'all';
+    ui.propQ = '';
+    ui.propType = 'all';
+    ui.propertyId = 'all';
+    $('#search').value = '';
+    $('#class-filter').value = 'all';
+    $('#type-filter').value = 'all';
+    renderAll();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   function handleAction(action, el) {
     switch (action) {
-      case 'home':
-        ui.propertyId = 'all';
-        ui.q = '';
-        ui.cls = 'all';
-        $('#search').value = '';
-        $('#class-filter').value = 'all';
-        renderAll();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        break;
+      case 'home': setSection('cars'); break;
       case 'add-vehicle':
-        openCatalog();
+        if (isRealty()) openPropertyPicker(); else openCatalog();
         break;
       case 'manual-add':
         closeModal($('#modal-catalog'));
-        openVehicleForm('', { propertyId: $('#catalog-property').value || '' });
+        openVehicleForm('', { propertyId: allowsProperty() ? ($('#catalog-property').value || '') : '' });
         break;
       case 'add-property':
+        closeModal($('#modal-propcatalog'));
         openPropertyForm();
         break;
-      case 'edit-vehicle':
-        closeAllModals();
-        openVehicleForm(el.dataset.id);
+      case 'edit-upgrades':
+        if (el.dataset.kind === 'vehicle') { closeModal($('#modal-detail')); }
+        openUpgrades(el.dataset.kind, el.dataset.id);
         break;
-      case 'detail-edit':
-        closeModal($('#modal-detail'));
-        openVehicleForm(el.dataset.id);
-        break;
+      case 'edit-vehicle': closeAllModals(); openVehicleForm(el.dataset.id); break;
+      case 'detail-edit': closeModal($('#modal-detail')); openVehicleForm(el.dataset.id); break;
       case 'detail-delete':
-        askConfirm('Удалить машину?', 'Машина исчезнет из коллекции. Это можно отменить сразу после удаления.', 'Удалить', () => deleteVehicle(el.dataset.id));
+        askConfirm('Удалить?', 'Запись исчезнет из коллекции.', 'Удалить', () => deleteVehicle(el.dataset.id));
         break;
-      case 'delete-vehicle':
-        askConfirm('Удалить машину?', 'Машина исчезнет из коллекции.', 'Удалить', () => deleteVehicle(el.dataset.id));
-        break;
-      case 'export':
-        exportData();
-        break;
-      case 'import':
-        $('#import-file').click();
-        break;
-      case 'print':
-        printCollection();
-        break;
+      case 'export': exportData(); break;
+      case 'import': $('#import-file').click(); break;
+      case 'print': printCollection(); break;
       case 'clear-filters':
-        ui.q = '';
-        ui.cls = 'all';
-        ui.propertyId = 'all';
-        $('#search').value = '';
-        $('#class-filter').value = 'all';
+        ui.q = ''; ui.cls = 'all'; ui.propQ = ''; ui.propType = 'all'; ui.propertyId = 'all';
+        $('#search').value = ''; $('#class-filter').value = 'all'; $('#type-filter').value = 'all';
         renderAll();
         break;
-      case 'clear-all':
-        clearVehicles();
+      case 'clear-all': clearVehicles(); break;
+      case 'reset':
+        askConfirm('Сбросить к демо?', 'Текущие данные заменятся демонстрационным набором. Сначала лучше сделать экспорт.', 'Сбросить', () => {
+          state = demoState(); setSection('cars'); saveState(); renderAll();
+          toast('Коллекция сброшена к демо', { type: 'ok' });
+        });
         break;
-      case 'reset': {
-        const demoCount = DEMO?.vehicles.length || 0;
-        askConfirm(
-          'Сбросить коллекцию?',
-          `Текущие данные заменятся демонстрационным набором${demoCount ? ' из ' + demoCount + ' машин' : ''}. Сначала лучше сделать экспорт.`,
-          'Сбросить',
-          () => {
-            state = demoState();
-            ui.propertyId = 'all';
-            ui.q = '';
-            ui.cls = 'all';
-            $('#search').value = '';
-            saveState();
-            renderAll();
-            toast('Коллекция сброшена к демо', { type: 'ok' });
-          },
-        );
-        break;
-      }
-      default:
-        break;
+      default: break;
     }
   }
 
@@ -1007,30 +1155,25 @@
   function bindEvents() {
     document.addEventListener('click', (event) => {
       const closeEl = event.target.closest('[data-close]');
-      if (closeEl) {
-        const modal = closeEl.closest('.modal');
-        if (modal) closeModal(modal);
-        return;
-      }
+      if (closeEl) { const modal = closeEl.closest('.modal'); if (modal) closeModal(modal); return; }
+
+      const sectionEl = event.target.closest('[data-section]');
+      if (sectionEl) { setSection(sectionEl.dataset.section); return; }
 
       const editProperty = event.target.closest('[data-edit-property]');
-      if (editProperty) {
-        event.stopPropagation();
-        openPropertyForm(editProperty.dataset.editProperty);
-        return;
-      }
+      if (editProperty) { event.stopPropagation(); openPropertyForm(editProperty.dataset.editProperty); return; }
+
+      const upDel = event.target.closest('[data-up-del]');
+      if (upDel) { upDel.closest('.upgrade-row').remove(); updateUpgradeTotal(); return; }
+
+      const addProp = event.target.closest('[data-add-prop]');
+      if (addProp) { addPropertyFromCatalog(addProp.dataset.addProp); return; }
 
       const propertyEl = event.target.closest('[data-property]');
-      if (propertyEl) {
-        setPropertyFilter(propertyEl.dataset.property);
-        return;
-      }
+      if (propertyEl) { ui.propertyId = propertyEl.dataset.property; renderSidebar(); renderVehicles(); renderCollectionHeader(); return; }
 
       const carEl = event.target.closest('[data-car]');
-      if (carEl) {
-        openDetail(carEl.dataset.car);
-        return;
-      }
+      if (carEl) { openDetail(carEl.dataset.car); return; }
 
       const catalogItem = event.target.closest('[data-catalog-item]');
       if (catalogItem) {
@@ -1040,10 +1183,32 @@
       }
 
       const actionEl = event.target.closest('[data-action]');
-      if (actionEl) {
-        event.preventDefault();
-        handleAction(actionEl.dataset.action, actionEl);
+      if (actionEl) { event.preventDefault(); handleAction(actionEl.dataset.action, actionEl); }
+    });
+
+    document.addEventListener('change', (event) => {
+      if (event.target.matches('[data-own]')) {
+        const p = propertyById(event.target.dataset.own);
+        if (p) { p.owned = event.target.checked; saveState(); renderAll(); toast(p.owned ? `${p.name} — куплен` : `${p.name} — не куплен`, { type: 'ok', duration: 1600 }); }
+        return;
       }
+      if (event.target.matches('[data-up-bought], [data-up-price]')) {
+        updateUpgradeTotal();
+        return;
+      }
+      if (event.target.id === 'detail-move' && currentDetailId) {
+        const v = vehicleById(currentDetailId);
+        if (!v) return;
+        v.propertyId = event.target.value || null;
+        saveState(); renderAll(); renderDetail(v);
+        toast(`Перемещено: ${propertyName(v)}`, { type: 'ok', duration: 2000 });
+        return;
+      }
+      if (event.target.id === 'prop-types') { ui.pickType = event.target.value; renderPropertyPicker(); }
+    });
+
+    document.addEventListener('input', (event) => {
+      if (event.target.matches('[data-up-price]')) updateUpgradeTotal();
     });
 
     document.addEventListener('keydown', (event) => {
@@ -1054,10 +1219,7 @@
       }
       if (event.key === 'Enter' || event.key === ' ') {
         const card = event.target.closest('[data-car], [data-property], [data-catalog-item]');
-        if (card && event.target === card) {
-          event.preventDefault();
-          card.click();
-        }
+        if (card && event.target === card) { event.preventDefault(); card.click(); }
       }
     });
 
@@ -1065,96 +1227,68 @@
       const img = event.target;
       if (!(img instanceof HTMLImageElement)) return;
       const media = img.closest('.car-media, .detail-media, .form-media');
-      if (media) {
-        media.classList.add('is-empty');
-        img.style.display = 'none';
-      }
+      if (media) { media.classList.add('is-empty'); img.style.display = 'none'; }
     }, true);
 
-    // search / filters
     let searchTimer;
     $('#search').addEventListener('input', (event) => {
       clearTimeout(searchTimer);
       searchTimer = setTimeout(() => {
-        ui.q = event.target.value;
-        renderVehicles();
+        if (isRealty()) { ui.propQ = event.target.value; renderRealty(); renderCollectionHeader(); }
+        else { ui.q = event.target.value; renderVehicles(); }
       }, 120);
     });
 
-    $('#class-filter').addEventListener('change', (event) => {
-      ui.cls = event.target.value;
-      renderVehicles();
-    });
+    $('#class-filter').addEventListener('change', (event) => { ui.cls = event.target.value; renderVehicles(); });
+    $('#type-filter').addEventListener('change', (event) => { ui.propType = event.target.value; renderRealty(); renderCollectionHeader(); });
+    $('#sort').addEventListener('change', (event) => { ui.sort = event.target.value; renderVehicles(); });
 
-    $('#sort').addEventListener('change', (event) => {
-      ui.sort = event.target.value;
-      renderVehicles();
-    });
-
-    // vehicle form
     $('#vehicle-form').addEventListener('submit', saveVehicleForm);
     $('#form-image-file').addEventListener('change', async (event) => {
       const file = event.target.files?.[0];
       if (!file) return;
-      try {
-        const dataUrl = await compressImage(file);
-        setFormImage(dataUrl);
-        toast('Фото загружено', { type: 'ok', duration: 1800 });
-      } catch {
-        toast('Не удалось обработать изображение', { type: 'warn' });
-      }
+      try { setFormImage(await compressImage(file)); toast('Фото загружено', { type: 'ok', duration: 1800 }); }
+      catch { toast('Не удалось обработать изображение', { type: 'warn' }); }
       event.target.value = '';
     });
     $('#vehicle-form').elements.color.addEventListener('input', (event) => {
       $('#vehicle-form').elements.colorText.value = event.target.value;
     });
     $('#vehicle-form').elements.colorText.addEventListener('input', (event) => {
-      if (/^#[0-9a-f]{6}$/i.test(event.target.value.trim())) {
-        $('#vehicle-form').elements.color.value = event.target.value.trim();
-      }
+      if (/^#[0-9a-f]{6}$/i.test(event.target.value.trim())) $('#vehicle-form').elements.color.value = event.target.value.trim();
     });
     $('#form-delete').addEventListener('click', () => {
       const id = $('#form-delete').dataset.id;
-      askConfirm('Удалить машину?', 'Машина исчезнет из коллекции.', 'Удалить', () => deleteVehicle(id));
+      askConfirm('Удалить?', 'Запись исчезнет из коллекции.', 'Удалить', () => deleteVehicle(id));
     });
 
-    // property form
     $('#property-form').addEventListener('submit', savePropertyForm);
     $('#property-image-file').addEventListener('change', async (event) => {
       const file = event.target.files?.[0];
       if (!file) return;
-      try {
-        const dataUrl = await compressImage(file);
-        setPropertyImage(dataUrl);
-        toast('Фото загружено', { type: 'ok', duration: 1800 });
-      } catch {
-        toast('Не удалось обработать изображение', { type: 'warn' });
-      }
+      try { setPropertyImage(await compressImage(file)); toast('Фото загружено', { type: 'ok', duration: 1800 }); }
+      catch { toast('Не удалось обработать изображение', { type: 'warn' }); }
       event.target.value = '';
     });
-    $('#property-delete').addEventListener('click', () => {
-      const id = $('#property-delete').dataset.id;
-      openPropertyDeleteConfirm(id);
-    });
+    $('#property-delete').addEventListener('click', () => openPropertyDeleteConfirm($('#property-delete').dataset.id));
 
-    // catalog
-    $('#catalog-search').addEventListener('input', (event) => {
-      ui.catalogQ = event.target.value;
-      ui.catalogLimit = 48;
-      renderCatalog();
-    });
-    $('#catalog-class').addEventListener('change', (event) => {
-      ui.catalogCls = event.target.value;
-      ui.catalogLimit = 48;
-      renderCatalog();
-    });
-    $('#catalog-more-btn').addEventListener('click', () => {
-      ui.catalogLimit += 60;
-      renderCatalog();
-    });
+    $('#catalog-search').addEventListener('input', (event) => { ui.catalogQ = event.target.value; ui.catalogLimit = 48; renderCatalog(); });
+    $('#catalog-class').addEventListener('change', (event) => { ui.catalogCls = event.target.value; ui.catalogLimit = 48; renderCatalog(); });
+    $('#catalog-more-btn').addEventListener('click', () => { ui.catalogLimit += 60; renderCatalog(); });
     $('#catalog-add').addEventListener('click', addFromCatalog);
 
-    // confirm
+    $('#prop-search').addEventListener('input', (event) => { ui.pickQ = event.target.value; renderPropertyPicker(); });
+
+    $('#upgrades-add').addEventListener('click', () => {
+      const rows = readUpgradeRows();
+      rows.push({ id: uid('up'), name: '', price: 0, bought: true });
+      renderUpgradeRows(rows);
+      const last = $$('.up-name').pop();
+      last?.focus();
+    });
+    $('#upgrades-preset').addEventListener('click', restorePreset);
+    $('#upgrades-save').addEventListener('click', saveUpgrades);
+
     $('#confirm-ok').addEventListener('click', () => {
       const callback = confirmCallback;
       confirmCallback = null;
@@ -1162,27 +1296,12 @@
       callback?.();
     });
 
-    // import
     $('#import-file').addEventListener('change', (event) => {
       const file = event.target.files?.[0];
       if (file) importData(file);
       event.target.value = '';
     });
 
-    // detail move
-    document.addEventListener('change', (event) => {
-      if (event.target.id === 'detail-move' && currentDetailId) {
-        const v = vehicleById(currentDetailId);
-        if (!v) return;
-        v.propertyId = event.target.value || null;
-        saveState();
-        renderAll();
-        renderDetail(v);
-        toast(`Перемещено: ${propertyName(v)}`, { type: 'ok', duration: 2000 });
-      }
-    });
-
-    // clear image buttons
     document.addEventListener('click', (event) => {
       if (event.target.closest('[data-action="clear-image"]')) setFormImage('');
       if (event.target.closest('[data-action="clear-property-image"]')) setPropertyImage('');
@@ -1193,14 +1312,9 @@
     const p = propertyById(id);
     if (!p) return;
     const count = usedIn(id);
-    askConfirm(
-      'Удалить объект?',
-      count
-        ? `В «${p.name}» ${count} машин. Они останутся в коллекции и переедут в «Без гаража».`
-        : `«${p.name}» будет удалён.`,
-      'Удалить объект',
-      () => deleteProperty(id),
-    );
+    askConfirm('Удалить объект?',
+      count ? `В «${p.name}» ${count} машин. Они останутся в коллекции и переедут в «Без гаража».` : `«${p.name}» будет удалён.`,
+      'Удалить объект', () => deleteProperty(id));
   }
 
   function compressImage(file, maxSide = 900) {
@@ -1216,12 +1330,9 @@
             const canvas = document.createElement('canvas');
             canvas.width = Math.round(img.width * scale);
             canvas.height = Math.round(img.height * scale);
-            const ctx = canvas.getContext('2d');
-            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
             resolve(canvas.toDataURL('image/webp', 0.8));
-          } catch (err) {
-            reject(err);
-          }
+          } catch (err) { reject(err); }
         };
         img.src = reader.result;
       };
@@ -1232,16 +1343,11 @@
   /* ---------------- init ---------------- */
 
   function init() {
-    renderClassOptions();
     renderAll();
     bindEvents();
     if (!hadSavedState && state.vehicles.length && window.GTA_SEED_IS_DEMO === true) {
       setTimeout(() => {
-        toast('Это демо-коллекция. Очистите машины и добавьте свои — объекты останутся.', {
-          action: 'Очистить',
-          duration: 9000,
-          onAction: clearVehicles,
-        });
+        toast('Это демо-коллекция. Очистите транспорт и добавьте свои.', { action: 'Очистить', duration: 9000, onAction: clearVehicles });
       }, 1400);
     }
   }

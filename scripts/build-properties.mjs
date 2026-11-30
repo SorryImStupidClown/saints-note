@@ -1,0 +1,198 @@
+// Build data/properties.json: GTA Online property catalog with prices + upgrade presets.
+import fs from 'node:fs/promises';
+
+const texts = JSON.parse(await fs.readFile('data/properties-wikitext.json', 'utf8'));
+
+const TYPE_BY_PAGE = {
+  'Agencies': 'Агентство',
+  'Arcades': 'Аркада',
+  'Auto Shops': 'Автомастерская',
+  'Bail Offices': 'Офис залога',
+  'Bunkers': 'Бункер',
+  'Clubhouses': 'Байк-клуб',
+  'Facilities': 'Фасилити',
+  'Nightclubs': 'Ночной клуб',
+  'Offices': 'Офис',
+  'Office Garages': 'Гараж офиса',
+  'Salvage Yards': 'Свалка',
+  'Warehouses': 'Склад',
+  'Vehicle Warehouses': 'Склад транспорта',
+  'Hangars': 'Ангар',
+  'Smoke on the Water (GTA Online)': 'Магазин',
+  'Hands On Car Wash (GTA Online)': 'Мойка',
+  'Higgins Helitours (GTA Online)': 'Вертодром',
+  'Methamphetamine Lab': 'Лаборатория',
+};
+
+const strip = (s) => String(s || '')
+  .replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, '')
+  .replace(/<ref[^>]*\/>/gi, '')
+  .replace(/\{\{Small\|([^}]*)\}\}/gi, '$1')
+  .replace(/\{\{Gallery[\s\S]*?\}\}/gi, ' ')
+  .replace(/\{\{DLC\|([^}]*)\}\}/gi, '$1')
+  .replace(/\{\{[^}]*\}\}/g, ' ')
+  .replace(/\[\[File:[^\]]*\]\]/gi, ' ')
+  .replace(/\[\[[^\]|]*\|([^\]]*)\]\]/g, '$1')
+  .replace(/\[\[([^\]]*)\]\]/g, '$1')
+  .replace(/'''?/g, '')
+  .replace(/<br\s*\/?>/gi, ' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/&nbsp;/g, ' ')
+  .replace(/"/g, '')
+  .replace(/\s+/g, ' ')
+  .trim();
+
+const money = (s) => {
+  const nums = [...String(s).matchAll(/\$\s*([\d,]{3,})/g)].map((m) => Number(m[1].replace(/,/g, ''))).filter((n) => n >= 1000);
+  if (!nums.length) return null;
+  return { min: Math.min(...nums), max: Math.max(...nums) };
+};
+
+const slug = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').slice(0, 60);
+
+function rowsOf(table) {
+  return table.split(/\n\|-\s*\n/).slice(1).map((r) => {
+    const cells = [];
+    let current = null;
+    for (const line of r.split('\n')) {
+      if (line.startsWith('|}')) break;
+      if (line.startsWith('|') && !line.startsWith('|+')) {
+        const body = line.slice(1);
+        const sep = body.indexOf('|');
+        const head = sep === -1 ? '' : body.slice(0, sep);
+        const looksAttr = /^(class|style|colspan|rowspan|width|align|scope)\s*=|^\s*$/.test(head) || /colspan|rowspan/.test(head);
+        const value = looksAttr && sep !== -1 ? body.slice(sep + 1) : body;
+        if (current !== null) cells.push(current);
+        current = value;
+      } else if (current !== null) {
+        current += '\n' + line;
+      }
+    }
+    if (current !== null) cells.push(current);
+    return cells.map(strip).filter((c) => c && !/^(\d+px|thumb|center)/.test(c));
+  }).filter((cells) => cells.length);
+}
+
+const tables = (text) => [...text.matchAll(/\{\|[\s\S]*?\n\|\}/g)].map((m) => m[0]);
+
+function headOf(table) {
+  const out = [];
+  for (const line of table.split('\n')) {
+    if (line.startsWith('{|') || line.startsWith('|-')) continue;
+    if (line.startsWith('|+')) { out.push(strip(line.slice(2))); continue; }
+    if (line.startsWith('!')) { out.push(...line.slice(1).split('!!').map(strip)); continue; }
+    break;
+  }
+  return out.join(' | ');
+}
+
+const NAMEISH = /(location|name|bunker|clubhouse|facility|agency|arcade|salvage|office|warehouse|garage|hangar|shop|interior)/i;
+const REJECT = /(option|customization|interior|lighting|style|scheme|mural|floor|equipment|staff|security|upgrade|beverage)/i;
+
+const properties = [];
+const upgrades = {};
+const report = [];
+const perPageCount = {};
+
+function add(name, type, price, extra = {}) {
+  let clean = strip(name).replace(/\s*Formerly:.*$/i, '').replace(/\s*:\s*$/, '').replace(/\s+/g, ' ').trim();
+  if (!clean || clean.length < 3) return false;
+  if (/^(price|location|name|image|description|option)$/i.test(clean)) return false;
+  if (clean.length > 70) return false;
+  const p = {
+    id: slug(clean),
+    name: clean,
+    type,
+    location: extra.location || '',
+    price: price?.min || 0,
+    priceMax: price && price.max > price.min ? price.max : 0,
+    capacity: extra.capacity || 0,
+    page: extra.page || '',
+  };
+  if (properties.some((x) => x.id === p.id)) return false;
+  properties.push(p);
+  return true;
+}
+
+/* ---- aggregate pages: one row per purchasable location ---- */
+for (const [page, type] of Object.entries(TYPE_BY_PAGE)) {
+  const text = texts[page];
+  if (!text) { report.push(`${page}: нет текста`); continue; }
+  const all = tables(text);
+  let cand = all.filter((t) => /price/i.test(headOf(t)) && NAMEISH.test(headOf(t)) && !REJECT.test(headOf(t)));
+  const withLoc = cand.filter((t) => /location/i.test(headOf(t)));
+  if (withLoc.length) cand = withLoc;
+  if (!cand.length) { report.push(`${page}: нет таблицы локаций`); continue; }
+
+  let added = 0;
+  for (const table of cand) {
+    for (const cells of rowsOf(table)) {
+      const priceCell = cells.find((c) => /\$\s*[\d,]{3,}/.test(c));
+      if (!priceCell) continue;
+      if (add(cells[0], type, money(priceCell), { page })) added++;
+    }
+  }
+  perPageCount[page] = added;
+  report.push(`${page} → ${type}: ${added}`);
+
+  const up = all.find((t) => /option/i.test(headOf(t)) && /price/i.test(headOf(t)));
+  if (up) {
+    const list = [];
+    let group = '';
+    for (const cells of rowsOf(up)) {
+      const priceCell = cells.find((c) => /\$\s*[\d,]{3,}/.test(c));
+      if (!priceCell) continue;
+      const price = money(priceCell);
+      if (!price) continue;
+      const first = cells[0] || '';
+      const wide = cells.length >= 4;
+      if (wide && first && !/\$\s*[\d,]/.test(first)) group = first;
+      let nm = !group ? first
+        : (first === group ? first : `${group}: ${first}`);
+      nm = nm.replace(/^\s*:\s*/, '').replace(/\s*:\s*$/, '').trim();
+      if (!nm || nm.length > 64) continue;
+      if (!list.some((u) => u.name === nm)) list.push({ name: nm, price: price.min, priceMax: price.max > price.min ? price.max : 0 });
+    }
+    if (list.length) { upgrades[type] = list; report.push(`   улучшения: ${list.length}`); }
+  }
+}
+
+/* ---- infobox fallback: houses, garages, single-location businesses ---- */
+for (const [page, text] of Object.entries(texts)) {
+  if (TYPE_BY_PAGE[page] && perPageCount[page]) continue;
+  const m = text.match(/\{\{Infobox (?:location|safehouse)/i);
+  if (!m) continue;
+  const ib = text.slice(m.index);
+  const field = (name) => {
+    const re = new RegExp('\\|\\s*' + name + '\\s*=([\\s\\S]*?)(?=\\n\\|\\s*[a-z_]+\\s*=|\\n\\}\\})', 'i');
+    return strip((ib.match(re) || [])[1] || '');
+  };
+  const rawPrice = field('price');
+  if (!rawPrice) continue;
+  const price = money(rawPrice);
+  if (!price) continue;
+  const style = field('style');
+  const garageField = field('garage') || field('garagecap');
+  const capacity = Number((garageField.match(/(\d+)\s*(?:vehicle|car)/i) || [])[1] || 0);
+  const type = /garage/i.test(style) ? 'Гараж'
+    : /apartment|penthouse/i.test(style) ? 'Апартаменты'
+    : /house|mansion|villa/i.test(style) ? 'Дом'
+    : TYPE_BY_PAGE[page] || 'Дом';
+  const title = field('name').replace(/^\d+px\s*/i, '') || page;
+  add(title || page, type, price, { page, capacity });
+  report.push(`${page} (infobox) → ${type}`);
+}
+
+/* ---- defaults for capacities by type ---- */
+const CAP = { 'Апартаменты': 10, 'Дом': 10, 'Гараж': 10, 'Офис': 0, 'Гараж офиса': 20, 'Бункер': 0, 'Фасилити': 0, 'Ночной клуб': 0, 'Аркада': 10, 'Агентство': 20, 'Автомастерская': 10, 'Байк-клуб': 10, 'Свалка': 10, 'Ангар': 20, 'Склад': 0, 'Склад транспорта': 0, 'Офис залога': 0, 'Магазин': 0, 'Мойка': 0, 'Вертодром': 0, 'Лаборатория': 0 };
+for (const p of properties) if (!p.capacity && CAP[p.type]) p.capacity = CAP[p.type];
+
+properties.sort((a, b) => a.type.localeCompare(b.type, 'ru') || a.name.localeCompare(b.name, 'ru'));
+await fs.writeFile('data/properties.json', JSON.stringify({ properties, upgrades }, null, 1));
+
+const byType = {};
+for (const p of properties) byType[p.type] = (byType[p.type] || 0) + 1;
+console.log('properties', properties.length, 'types', Object.keys(byType).length);
+console.log(byType);
+console.log('upgrades', Object.entries(upgrades).map(([k, v]) => `${k}:${v.length}`).join(', '));
+console.log(report.join('\n'));
