@@ -638,50 +638,68 @@
     return { title: v.name, type: v.class, list: v.upgrades, preset: LARGE[v.catalogId]?.upgrades || [] };
   }
 
+  let upgradeDraft = [];
+
+  function mergeWithPreset(preset, stored) {
+    const rows = [];
+    const used = new Set();
+    for (const p of preset) {
+      const st = (stored || []).find((u) => u.name.toLowerCase() === p.name.toLowerCase());
+      if (st) used.add(st.id);
+      rows.push({
+        id: st?.id || uid('up'),
+        name: p.name,
+        price: st ? st.price : p.price,
+        bought: st ? st.bought : false,
+        fromPreset: true,
+      });
+    }
+    for (const st of stored || []) {
+      if (!used.has(st.id)) rows.push({ id: st.id, name: st.name, price: st.price, bought: st.bought, fromPreset: false });
+    }
+    return rows;
+  }
+
   function openUpgrades(kind, id) {
     const data = upgradesFor(kind, id);
     if (!data) return;
     upgradeTarget = { kind, id };
     $('#upgrades-title').textContent = data.title;
     $('#upgrades-kicker').textContent = kind === 'property' ? 'Улучшения объекта' : 'Улучшения транспорта';
-    $('#upgrades-summary').textContent = data.preset.length ? `В каталоге ${data.preset.length} типовых улучшений` : 'Готового набора нет — добавьте свои';
-    renderUpgradeRows(data.list);
+    $('#upgrades-summary').textContent = data.preset.length
+      ? `Список из каталога: ${data.preset.length} шт. Отметьте купленное — цена подставится сама, её можно изменить.`
+      : 'Готового набора нет — добавьте свои строки.';
+    upgradeDraft = mergeWithPreset(data.preset, data.list);
+    renderUpgradeRows();
     openModal('modal-upgrades');
   }
 
-  function renderUpgradeRows(list) {
-    $('#upgrades-list').innerHTML = (list || []).map((u) => `
-      <div class="upgrade-row">
+  function renderUpgradeRows() {
+    $('#upgrades-list').innerHTML = upgradeDraft.map((u, i) => `
+      <div class="upgrade-row" data-i="${i}">
         <label class="up-check"><input type="checkbox" data-up-bought ${u.bought ? 'checked' : ''}></label>
-        <input class="up-name" data-up-name value="${esc(u.name)}" placeholder="Название" maxlength="60">
-        <input class="up-price" data-up-price value="${u.price || ''}" inputmode="numeric" placeholder="Цена">
+        ${u.fromPreset
+          ? `<span class="up-static" title="${esc(u.name)}">${esc(u.name)}</span>`
+          : `<input class="up-name" data-up-name value="${esc(u.name)}" placeholder="Название" maxlength="60">`}
+        <input class="up-price" data-up-price value="${u.price ? moneyFmt.format(Math.round(u.price)) : ''}" inputmode="numeric" placeholder="Цена">
         <button type="button" class="icon-btn up-del" data-up-del aria-label="Удалить">
           <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
         </button>
-      </div>`).join('') || '<p class="muted" style="padding:8px 0">Пока пусто — добавьте улучшение или верните пресет.</p>';
+      </div>`).join('') || '<p class="muted" style="padding:8px 0">Пока пусто — добавьте улучшение.</p>';
     updateUpgradeTotal();
   }
 
   function updateUpgradeTotal() {
-    const sum = $$('.upgrade-row').reduce((acc, row) => {
-      const on = $('[data-up-bought]', row);
-      return acc + (on && on.checked ? money($('[data-up-price]', row)) : 0);
-    }, 0);
-    $('#upgrades-total').textContent = fmtCompact(sum);
-  }
-
-  function readUpgradeRows() {
-    return $$('.upgrade-row').map((row) => ({
-      id: uid('up'),
-      name: $('[data-up-name]', row).value.trim() || 'Улучшение',
-      price: money($('[data-up-price]', row)),
-      bought: $('[data-up-bought]', row).checked,
-    })).filter((u) => u.name || u.price);
+    const sum = upgradeDraft.filter((u) => u.bought).reduce((acc, u) => acc + (Number(u.price) || 0), 0);
+    const bought = upgradeDraft.filter((u) => u.bought).length;
+    $('#upgrades-total').textContent = fmtCompact(sum) + (bought ? ` · ${bought} шт.` : '');
   }
 
   function saveUpgrades() {
     if (!upgradeTarget) return;
-    const list = readUpgradeRows();
+    const list = upgradeDraft
+      .filter((u) => u.fromPreset || String(u.name || '').trim())
+      .map((u) => ({ id: u.id, name: String(u.name || '').trim() || 'Улучшение', price: Number(u.price) || 0, bought: Boolean(u.bought) }));
     const target = upgradeTarget.kind === 'property' ? propertyById(upgradeTarget.id) : vehicleById(upgradeTarget.id);
     if (!target) return;
     target.upgrades = list;
@@ -691,6 +709,7 @@
     if (currentDetailId && upgradeTarget.kind === 'vehicle') renderDetail(vehicleById(currentDetailId));
     toast('Улучшения сохранены', { type: 'ok' });
     upgradeTarget = null;
+    upgradeDraft = [];
   }
 
   function restorePreset() {
@@ -698,13 +717,9 @@
     const data = upgradesFor(upgradeTarget.kind, upgradeTarget.id);
     const preset = data?.preset || [];
     if (!preset.length) { toast('Готового набора нет', { type: 'warn' }); return; }
-    const current = readUpgradeRows();
-    const merged = preset.map((u) => {
-      const was = current.find((c) => c.name.toLowerCase() === u.name.toLowerCase());
-      return { id: uid('up'), name: u.name, price: u.price, bought: was ? was.bought : false };
-    });
-    for (const c of current) if (!merged.some((m) => m.name.toLowerCase() === c.name.toLowerCase())) merged.push(c);
-    renderUpgradeRows(merged);
+    upgradeDraft = mergeWithPreset(preset, upgradeDraft);
+    renderUpgradeRows();
+    toast('Список обновлён из каталога', { type: 'ok', duration: 1800 });
   }
 
   /* ---------------- vehicle catalog ---------------- */
@@ -1276,10 +1291,8 @@
         closeModal($('#modal-catalog'));
         openVehicleForm('', { propertyId: allowsProperty() ? ($('#catalog-property').value || '') : '' });
         break;
-      case 'add-property':
-        closeModal($('#modal-propcatalog'));
-        openPropertyForm();
-        break;
+      case 'add-property': openPropertyPicker(); break;
+      case 'manual-property': closeModal($('#modal-propcatalog')); openPropertyForm(); break;
       case 'edit-upgrades':
         if (el.dataset.kind === 'vehicle') { closeModal($('#modal-detail')); }
         openUpgrades(el.dataset.kind, el.dataset.id);
@@ -1324,7 +1337,12 @@
       if (editProperty) { event.stopPropagation(); openPropertyForm(editProperty.dataset.editProperty); return; }
 
       const upDel = event.target.closest('[data-up-del]');
-      if (upDel) { upDel.closest('.upgrade-row').remove(); updateUpgradeTotal(); return; }
+      if (upDel) {
+        const i = Number(upDel.closest('.upgrade-row').dataset.i);
+        upgradeDraft.splice(i, 1);
+        renderUpgradeRows();
+        return;
+      }
 
       const pickType = event.target.closest('[data-pick-type]');
       if (pickType) {
@@ -1368,7 +1386,9 @@
         if (p) { p.owned = event.target.checked; saveState(); renderAll(); toast(p.owned ? `${p.name} — куплен` : `${p.name} — не куплен`, { type: 'ok', duration: 1600 }); }
         return;
       }
-      if (event.target.matches('[data-up-bought], [data-up-price]')) {
+      if (event.target.matches('[data-up-bought]')) {
+        const i = Number(event.target.closest('.upgrade-row').dataset.i);
+        if (upgradeDraft[i]) upgradeDraft[i].bought = event.target.checked;
         updateUpgradeTotal();
         return;
       }
@@ -1391,7 +1411,15 @@
     });
 
     document.addEventListener('input', (event) => {
-      if (event.target.matches('[data-up-price]')) updateUpgradeTotal();
+      const row = event.target.closest('.upgrade-row');
+      if (!row) return;
+      const i = Number(row.dataset.i);
+      if (!upgradeDraft[i]) return;
+      if (event.target.matches('[data-up-price]')) {
+        upgradeDraft[i].price = money(event.target);
+        updateUpgradeTotal();
+      }
+      if (event.target.matches('[data-up-name]')) upgradeDraft[i].name = event.target.value;
     });
 
     document.addEventListener('keydown', (event) => {
@@ -1469,11 +1497,9 @@
     $('#prop-add').addEventListener('click', addPickedProperty);
 
     $('#upgrades-add').addEventListener('click', () => {
-      const rows = readUpgradeRows();
-      rows.push({ id: uid('up'), name: '', price: 0, bought: true });
-      renderUpgradeRows(rows);
-      const last = $$('.up-name').pop();
-      last?.focus();
+      upgradeDraft.push({ id: uid('up'), name: '', price: 0, bought: true, fromPreset: false });
+      renderUpgradeRows();
+      $$('.up-name').pop()?.focus();
     });
     $('#upgrades-preset').addEventListener('click', restorePreset);
     $('#upgrades-save').addEventListener('click', saveUpgrades);

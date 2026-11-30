@@ -68,6 +68,27 @@ const headOf = (table) => {
   return out.join(' | ');
 };
 
+// Курируемые «магазинные» улучшения (Warstock / Freakshop / мастерские), без тюнинга LSC.
+const CURATED = {
+  'terrorbyte': [
+    ['Turret Station', 297000], ['Drone Station', 815000], ['Weapon Workshop', 245000],
+    ['Specialized Workshop', 495000], ['Collectible Scanner', 1290000], ['Silent Running', 425000],
+    ['Missile Lock-On Jammer', 425000], ['Master Control Terminal', 1250000],
+  ],
+  'kosatka': [
+    ['Sonar Station', 1200000], ['Guided Missiles', 1900000], ['Weapon Workshop', 350000],
+    ['Sparrow', 1815000], ['Kraken Avisa', 1545000],
+  ],
+  'avenger': [
+    ['Operations Terminal', 1450000], ['Mammoth Avenger Thruster', 1250000], ['Autopilot Defenses', 50000],
+    ['Stealth Module', 350000], ['Missile Lock-on Jammer', 350000], ['Front, Top and Rear Turrets', 240000],
+    ['Missile Launchers', 240000], ['Gun Turret', 200000], ['Vehicle Workshop', 755000], ['Weapon Workshop', 245000],
+  ],
+  'brickade-6x6': [
+    ['Acid Lab Equipment', 250000],
+  ],
+};
+
 const isLarge = (c) => LARGE_CLASSES.has(c.class) || LARGE_EXTRA.includes(c.name);
 
 // оставляем только «системные» улучшения, а не кузовной тюнинг
@@ -79,31 +100,8 @@ let totalUpgrades = 0;
 
 for (const c of catalog) {
   if (!isLarge(c)) continue;
-  const text = wt[c.page] || '';
-  const entry = { upgrades: [] };
-  if (text) {
-    const cand = tables(text).filter((t) => /price|cost/i.test(headOf(t)) && /option|modification|section|category/i.test(headOf(t)));
-    const table = cand[cand.length - 1];
-    if (table) {
-      let group = '';
-      for (const cells of rowsOf(table)) {
-        const priceCell = cells.find((x) => /\$\s*[\d,]{3,}/.test(x));
-        if (!priceCell) continue;
-        const price = money(priceCell);
-        if (!price) continue;
-        const texts2 = cells.filter((x) => x !== priceCell && !/\$\s*[\d,]{3,}/.test(x) && /[A-Za-zА-Яа-я]/.test(x) && x.length <= 48);
-        const first = texts2[0] || '';
-        if (texts2.length >= 2) group = first;
-        const nm = texts2.length >= 2 ? first : (first === group ? first : `${group}: ${first}`);
-        let clean = nm.replace(/\s*:\s*$/, '').trim();
-        if (!clean || clean.length > 60) continue;
-        if (!SPECIAL.test(clean)) continue;
-        clean = clean.replace(/^:\s*/, '');
-        if (entry.upgrades.some((u) => u.name === clean)) continue;
-        entry.upgrades.push({ name: clean, price: price.min, priceMax: price.max > price.min ? price.max : 0 });
-      }
-    }
-  }
+  const curated = CURATED[c.id] || [];
+  const entry = { upgrades: curated.map(([name, price]) => ({ name, price, priceMax: 0 })) };
   if (entry.upgrades.length) { withUpgrades++; totalUpgrades += entry.upgrades.length; }
   large[c.id] = entry;
 }

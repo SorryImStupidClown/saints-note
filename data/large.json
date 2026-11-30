@@ -1,435 +1,50 @@
 {
  "apocalypse-cerberus": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor",
-    "price": 55000,
-    "priceMax": 110000
-   },
-   {
-    "name": "Armor Plating: Reinforced Armor",
-    "price": 87500,
-    "priceMax": 175000
-   },
-   {
-    "name": "Armor Plating: Heavy Armor",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Weapons",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Ram",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Ram",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Heavy Ram",
-    "price": 255000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Scoop",
-    "price": 295000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Scoop",
-    "price": 337500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Large Scoop",
-    "price": 389500,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Kinetic",
-    "price": 135000,
-    "priceMax": 270000
-   },
-   {
-    "name": "Proximity Mine: Spike",
-    "price": 79000,
-    "priceMax": 158000
-   },
-   {
-    "name": "Proximity Mine: EMP",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Proximity Mine: Slick",
-    "price": 99000,
-    "priceMax": 198000
-   },
-   {
-    "name": "Proximity Mine: Sticky",
-    "price": 125000,
-    "priceMax": 250000
-   },
-   {
-    "name": "Secondary Weapons",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Secondary Weapons: Passenger Flamethrower",
-    "price": 650000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "future-shock-cerberus": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor",
-    "price": 55000,
-    "priceMax": 110000
-   },
-   {
-    "name": "Armor Plating: Reinforced Armor",
-    "price": 87500,
-    "priceMax": 175000
-   },
-   {
-    "name": "Armor Plating: Heavy Armor",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Weapons",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Ram",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Ram",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Heavy Ram",
-    "price": 255000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Scoop",
-    "price": 295000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Scoop",
-    "price": 337500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Large Scoop",
-    "price": 389500,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Kinetic",
-    "price": 135000,
-    "priceMax": 270000
-   },
-   {
-    "name": "Proximity Mine: Spike",
-    "price": 79000,
-    "priceMax": 158000
-   },
-   {
-    "name": "Proximity Mine: EMP",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Proximity Mine: Slick",
-    "price": 99000,
-    "priceMax": 198000
-   },
-   {
-    "name": "Proximity Mine: Sticky",
-    "price": 125000,
-    "priceMax": 250000
-   },
-   {
-    "name": "Secondary Weapons",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Secondary Weapons: Passenger Flamethtower",
-    "price": 650000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "nightmare-cerberus": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor",
-    "price": 55000,
-    "priceMax": 110000
-   },
-   {
-    "name": "Weapons",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Ram",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Ram",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Scoop Brands: Pump & Run Gymnasium.",
-    "price": 295000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Scoop",
-    "price": 337500,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Kinetic",
-    "price": 135000,
-    "priceMax": 270000
-   },
-   {
-    "name": "Proximity Mine: Spike",
-    "price": 79000,
-    "priceMax": 158000
-   },
-   {
-    "name": "Proximity Mine: EMP",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Proximity Mine: Slick",
-    "price": 99000,
-    "priceMax": 198000
-   },
-   {
-    "name": "Proximity Mine: Sticky",
-    "price": 125000,
-    "priceMax": 250000
-   },
-   {
-    "name": "Secondary Weapons",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Secondary Weapons: Passenger Flamethtower",
-    "price": 650000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "hauler-custom": {
   "upgrades": []
  },
  "mule-custom": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 1000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor Plating",
-    "price": 55000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Reinforced Riot Armor",
-    "price": 87500,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Heavy Armor Plating",
-    "price": 150000,
-    "priceMax": 0
-   },
-   {
-    "name": "Turbo: Proximity Mine*",
-    "price": 99000,
-    "priceMax": 0
-   },
-   {
-    "name": "Secondary Weapons",
-    "price": 1000,
-    "priceMax": 0
-   },
-   {
-    "name": "Secondary Weapons: Remote Grenade Launcher",
-    "price": 285000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons",
-    "price": 1000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Machine Gun",
-    "price": 115000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Missiles",
-    "price": 205000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Light Smoke",
-    "price": 1500,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Dark Smoke",
-    "price": 3500,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Limo",
-    "price": 5000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "phantom-wedge": {
   "upgrades": []
  },
  "pounder-custom": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 1000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor Plating",
-    "price": 55000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Reinforced Riot Armor",
-    "price": 87500,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Heavy Armor Plating",
-    "price": 150000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons",
-    "price": 1000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Remote Grenade Launcher",
-    "price": 285000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Proximity Mine*",
-    "price": 99000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons",
-    "price": 1000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Mounted Miniguns",
-    "price": 115000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Mounted Missiles",
-    "price": 205000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Remote Missile Battery",
-    "price": 285000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Light Smoke",
-    "price": 1500,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Dark Smoke",
-    "price": 3500,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Limo",
-    "price": 5000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "stockade": {
   "upgrades": []
  },
  "terrorbyte": {
   "upgrades": [
+   {
+    "name": "Turret Station",
+    "price": 297000,
+    "priceMax": 0
+   },
+   {
+    "name": "Drone Station",
+    "price": 815000,
+    "priceMax": 0
+   },
+   {
+    "name": "Weapon Workshop",
+    "price": 245000,
+    "priceMax": 0
+   },
+   {
+    "name": "Specialized Workshop",
+    "price": 495000,
+    "priceMax": 0
+   },
    {
     "name": "Collectible Scanner",
     "price": 1290000,
@@ -447,7 +62,7 @@
    },
    {
     "name": "Master Control Terminal",
-    "price": 125000,
+    "price": 1250000,
     "priceMax": 0
    }
   ]
@@ -461,68 +76,8 @@
  "brickade-6x6": {
   "upgrades": [
    {
-    "name": "Armor Plating",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Heavy Armor",
-    "price": 55000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Kinetic",
-    "price": 135000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Spike",
-    "price": 79000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: EMP",
-    "price": 150000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Slick",
-    "price": 99000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Sticky",
-    "price": 125000,
-    "priceMax": 0
-   },
-   {
-    "name": "Ram Weapons",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Ram Weapons: Light Ram",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Ram Weapons: Reinforced Ram",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Ram Weapons: Heavy Ram",
-    "price": 255000,
-    "priceMax": 0
-   },
-   {
-    "name": "Ram Weapons: Large Scoop",
-    "price": 295000,
+    "name": "Acid Lab Equipment",
+    "price": 250000,
     "priceMax": 0
    }
   ]
@@ -561,57 +116,10 @@
   "upgrades": []
  },
  "anti-aircraft-trailer": {
-  "upgrades": [
-   {
-    "name": "Weapons",
-    "price": 78500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Homing Missile Battery* ?",
-    "price": 198000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Dual 20mm Flak*",
-    "price": 155000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "apc": {
-  "upgrades": [
-   {
-    "name": "Livery: Proximity Mine*",
-    "price": 99000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons",
-    "price": 78500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: SAM Battery* ?",
-    "price": 198000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Smoke",
-    "price": 1500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Dark Smoke",
-    "price": 3500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Limo",
-    "price": 5000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "barracks": {
   "upgrades": []
@@ -623,88 +131,7 @@
   "upgrades": []
  },
  "barrage": {
-  "upgrades": [
-   {
-    "name": "Turret Bracket",
-    "price": 2500,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Carbon Detail",
-    "price": 5500,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Riot Frame",
-    "price": 8000,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Reinforced Frame",
-    "price": 10500,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Carbon Reinforced Frame",
-    "price": 14000,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: None",
-    "price": 1500,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Bed Rack",
-    "price": 1700,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Durbar Rack",
-    "price": 2000,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Bed Rack w/ Duffle Bags",
-    "price": 2750,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Durbar Rack w/ Weapons Crate",
-    "price": 3300,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Durbar Rack w/ Ammo Box",
-    "price": 3900,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Utility Upgrade",
-    "price": 4350,
-    "priceMax": 0
-   },
-   {
-    "name": "Turret Bracket: Utility Upgrade 2",
-    "price": 5000,
-    "priceMax": 0
-   },
-   {
-    "name": "Turbo: Top .50 Cal Minigun",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Turbo: Rear .50 Cal Minigun",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Turbo: Rear 40mm Grenade Launcher",
-    "price": 100000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "chernobog": {
   "upgrades": []
@@ -713,452 +140,111 @@
   "upgrades": []
  },
  "half-track": {
-  "upgrades": [
-   {
-    "name": "Armor: Light Armor Plating",
-    "price": 1100,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor: Medium Armor Plating",
-    "price": 1350,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor: Heavy Armor Plating",
-    "price": 1500,
-    "priceMax": 0
-   },
-   {
-    "name": "Livery: Proximity Mine*",
-    "price": 99000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons",
-    "price": 78500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Quad 20mm Autocannon*",
-    "price": 198000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Smoke",
-    "price": 1500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Dark Smoke",
-    "price": 3500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Limo",
-    "price": 5000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "invade-and-persuade-tank": {
-  "upgrades": [
-   {
-    "name": "Weapons",
-    "price": 1000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Flame Thrower",
-    "price": 115000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Rocket Launcher",
-    "price": 205000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Plasma Cannon",
-    "price": 285000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "rhino-tank": {
   "upgrades": []
  },
  "apocalypse-scarab": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor",
-    "price": 55000,
-    "priceMax": 110000
-   },
-   {
-    "name": "Armor Plating: Reinforced Armor",
-    "price": 87500,
-    "priceMax": 175000
-   },
-   {
-    "name": "Armor Plating: Heavy Armor",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Engine: Entrenching Equipment",
-    "price": 1150,
-    "priceMax": 0
-   },
-   {
-    "name": "Engine: Long Range Equipment",
-    "price": 2850,
-    "priceMax": 5700
-   },
-   {
-    "name": "Weapons",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Ram",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Ram",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Heavy Ram",
-    "price": 255000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Scoop",
-    "price": 295000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Scoop",
-    "price": 337500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Large Scoop",
-    "price": 389500,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Mounted .50 Cal (Rusted)",
-    "price": 297000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Mounted .50 Cal (Clean)",
-    "price": 325000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Kinetic",
-    "price": 135000,
-    "priceMax": 270000
-   },
-   {
-    "name": "Proximity Mine: Spike",
-    "price": 79000,
-    "priceMax": 158000
-   },
-   {
-    "name": "Proximity Mine: EMP",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Proximity Mine: Slick",
-    "price": 99000,
-    "priceMax": 198000
-   },
-   {
-    "name": "Proximity Mine: Sticky",
-    "price": 125000,
-    "priceMax": 250000
-   }
-  ]
+  "upgrades": []
  },
  "future-shock-scarab": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor",
-    "price": 55000,
-    "priceMax": 110000
-   },
-   {
-    "name": "Armor Plating: Reinforced Armor",
-    "price": 87500,
-    "priceMax": 175000
-   },
-   {
-    "name": "Armor Plating: Heavy Armor",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Weapons",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Ram",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Ram",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Heavy Ram",
-    "price": 255000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Scoop",
-    "price": 295000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Scoop",
-    "price": 337500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Large Scoop",
-    "price": 389500,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Mounted .50 Cal (Clean)",
-    "price": 297000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: 40W Phased Plasma Turrets",
-    "price": 325000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Kinetic",
-    "price": 135000,
-    "priceMax": 270000
-   },
-   {
-    "name": "Proximity Mine: Spike",
-    "price": 79000,
-    "priceMax": 158000
-   },
-   {
-    "name": "Proximity Mine: EMP",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Proximity Mine: Slick",
-    "price": 99000,
-    "priceMax": 198000
-   },
-   {
-    "name": "Proximity Mine: Sticky",
-    "price": 125000,
-    "priceMax": 250000
-   }
-  ]
+  "upgrades": []
  },
  "nightmare-scarab": {
-  "upgrades": [
-   {
-    "name": "Armor Plating",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Armor Plating: Light Armor",
-    "price": 55000,
-    "priceMax": 110000
-   },
-   {
-    "name": "Armor Plating: Reinforced Armor",
-    "price": 87500,
-    "priceMax": 175000
-   },
-   {
-    "name": "Engine: Entrenching Equipment",
-    "price": 1150,
-    "priceMax": 0
-   },
-   {
-    "name": "Engine: Long Range Equipment",
-    "price": 2850,
-    "priceMax": 5700
-   },
-   {
-    "name": "Weapons",
-    "price": 20000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Ram",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Ram",
-    "price": 225000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Heavy Ram",
-    "price": 255000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Light Scoop",
-    "price": 295000,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Reinforced Scoop",
-    "price": 337500,
-    "priceMax": 0
-   },
-   {
-    "name": "Weapons: Large Scoop Brands: Orang-O-Tang.",
-    "price": 389500,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Mounted .50 Cal (Clean)",
-    "price": 297000,
-    "priceMax": 0
-   },
-   {
-    "name": "Primary Weapons: Mounted .50 Cal (Painted)",
-    "price": 325000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine",
-    "price": 50000,
-    "priceMax": 0
-   },
-   {
-    "name": "Proximity Mine: Kinetic",
-    "price": 135000,
-    "priceMax": 270000
-   },
-   {
-    "name": "Proximity Mine: Spike",
-    "price": 79000,
-    "priceMax": 158000
-   },
-   {
-    "name": "Proximity Mine: EMP",
-    "price": 150000,
-    "priceMax": 300000
-   },
-   {
-    "name": "Proximity Mine: Slick",
-    "price": 99000,
-    "priceMax": 198000
-   },
-   {
-    "name": "Proximity Mine: Sticky",
-    "price": 125000,
-    "priceMax": 250000
-   }
-  ]
+  "upgrades": []
  },
  "thruster": {
-  "upgrades": [
-   {
-    "name": "Livery: Dual .50 Cal Miniguns",
-    "price": 195000,
-    "priceMax": 0
-   },
-   {
-    "name": "Livery: Missiles",
-    "price": 240000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "tm-02-khanjali": {
-  "upgrades": [
-   {
-    "name": "Engine: Proximity Mine*",
-    "price": 75000,
-    "priceMax": 0
-   },
-   {
-    "name": "Livery: Railgun Cannon",
-    "price": 300000,
-    "priceMax": 0
-   },
-   {
-    "name": "Livery: Remote Grenade Launcher",
-    "price": 300000,
-    "priceMax": 0
-   }
-  ]
+  "upgrades": []
  },
  "vetir": {
   "upgrades": []
  },
  "kosatka": {
-  "upgrades": []
+  "upgrades": [
+   {
+    "name": "Sonar Station",
+    "price": 1200000,
+    "priceMax": 0
+   },
+   {
+    "name": "Guided Missiles",
+    "price": 1900000,
+    "priceMax": 0
+   },
+   {
+    "name": "Weapon Workshop",
+    "price": 350000,
+    "priceMax": 0
+   },
+   {
+    "name": "Sparrow",
+    "price": 1815000,
+    "priceMax": 0
+   },
+   {
+    "name": "Kraken Avisa",
+    "price": 1545000,
+    "priceMax": 0
+   }
+  ]
  },
  "avenger": {
   "upgrades": [
    {
-    "name": "Interior (From left to right, from up to down): Gun Turret",
+    "name": "Operations Terminal",
+    "price": 1450000,
+    "priceMax": 0
+   },
+   {
+    "name": "Mammoth Avenger Thruster",
+    "price": 1250000,
+    "priceMax": 0
+   },
+   {
+    "name": "Autopilot Defenses",
+    "price": 50000,
+    "priceMax": 0
+   },
+   {
+    "name": "Stealth Module",
+    "price": 350000,
+    "priceMax": 0
+   },
+   {
+    "name": "Missile Lock-on Jammer",
+    "price": 350000,
+    "priceMax": 0
+   },
+   {
+    "name": "Front, Top and Rear Turrets",
+    "price": 240000,
+    "priceMax": 0
+   },
+   {
+    "name": "Missile Launchers",
+    "price": 240000,
+    "priceMax": 0
+   },
+   {
+    "name": "Gun Turret",
     "price": 200000,
+    "priceMax": 0
+   },
+   {
+    "name": "Vehicle Workshop",
+    "price": 755000,
+    "priceMax": 0
+   },
+   {
+    "name": "Weapon Workshop",
+    "price": 245000,
     "priceMax": 0
    }
   ]

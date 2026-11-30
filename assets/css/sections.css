@@ -282,6 +282,21 @@
   font-variant-numeric: tabular-nums;
 }
 
+.up-static {
+  display: flex;
+  align-items: center;
+  height: 38px;
+  padding: 0 11px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--text);
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .upgrades-foot {
   display: flex;
   align-items: center;
