@@ -373,6 +373,31 @@
   color: var(--pink);
 }
 
+/* ---------- footer actions ---------- */
+
+.footer-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.footer-label {
+  color: var(--dim);
+}
+
+.footer-sep {
+  color: var(--dim);
+}
+
+.link-btn.is-danger {
+  color: var(--red);
+}
+
+.link-btn.is-danger:hover {
+  color: #ff8095;
+}
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 980px) {

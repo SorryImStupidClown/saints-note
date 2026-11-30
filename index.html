@@ -120,7 +120,18 @@
     <footer class="footer">
       <span>Saints Note · трекер автопарка GTA Online</span>
       <span class="footer-dot"></span>
-      <span>Данные хранятся в этом браузере · <button class="link-btn" data-action="clear-all">очистить машины</button> · <button class="link-btn" data-action="reset">сбросить к демо</button></span>
+      <span class="footer-links">
+        <span class="footer-label">Данные хранятся в этом браузере · очистить:</span>
+        <button class="link-btn" data-action="clear-section" data-section="cars">машины</button>
+        <button class="link-btn" data-action="clear-section" data-section="air">воздух</button>
+        <button class="link-btn" data-action="clear-section" data-section="water">воду</button>
+        <button class="link-btn" data-action="clear-section" data-section="large">крупный</button>
+        <button class="link-btn" data-action="clear-section" data-section="realty">недвижимость</button>
+        <span class="footer-sep">·</span>
+        <button class="link-btn is-danger" data-action="clear-everything">всё</button>
+        <span class="footer-sep">·</span>
+        <button class="link-btn" data-action="reset">сбросить к демо</button>
+      </span>
       <span class="footer-dot"></span>
       <span>Картинки: GTA Wiki</span>
     </footer>

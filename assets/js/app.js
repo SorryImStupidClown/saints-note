@@ -45,6 +45,13 @@
   };
   const classColor = (cls) => CLASS_COLORS[cls] || '#ff4fa3';
   const money = (el) => Math.max(0, Number(String(el?.value ?? '').replace(/[^\d]/g, '')) || 0);
+  const plural = (n, one, few, many) => {
+    const m10 = n % 10;
+    const m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return one;
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+    return many;
+  };
 
   const PROPERTY_ICONS = {
     'Дом': '<path d="M4 11 12 4l8 7v9H4z"/><path d="M9 20v-6h6v6"/>',
@@ -998,17 +1005,101 @@
     });
   }
 
-  function clearVehicles() {
-    if (!state.vehicles.length) { toast('Коллекция уже пуста'); return; }
-    askConfirm('Очистить транспорт?', `Все ${state.vehicles.length} единиц будут удалены. Объекты останутся.`, 'Очистить', () => {
-      const backup = state.vehicles;
-      state.vehicles = [];
-      saveState(); renderAll();
-      toast('Транспорт удалён', {
-        action: 'Отменить', duration: 5000,
-        onAction: () => { state.vehicles = backup; saveState(); renderAll(); },
-      });
-    });
+  function clearVehicles() { clearSection('cars'); }
+
+  const SECTION_LABEL = { cars: 'Машины', air: 'Воздух', water: 'Вода', large: 'Крупный транспорт', realty: 'Недвижимость' };
+
+  function clearSection(section) {
+    if (section === 'realty') { clearProperties(); return; }
+    const group = GROUP_BY_SECTION[section];
+    const label = SECTION_LABEL[section] || section;
+    const list = state.vehicles.filter((v) => groupOf(v) === group);
+    if (!list.length) {
+      toast(`В разделе «${label}» пока пусто`);
+      return;
+    }
+    askConfirm(
+      `Очистить «${label}»?`,
+      `${list.length} ${plural(list.length, 'запись', 'записи', 'записей')} ${plural(list.length, 'будет удалена', 'будут удалены', 'будут удалены')}. Объекты и остальные разделы не тронуты.`,
+      'Очистить',
+      () => {
+        const backup = state.vehicles.slice();
+        state.vehicles = state.vehicles.filter((v) => groupOf(v) !== group);
+        saveState();
+        renderAll();
+        toast(`«${label}»: удалено ${list.length}`, {
+          action: 'Отменить',
+          duration: 6000,
+          onAction: () => { state.vehicles = backup; saveState(); renderAll(); },
+        });
+      },
+    );
+  }
+
+  function clearProperties() {
+    const count = state.properties.length;
+    if (!count) {
+      toast('Список объектов уже пуст');
+      return;
+    }
+    const affected = state.vehicles.filter((v) => v.propertyId).length;
+    askConfirm(
+      'Очистить недвижимость?',
+      `Будет удалено ${count} ${plural(count, 'объект', 'объекта', 'объектов')}.${affected ? ` ${affected} ${plural(affected, 'машина', 'машины', 'машин')} ${plural(affected, 'переедет', 'переедут', 'переедут')} в «Без гаража».` : ''}`,
+      'Очистить',
+      () => {
+        const propBackup = state.properties.slice();
+        const linkBackup = state.vehicles.map((v) => ({ id: v.id, propertyId: v.propertyId }));
+        state.properties = [];
+        state.vehicles.forEach((v) => { v.propertyId = null; });
+        if (ui.propertyId !== 'all') ui.propertyId = 'all';
+        saveState();
+        renderAll();
+        toast(`Недвижимость очищена · ${count} объектов`, {
+          action: 'Отменить',
+          duration: 6000,
+          onAction: () => {
+            state.properties = propBackup;
+            const map = new Map(linkBackup.map((x) => [x.id, x.propertyId]));
+            state.vehicles.forEach((v) => { v.propertyId = map.get(v.id) ?? null; });
+            saveState();
+            renderAll();
+          },
+        });
+      },
+    );
+  }
+
+  function clearEverything() {
+    const v = state.vehicles.length;
+    const p = state.properties.length;
+    if (!v && !p) {
+      toast('Уже пусто');
+      return;
+    }
+    askConfirm(
+      'Очистить всё?',
+      `Транспорт (${v}) и объекты (${p}) будут удалены. Сначала лучше сделать экспорт — вернуть можно только сразу, кнопкой в уведомлении.`,
+      'Очистить всё',
+      () => {
+        const backup = { properties: state.properties, vehicles: state.vehicles };
+        state.properties = [];
+        state.vehicles = [];
+        ui.propertyId = 'all';
+        saveState();
+        renderAll();
+        toast('Коллекция очищена', {
+          action: 'Отменить',
+          duration: 9000,
+          onAction: () => {
+            state.properties = backup.properties;
+            state.vehicles = backup.vehicles;
+            saveState();
+            renderAll();
+          },
+        });
+      },
+    );
   }
 
   /* ---------------- export / import ---------------- */
@@ -1139,7 +1230,9 @@
         $('#search').value = ''; $('#class-filter').value = 'all'; $('#type-filter').value = 'all';
         renderAll();
         break;
-      case 'clear-all': clearVehicles(); break;
+      case 'clear-all': clearSection('cars'); break;
+      case 'clear-section': clearSection(el.dataset.section); break;
+      case 'clear-everything': clearEverything(); break;
       case 'reset':
         askConfirm('Сбросить к демо?', 'Текущие данные заменятся демонстрационным набором. Сначала лучше сделать экспорт.', 'Сбросить', () => {
           state = demoState(); setSection('cars'); saveState(); renderAll();
@@ -1157,7 +1250,7 @@
       const closeEl = event.target.closest('[data-close]');
       if (closeEl) { const modal = closeEl.closest('.modal'); if (modal) closeModal(modal); return; }
 
-      const sectionEl = event.target.closest('[data-section]');
+      const sectionEl = event.target.closest('.section-tab[data-section]');
       if (sectionEl) { setSection(sectionEl.dataset.section); return; }
 
       const editProperty = event.target.closest('[data-edit-property]');
