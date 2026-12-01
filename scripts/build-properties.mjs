@@ -13,7 +13,6 @@ const TYPE_BY_PAGE = {
   'Facilities': 'Фасилити',
   'Nightclubs': 'Ночной клуб',
   'Offices': 'Офис',
-  'Office Garages': 'Гараж офиса',
   'Salvage Yards': 'Свалка',
   'Warehouses': 'Склад',
   'Vehicle Warehouses': 'Склад транспорта',
@@ -92,6 +91,39 @@ function headOf(table) {
 const NAMEISH = /(location|name|bunker|clubhouse|facility|agency|arcade|salvage|office|warehouse|garage|hangar|shop|interior)/i;
 const REJECT = /(option|customization|interior|lighting|style|scheme|mural|floor|equipment|staff|security|upgrade|beverage)/i;
 
+const GROUP_RU = {
+  interiors: 'Интерьер', interior: 'Интерьер', 'customizations': 'Опции',
+  'customization options': 'Опции', customization: 'Опции', 'name': 'Оснащение',
+  'nightclub style': 'Интерьер', 'bunker style': 'Интерьер', 'facility style': 'Интерьер',
+  'office style': 'Интерьер', style: 'Интерьер', mural: 'Мурал', equipment: 'Оборудование',
+  staff: 'Персонал', security: 'Безопасность', storage: 'Склад', garage: 'Гараж',
+  signage: 'Вывески', lighting: 'Освещение', art: 'Искусство', wallpaper: 'Обои',
+  graphics: 'Графика', 'vehicle workshop': 'Мастерская',
+  extras: 'Оснащение', 'custom auto shop': 'Автомастерская', 'floor graphics': 'Графика',
+  'office furniture': 'Мебель', 'living quarters': 'Жилые помещения', workshop: 'Мастерская',
+  'high score screens': 'Экраны', 'personal quarters': 'Личные апартаменты',
+  'shooting range': 'Тир', 'gun locker': 'Оружейный шкаф', transportation: 'Транспорт',
+  'nightclub name': 'Название клуба', dancers: 'Танцоры', 'dry ice': 'Сухой лёд',
+  basement: 'Подвал', floor: 'Пол', 'neon art': 'Неон', 'hangar style': 'Интерьер',
+  upgrades: 'Улучшения', 'light rig': 'Световое оборудование',
+};
+const groupRu = (s) => {
+  const key = String(s || '').toLowerCase().trim();
+  return GROUP_RU[key] || (s ? s.charAt(0).toUpperCase() + s.slice(1) : 'Опции');
+};
+// группы «выбери один вариант»: интерьер, мурал, пол, неон, свет, вывески
+const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Автомастерская']);
+const groupOfHeading = (text, table) => {
+  const idx = text.indexOf(table);
+  if (idx <= 0) return '';
+  const m = [...text.slice(0, idx).matchAll(/^(={2,4})\s*(.+?)\s*\1\s*$/gm)].pop();
+  return m ? strip(m[2]) : '';
+};
+const groupOfHead = (head) => {
+  const first = String(head).split('|')[0].trim();
+  return /(interior|style)/i.test(first) ? first : '';
+};
+
 const properties = [];
 const upgrades = {};
 const images = {};
@@ -120,17 +152,22 @@ function add(name, type, price, extra = {}) {
 }
 
 /* ---- aggregate pages: one row per purchasable location ---- */
-for (const [page, type] of Object.entries(TYPE_BY_PAGE)) {
+// страницы, где есть только улучшения (гаражи офиса дополняют набор «Офиса»)
+const UPGRADE_ONLY_PAGES = { 'Office Garages': 'Офис' };
+
+for (const [page, type] of [...Object.entries(TYPE_BY_PAGE), ...Object.entries(UPGRADE_ONLY_PAGES)]) {
   const text = texts[page];
   if (!text) { report.push(`${page}: нет текста`); continue; }
   const all = tables(text);
+  const used = new Set();
   let cand = all.filter((t) => /price/i.test(headOf(t)) && NAMEISH.test(headOf(t)) && !REJECT.test(headOf(t)));
   const withLoc = cand.filter((t) => /location/i.test(headOf(t)));
   if (withLoc.length) cand = withLoc;
-  if (!cand.length) { report.push(`${page}: нет таблицы локаций`); continue; }
+  if (!cand.length) { cand = []; report.push(`${page}: только улучшения`); }
 
   let added = 0;
   for (const table of cand) {
+    used.add(table);
     for (const cells of rowsOf(table)) {
       const priceCell = cells.find((c) => /\$\s*[\d,]{3,}/.test(c));
       if (!priceCell) continue;
@@ -140,25 +177,41 @@ for (const [page, type] of Object.entries(TYPE_BY_PAGE)) {
   perPageCount[page] = added;
   report.push(`${page} → ${type}: ${added}`);
 
-  const up = all.find((t) => /option/i.test(headOf(t)) && /price/i.test(headOf(t)));
-  if (up) {
-    const list = [];
-    let group = '';
-    for (const cells of rowsOf(up)) {
+  const list = [];
+  for (const table of all) {
+    if (used.has(table)) continue;
+    const head = headOf(table);
+    if (!/price/i.test(head)) continue;
+    if (!/\$\s*[\d,]{3,}/.test(table)) continue;
+    if (/(beverage|drink|salary|fee)/i.test(head)) continue;
+    const hasCategory = /(category|section|option)/i.test(head);
+    let base = groupOfHeading(text, table) || groupOfHead(head) || 'Опции';
+    let lastCat = '';
+    for (const cells of rowsOf(table)) {
       const priceCell = cells.find((c) => /\$\s*[\d,]{3,}/.test(c));
       if (!priceCell) continue;
       const price = money(priceCell);
       if (!price) continue;
-      const first = cells[0] || '';
-      const wide = cells.length >= 4;
-      if (wide && first && !/\$\s*[\d,]/.test(first)) group = first;
-      let nm = !group ? first
-        : (first === group ? first : `${group}: ${first}`);
+      const texts = cells.filter((c) => c !== priceCell && !/\$\s*[\d,]/.test(c) && /[A-Za-zА-Яа-я]/.test(c));
+      const first = texts[0] || '';
+      if (hasCategory && texts.length >= 2 && first && first.length <= 40) lastCat = first;
+      let nm = first;
       nm = nm.replace(/^\s*:\s*/, '').replace(/\s*:\s*$/, '').trim();
-      if (!nm || nm.length > 64) continue;
-      if (!list.some((u) => u.name === nm)) list.push({ name: nm, price: price.min, priceMax: price.max > price.min ? price.max : 0 });
+      if (!nm || nm.length > 46) continue;
+      if (/^\*/.test(nm)) continue;
+      if ((nm.match(/:/g) || []).length > 1) continue;
+      const group = groupRu(hasCategory && lastCat ? lastCat : base);
+      const finalGroup = group;
+      if (list.some((u) => u.name === nm)) continue;
+      list.push({ name: nm, price: price.min, priceMax: price.max > price.min ? price.max : 0, group: finalGroup });
     }
-    if (list.length) { upgrades[type] = list; report.push(`   улучшения: ${list.length}`); }
+  }
+  if (list.length) {
+    const existing = upgrades[type] || [];
+    const merged = [...existing];
+    for (const it of list) if (!merged.some((x) => x.name === it.name)) merged.push(it);
+    upgrades[type] = merged;
+    report.push(`   улучшения: ${merged.length}`);
   }
 }
 

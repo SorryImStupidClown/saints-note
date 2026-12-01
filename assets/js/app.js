@@ -79,6 +79,7 @@
     price: Math.max(0, Number(u?.price) || 0),
     priceMax: Math.max(0, Number(u?.priceMax) || 0),
     bought: u?.bought !== false,
+    group: String(u?.group || ''),
   }));
 
   function normalizeState(raw) {
@@ -95,7 +96,7 @@
       owned: p?.owned !== false,
       upgrades: Array.isArray(p?.upgrades)
         ? normalizeUpgrades(p.upgrades)
-        : presetFor(String(p?.type || '')).map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: false })),
+        : presetFor(String(p?.type || '')).map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: false, group: u.group || 'Прочее' })),
     }));
     const ids = new Set(properties.map((p) => p.id));
     const vehicles = (Array.isArray(raw?.vehicles) ? raw.vehicles : []).map((v, i) => {
@@ -640,6 +641,9 @@
 
   let upgradeDraft = [];
 
+  // группы «только один вариант»: интерьер, мурал, пол, неон, свет, вывески
+  const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Автомастерская']);
+
   function mergeWithPreset(preset, stored) {
     const rows = [];
     const used = new Set();
@@ -651,11 +655,12 @@
         name: p.name,
         price: st ? st.price : p.price,
         bought: st ? st.bought : false,
+        group: p.group || 'Прочее',
         fromPreset: true,
       });
     }
     for (const st of stored || []) {
-      if (!used.has(st.id)) rows.push({ id: st.id, name: st.name, price: st.price, bought: st.bought, fromPreset: false });
+      if (!used.has(st.id)) rows.push({ id: st.id, name: st.name, price: st.price, bought: st.bought, group: st.group || 'Прочее', fromPreset: false });
     }
     return rows;
   }
@@ -667,27 +672,66 @@
     $('#upgrades-title').textContent = data.title;
     $('#upgrades-kicker').textContent = kind === 'property' ? 'Улучшения объекта' : 'Улучшения транспорта';
     $('#upgrades-summary').textContent = data.preset.length
-      ? `Список из каталога: ${data.preset.length} шт. Отметьте купленное — цена подставится сама, её можно изменить.`
+      ? `Список из каталога: ${data.preset.length} шт. Интерьер и стиль — один вариант, остальное — галочками.`
       : 'Готового набора нет — добавьте свои строки.';
     upgradeDraft = mergeWithPreset(data.preset, data.list);
     renderUpgradeRows();
     openModal('modal-upgrades');
   }
 
+  function exclusiveBlock(group, items) {
+    const chosen = items.find((u) => u.bought);
+    return `
+      <div class="up-group">
+        <div class="up-group-head"><span>${esc(group)}</span><span>выберите один</span></div>
+        <div class="up-excl">
+          <select class="up-select" data-up-group="${esc(group)}">
+            <option value="">— не выбрано —</option>
+            ${items.map((u) => `<option value="${esc(u.id)}" ${u === chosen ? 'selected' : ''}>${esc(u.name)} — ${fmtMoney(u.price)}</option>`).join('')}
+          </select>
+          <input class="up-price" data-up-price data-up-id="${chosen ? esc(chosen.id) : ''}" value="${chosen && chosen.price ? moneyFmt.format(Math.round(chosen.price)) : ''}" inputmode="numeric" placeholder="Цена" ${chosen ? '' : 'disabled'}>
+        </div>
+      </div>`;
+  }
+
   function renderUpgradeRows() {
-    $('#upgrades-list').innerHTML = upgradeDraft.map((u, i) => `
-      <div class="upgrade-row" data-i="${i}">
-        <label class="up-check"><input type="checkbox" data-up-bought ${u.bought ? 'checked' : ''}></label>
-        ${u.fromPreset
-          ? `<span class="up-static" title="${esc(u.name)}">${esc(u.name)}</span>`
-          : `<input class="up-name" data-up-name value="${esc(u.name)}" placeholder="Название" maxlength="60">`}
-        <input class="up-price" data-up-price value="${u.price ? moneyFmt.format(Math.round(u.price)) : ''}" inputmode="numeric" placeholder="Цена">
-        <button type="button" class="icon-btn up-del" data-up-del aria-label="Удалить">
-          <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
-        </button>
-      </div>`).join('') || '<p class="muted" style="padding:8px 0">Пока пусто — добавьте улучшение.</p>';
+    const order = [];
+    const groups = new Map();
+    for (const u of upgradeDraft) {
+      const g = u.group || 'Прочее';
+      if (!groups.has(g)) { groups.set(g, []); order.push(g); }
+      groups.get(g).push(u);
+    }
+
+    let html = '';
+    for (const g of order) {
+      const items = groups.get(g);
+      if (EXCLUSIVE_GROUPS.has(g) && items.every((u) => u.fromPreset)) {
+        html += exclusiveBlock(g, items);
+        continue;
+      }
+      const showHead = items.length > 1 || items[0].name !== g;
+      html += '<div class="up-group">';
+      if (showHead) html += `<div class="up-group-head"><span>${esc(g)}</span></div>`;
+      html += items.map((u) => `
+        <div class="upgrade-row" data-i="${upgradeDraft.indexOf(u)}">
+          <label class="up-check"><input type="checkbox" data-up-bought data-up-id="${esc(u.id)}" ${u.bought ? 'checked' : ''}></label>
+          ${u.fromPreset
+            ? `<span class="up-static" title="${esc(u.name)}">${esc(u.name)}</span>`
+            : `<input class="up-name" data-up-name data-up-id="${esc(u.id)}" value="${esc(u.name)}" placeholder="Название" maxlength="60">`}
+          <input class="up-price" data-up-price data-up-id="${esc(u.id)}" value="${u.price ? moneyFmt.format(Math.round(u.price)) : ''}" inputmode="numeric" placeholder="Цена">
+          <button type="button" class="icon-btn up-del" data-up-del data-up-id="${esc(u.id)}" aria-label="Удалить">
+            <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </div>`).join('');
+      html += '</div>';
+    }
+
+    $('#upgrades-list').innerHTML = html || '<p class="muted" style="padding:8px 0">Пока пусто — добавьте улучшение.</p>';
     updateUpgradeTotal();
   }
+
+  const upById = (id) => upgradeDraft.find((u) => u.id === id);
 
   function updateUpgradeTotal() {
     const sum = upgradeDraft.filter((u) => u.bought).reduce((acc, u) => acc + (Number(u.price) || 0), 0);
@@ -699,7 +743,7 @@
     if (!upgradeTarget) return;
     const list = upgradeDraft
       .filter((u) => u.fromPreset || String(u.name || '').trim())
-      .map((u) => ({ id: u.id, name: String(u.name || '').trim() || 'Улучшение', price: Number(u.price) || 0, bought: Boolean(u.bought) }));
+      .map((u) => ({ id: u.id, name: String(u.name || '').trim() || 'Улучшение', price: Number(u.price) || 0, bought: Boolean(u.bought), group: u.group || 'Прочее' }));
     const target = upgradeTarget.kind === 'property' ? propertyById(upgradeTarget.id) : vehicleById(upgradeTarget.id);
     if (!target) return;
     target.upgrades = list;
@@ -867,7 +911,7 @@
     const p = PROPS.find((x) => x.id === pick.propId);
     if (!p) { pick.step = 1; renderPropWizard(); return; }
     if (!pick.upgrades.length) {
-      pick.upgrades = presetFor(p.type).map((u) => ({ name: u.name, price: u.price, bought: false }));
+      pick.upgrades = presetFor(p.type).map((u) => ({ name: u.name, price: u.price, bought: false, group: u.group || 'Прочее' }));
     }
     $('#prop-title').textContent = p.name;
     $('#prop-kicker').textContent = `${p.type} · ${p.price ? fmtMoney(p.price) : 'цена не указана'}`;
@@ -895,7 +939,7 @@
     const p = PROPS.find((x) => x.id === pick.propId);
     if (!p) return;
     if (state.properties.some((x) => x.id === p.id)) { toast('Этот объект уже добавлен', { type: 'warn' }); return; }
-    const upgrades = pick.upgrades.map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: Boolean(u.bought) }));
+    const upgrades = pick.upgrades.map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: Boolean(u.bought), group: u.group || 'Прочее' }));
     const probe = { price: p.price || 0, owned: true, upgrades };
     state.properties.push({
       id: p.id, name: p.name, type: p.type, location: p.location || '', capacity: p.capacity || 0,
@@ -1338,8 +1382,8 @@
 
       const upDel = event.target.closest('[data-up-del]');
       if (upDel) {
-        const i = Number(upDel.closest('.upgrade-row').dataset.i);
-        upgradeDraft.splice(i, 1);
+        const id = upDel.dataset.upId;
+        upgradeDraft = upgradeDraft.filter((u) => u.id !== id);
         renderUpgradeRows();
         return;
       }
@@ -1386,9 +1430,18 @@
         if (p) { p.owned = event.target.checked; saveState(); renderAll(); toast(p.owned ? `${p.name} — куплен` : `${p.name} — не куплен`, { type: 'ok', duration: 1600 }); }
         return;
       }
+      const sel = event.target.closest('[data-up-group]');
+      if (sel) {
+        const g = sel.dataset.upGroup;
+        upgradeDraft.forEach((u) => {
+          if ((u.group || 'Прочее') === g) u.bought = u.id === sel.value;
+        });
+        renderUpgradeRows();
+        return;
+      }
       if (event.target.matches('[data-up-bought]')) {
-        const i = Number(event.target.closest('.upgrade-row').dataset.i);
-        if (upgradeDraft[i]) upgradeDraft[i].bought = event.target.checked;
+        const u = upById(event.target.dataset.upId);
+        if (u) u.bought = event.target.checked;
         updateUpgradeTotal();
         return;
       }
@@ -1411,15 +1464,15 @@
     });
 
     document.addEventListener('input', (event) => {
-      const row = event.target.closest('.upgrade-row');
-      if (!row) return;
-      const i = Number(row.dataset.i);
-      if (!upgradeDraft[i]) return;
+      const id = event.target.dataset?.upId;
+      if (!id) return;
+      const u = upById(id);
+      if (!u) return;
       if (event.target.matches('[data-up-price]')) {
-        upgradeDraft[i].price = money(event.target);
+        u.price = money(event.target);
         updateUpgradeTotal();
       }
-      if (event.target.matches('[data-up-name]')) upgradeDraft[i].name = event.target.value;
+      if (event.target.matches('[data-up-name]')) u.name = event.target.value;
     });
 
     document.addEventListener('keydown', (event) => {
