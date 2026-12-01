@@ -293,6 +293,15 @@
   border-color: rgba(255, 79, 163, 0.55);
 }
 
+.pick-chosen {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: var(--pink-2);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
 .upgrade-row {
   padding: 4px;
   border-radius: 12px;

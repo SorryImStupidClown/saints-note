@@ -111,8 +111,21 @@ const groupRu = (s) => {
   const key = String(s || '').toLowerCase().trim();
   return GROUP_RU[key] || (s ? s.charAt(0).toUpperCase() + s.slice(1) : 'Опции');
 };
-// группы «выбери один вариант»: интерьер, мурал, пол, неон, свет, вывески
-const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Автомастерская']);
+// строки-заголовки групп повторяются как «опция» — убираем их, если в группе есть выбор
+const HEADER_ALIAS = {
+  'Интерьер': ['style', 'interior', 'interiors', 'bunker style', 'nightclub style', 'facility style', 'office style', 'hangar style', 'custom auto shop'],
+  'Мурал': ['mural'],
+  'Пол': ['floor'],
+  'Неон': ['neon art'],
+  'Освещение': ['lighting'],
+  'Вывески': ['signage'],
+  'Emblem': ['emblem'],
+  'Car Lift': ['car lift'],
+  'Танцоры': ['dancers'],
+  'Жилые помещения': ['living quarters'],
+  'Световое оборудование': ['light rig'],
+};
+const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Автомастерская', 'Emblem', 'Car Lift', 'Tow Truck', 'Танцоры', 'Жилые помещения', 'Личные апартаменты', 'Световое оборудование']);
 const groupOfHeading = (text, table) => {
   const idx = text.indexOf(table);
   if (idx <= 0) return '';
@@ -196,20 +209,26 @@ for (const [page, type] of [...Object.entries(TYPE_BY_PAGE), ...Object.entries(U
       const first = texts[0] || '';
       if (hasCategory && texts.length >= 2 && first && first.length <= 40) lastCat = first;
       let nm = first;
-      nm = nm.replace(/^\s*:\s*/, '').replace(/\s*:\s*$/, '').trim();
+      nm = nm.replace(/^\s*:\s*/, '').replace(/\s*:\s*$/, '').replace(/\s*\*+\s*$/, '').trim();
       if (!nm || nm.length > 46) continue;
       if (/^\*/.test(nm)) continue;
       if ((nm.match(/:/g) || []).length > 1) continue;
       const group = groupRu(hasCategory && lastCat ? lastCat : base);
-      const finalGroup = group;
+      if (nm.toLowerCase() === group.toLowerCase()) continue;
       if (list.some((u) => u.name === nm)) continue;
-      list.push({ name: nm, price: price.min, priceMax: price.max > price.min ? price.max : 0, group: finalGroup });
+      list.push({ name: nm, price: price.min, priceMax: price.max > price.min ? price.max : 0, group });
     }
   }
   if (list.length) {
+    const counts = {};
+    for (const u of list) counts[u.group] = (counts[u.group] || 0) + 1;
+    const cleaned = list.filter((u) => {
+      const aliases = HEADER_ALIAS[u.group] || [];
+      return !(counts[u.group] > 1 && aliases.includes(u.name.toLowerCase()));
+    });
     const existing = upgrades[type] || [];
     const merged = [...existing];
-    for (const it of list) if (!merged.some((x) => x.name === it.name)) merged.push(it);
+    for (const it of cleaned) if (!merged.some((x) => x.name === it.name)) merged.push(it);
     upgrades[type] = merged;
     report.push(`   улучшения: ${merged.length}`);
   }

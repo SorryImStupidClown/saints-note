@@ -1646,24 +1646,6 @@
     "group": "Обои"
    },
    {
-    "name": "Highlight",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Highlight"
-   },
-   {
-    "name": "Armory",
-    "price": 720000,
-    "priceMax": 0,
-    "group": "Armory"
-   },
-   {
-    "name": "Accommodation",
-    "price": 275000,
-    "priceMax": 0,
-    "group": "Accommodation"
-   },
-   {
     "name": "Vehicle Workshop",
     "price": 800000,
     "priceMax": 0,
@@ -1671,12 +1653,6 @@
    }
   ],
   "Аркада": [
-   {
-    "name": "Style",
-    "price": 470000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
    {
     "name": "Total Focus",
     "price": 175000,
@@ -1694,12 +1670,6 @@
     "price": 470000,
     "priceMax": 0,
     "group": "Интерьер"
-   },
-   {
-    "name": "Mural",
-    "price": 107500,
-    "priceMax": 0,
-    "group": "Мурал"
    },
    {
     "name": "Naked",
@@ -1756,12 +1726,6 @@
     "group": "Мурал"
    },
    {
-    "name": "Floor",
-    "price": 165000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
     "name": "The Lab",
     "price": 78000,
     "priceMax": 0,
@@ -1808,12 +1772,6 @@
     "price": 165000,
     "priceMax": 0,
     "group": "Пол"
-   },
-   {
-    "name": "Neon Art",
-    "price": 320000,
-    "priceMax": 0,
-    "group": "Неон"
    },
    {
     "name": "Emulator",
@@ -1884,13 +1842,7 @@
   ],
   "Автомастерская": [
    {
-    "name": "Style",
-    "price": 250000,
-    "priceMax": 450000,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Undressed*",
+    "name": "Undressed",
     "price": 250000,
     "priceMax": 0,
     "group": "Интерьер"
@@ -1944,19 +1896,7 @@
     "group": "Интерьер"
    },
    {
-    "name": "Tint",
-    "price": 187500,
-    "priceMax": 0,
-    "group": "Tint"
-   },
-   {
-    "name": "Emblem",
-    "price": 25000,
-    "priceMax": 104500,
-    "group": "Emblem"
-   },
-   {
-    "name": "Hot Rod*",
+    "name": "Hot Rod",
     "price": 25000,
     "priceMax": 0,
     "group": "Emblem"
@@ -2002,12 +1942,6 @@
     "price": 340000,
     "priceMax": 0,
     "group": "Оснащение"
-   },
-   {
-    "name": "Car Lift",
-    "price": 650000,
-    "priceMax": 0,
-    "group": "Car Lift"
    },
    {
     "name": "Membership (if not bought in the LS Car Meet)",
@@ -2062,28 +1996,10 @@
     "group": "Интерьер"
    },
    {
-    "name": "Club Emblem",
-    "price": 50000,
-    "priceMax": 62000,
-    "group": "Club Emblem"
-   },
-   {
-    "name": "Club name",
-    "price": 50000,
-    "priceMax": 125000,
-    "group": "Club name"
-   },
-   {
     "name": "Gun Locker",
     "price": 320000,
     "priceMax": 0,
     "group": "Оружейный шкаф"
-   },
-   {
-    "name": "Custom Bike Shop",
-    "price": 530000,
-    "priceMax": 0,
-    "group": "Custom Bike Shop"
    }
   ],
   "Фасилити": [
@@ -2092,36 +2008,6 @@
     "price": 150000,
     "priceMax": 0,
     "group": "Интерьер"
-   },
-   {
-    "name": "Facility Graphics",
-    "price": 65000,
-    "priceMax": 0,
-    "group": "Facility Graphics"
-   },
-   {
-    "name": "Orbital Cannon",
-    "price": 900000,
-    "priceMax": 0,
-    "group": "Orbital Cannon"
-   },
-   {
-    "name": "Security Room",
-    "price": 775000,
-    "priceMax": 0,
-    "group": "Security Room"
-   },
-   {
-    "name": "Lounge",
-    "price": 50000,
-    "priceMax": 0,
-    "group": "Lounge"
-   },
-   {
-    "name": "Sleeping Quarters",
-    "price": 150000,
-    "priceMax": 0,
-    "group": "Sleeping Quarters"
    }
   ],
   "Ночной клуб": [
@@ -2142,12 +2028,6 @@
     "price": 33500,
     "priceMax": 0,
     "group": "Название клуба"
-   },
-   {
-    "name": "Dancers",
-    "price": 213500,
-    "priceMax": 0,
-    "group": "Танцоры"
    },
    {
     "name": "2 Boys",
@@ -2520,18 +2400,6 @@
     "group": "Опции"
    },
    {
-    "name": "Get Trade Rates",
-    "price": 450000,
-    "priceMax": 0,
-    "group": "Get Trade Rates"
-   },
-   {
-    "name": "Tow Truck",
-    "price": 1100000,
-    "priceMax": 0,
-    "group": "Tow Truck"
-   },
-   {
     "name": "Tow Truck Beater",
     "price": 650000,
     "priceMax": 0,
@@ -2604,12 +2472,6 @@
     "group": "Интерьер"
    },
    {
-    "name": "Lighting",
-    "price": 50000,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
     "name": "Hangar Style 7 (4 styles)",
     "price": 50000,
     "priceMax": 95000,
@@ -2638,12 +2500,6 @@
     "price": 100000,
     "priceMax": 280000,
     "group": "Мебель"
-   },
-   {
-    "name": "Living Quarters",
-    "price": 95000,
-    "priceMax": 235000,
-    "group": "Жилые помещения"
    },
    {
     "name": "Modern",

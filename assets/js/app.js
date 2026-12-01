@@ -642,13 +642,14 @@
   let upgradeDraft = [];
 
   // группы «только один вариант»: интерьер, мурал, пол, неон, свет, вывески
-  const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Автомастерская']);
+  const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Автомастерская', 'Emblem', 'Car Lift', 'Tow Truck', 'Танцоры', 'Жилые помещения', 'Личные апартаменты', 'Световое оборудование']);
+  const normName = (s) => String(s || '').toLowerCase().replace(/[^a-zа-яё0-9]+/gi, '');
 
   function mergeWithPreset(preset, stored) {
     const rows = [];
     const used = new Set();
     for (const p of preset) {
-      const st = (stored || []).find((u) => u.name.toLowerCase() === p.name.toLowerCase());
+      const st = (stored || []).find((u) => normName(u.name) === normName(p.name));
       if (st) used.add(st.id);
       rows.push({
         id: st?.id || uid('up'),
@@ -915,12 +916,43 @@
     }
     $('#prop-title').textContent = p.name;
     $('#prop-kicker').textContent = `${p.type} · ${p.price ? fmtMoney(p.price) : 'цена не указана'}`;
-    $('#prop-step-upgrades').innerHTML = pick.upgrades.map((u, i) => `
-      <label class="pick-row ${u.bought ? 'is-on' : ''}">
-        <input type="checkbox" data-pick-up="${i}" ${u.bought ? 'checked' : ''}>
-        <span class="pick-name">${esc(u.name)}</span>
-        <span class="pick-price">${u.price ? fmtMoney(u.price) : '—'}</span>
-      </label>`).join('') || '<p class="print-empty">У этого типа нет готовых улучшений — их можно добавить потом в карточке.</p>';
+    const ordered = [];
+    const grouped = new Map();
+    pick.upgrades.forEach((u, i) => {
+      const g = u.group || 'Прочее';
+      if (!grouped.has(g)) { grouped.set(g, []); ordered.push(g); }
+      grouped.get(g).push({ u, i });
+    });
+
+    let html = '';
+    for (const g of ordered) {
+      const items = grouped.get(g);
+      if (EXCLUSIVE_GROUPS.has(g)) {
+        const chosen = items.find((x) => x.u.bought);
+        html += `<div class="up-group">
+          <div class="up-group-head"><span>${esc(g)}</span><span>выберите один</span></div>
+          <div class="up-excl">
+            <select class="up-select" data-pick-group="${esc(g)}">
+              <option value="">— не выбрано —</option>
+              ${items.map((x) => `<option value="${x.i}" ${x.u.bought ? 'selected' : ''}>${esc(x.u.name)} — ${fmtMoney(x.u.price)}</option>`).join('')}
+            </select>
+            <span class="pick-chosen">${chosen ? fmtMoney(chosen.u.price) : ''}</span>
+          </div>
+        </div>`;
+        continue;
+      }
+      const showHead = items.length > 1 || items[0].u.name !== g;
+      html += '<div class="up-group">';
+      if (showHead) html += `<div class="up-group-head"><span>${esc(g)}</span></div>`;
+      html += items.map(({ u, i }) => `
+          <label class="pick-row ${u.bought ? 'is-on' : ''}">
+            <input type="checkbox" data-pick-up="${i}" ${u.bought ? 'checked' : ''}>
+            <span class="pick-name">${esc(u.name)}</span>
+            <span class="pick-price">${u.price ? fmtMoney(u.price) : '—'}</span>
+          </label>`).join('');
+      html += '</div>';
+    }
+    $('#prop-step-upgrades').innerHTML = html || '<p class="print-empty">У этого типа нет готовых улучшений — их можно добавить потом в карточке.</p>';
     $('#prop-add').textContent = 'Добавить объект';
     updatePickTotal();
   }
@@ -1454,6 +1486,16 @@
         return;
       }
       if (event.target.id === 'prop-types') { pick.type = event.target.value; pick.step = 2; renderPropWizard(); return; }
+      const pickGroup = event.target.closest('[data-pick-group]');
+      if (pickGroup) {
+        const g = pickGroup.dataset.pickGroup;
+        const val = pickGroup.value === '' ? -1 : Number(pickGroup.value);
+        pick.upgrades.forEach((u, i) => {
+          if ((u.group || 'Прочее') === g) u.bought = i === val;
+        });
+        renderPropWizard();
+        return;
+      }
       if (event.target.matches('[data-pick-up]')) {
         const i = Number(event.target.dataset.pickUp);
         if (pick.upgrades[i]) pick.upgrades[i].bought = event.target.checked;
