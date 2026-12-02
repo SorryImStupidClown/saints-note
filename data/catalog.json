@@ -9194,5 +9194,27 @@
   "tradePrice": null,
   "image": "Volatol-GTAO-front.png",
   "capacity": "4"
+ },
+ {
+  "id": "galaxy-super-yacht",
+  "name": "Galaxy Super Yacht",
+  "page": "Galaxy Super Yacht",
+  "class": "Boats",
+  "manufacturer": "Pegasus",
+  "price": 6000000,
+  "tradePrice": null,
+  "image": "OrionYacht-GTAO-front.png",
+  "capacity": "1"
+ },
+ {
+  "id": "mobile-operations-center",
+  "name": "Mobile Operations Center",
+  "page": "Mobile Operations Center",
+  "class": "Commercial",
+  "manufacturer": "MTL",
+  "price": 1225000,
+  "tradePrice": null,
+  "image": "MobileOperationsCenter-GTAO-front.png",
+  "capacity": "3"
  }
 ]

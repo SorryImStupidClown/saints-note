@@ -836,6 +836,17 @@
   }
 
   function saveUpgrades() {
+    // выбор улучшений из каталога — машины ещё нет, копим в черновик
+    if (catalogUpgradeTarget) {
+      catalogUpgrades = upgradeDraft.map((u) => ({ ...u }));
+      closeModal($('#modal-upgrades'));
+      catalogUpgradeTarget = null;
+      upgradeDraft = [];
+      updateCatalogSelection();
+      const picked = catalogUpgrades.filter((u) => u.bought).length;
+      toast(picked ? `Отмечено улучшений: ${picked}` : 'Улучшения не выбраны', { type: 'ok', duration: 1800 });
+      return;
+    }
     if (!upgradeTarget) return;
     const list = upgradeDraft
       .filter((u) => u.fromPreset || String(u.name || '').trim())
@@ -864,11 +875,15 @@
 
   /* ---------------- каталог транспорта ---------------- */
 
+  // улучшения, выбранные прямо в каталоге — попадут в машину при добавлении
+  let catalogUpgrades = [];
+
   function openCatalog() {
     ui.catalogQ = '';
     ui.catalogCls = 'all';
     ui.catalogLimit = 48;
     ui.selected = null;
+    catalogUpgrades = [];
     ui.catalogGroup = GROUP_BY_SECTION[ui.section] || 'car';
     $('#catalog-search').value = '';
     $('#catalog-class').value = 'all';
@@ -920,7 +935,32 @@
     const c = ui.selected ? CAT_BY_ID.get(ui.selected) : null;
     $('#catalog-selected').innerHTML = c ? `Выбрано: <b>${esc(c.n)}</b> · ${esc(c.c)}` : 'Ничего не выбрано';
     $('#catalog-add').disabled = !c;
+    // если у машины есть что докупить — показываем кнопку улучшений сразу здесь
+    const preset = c ? CAR_UPG[c.id] || LARGE[c.id]?.upgrades || [] : [];
+    const btn = $('#catalog-upgrades-btn');
+    if (btn) {
+      const picked = catalogUpgrades.filter((u) => u.bought).length;
+      btn.hidden = !preset.length;
+      btn.textContent = preset.length ? `Улучшения (${picked}/${preset.length})` : 'Улучшения';
+    }
   }
+
+  // открыть окно улучшений прямо из каталога, до добавления машины
+  function openCatalogUpgrades() {
+    const c = CAT_BY_ID.get(ui.selected);
+    if (!c) return;
+    const preset = CAR_UPG[c.id] || LARGE[c.id]?.upgrades || [];
+    if (!preset.length) return;
+    catalogUpgradeTarget = { catalogId: c.id };
+    $('#upgrades-title').textContent = c.n;
+    $('#upgrades-kicker').textContent = 'Улучшения транспорта';
+    $('#upgrades-summary').textContent = `Доступно улучшений: ${preset.length}. Отметьте купленное — цена вырастет.`;
+    upgradeDraft = mergeWithPreset(preset, catalogUpgrades);
+    renderUpgradeRows();
+    openModal('modal-upgrades');
+  }
+
+  let catalogUpgradeTarget = null;
 
   function addFromCatalog() {
     const c = CAT_BY_ID.get(ui.selected);
@@ -932,15 +972,21 @@
     state.vehicles.push({
       id: uid('v'), catalogId: c.id, name: c.n, manufacturer: c.m, class: c.c, group: c.g,
       price: c.p || 0, image: c.i, propertyId, floor: Number.isFinite(floor) ? floor : null,
-      plate: '', color: '', note: '', addedAt: Date.now(), upgrades: [],
+      plate: '', color: '', note: '', addedAt: Date.now(),
+      // улучшения, отмеченные прямо в каталоге
+      upgrades: catalogUpgrades
+        .filter((u) => u.bought)
+        .map((u) => ({ id: uid('up'), name: u.name, price: Number(u.price) || 0, bought: true, group: u.group || 'Прочее' })),
     });
+    const picked = catalogUpgrades.filter((u) => u.bought).length;
+    catalogUpgrades = [];
     saveState();
     renderAll();
     const floorText = floorTitleOf(prop, floor);
     const where = propertyId
       ? withNote(propertyName({ propertyId }), prop?.note) + (floorText ? ' · ' + floorText : '')
       : (allowsProperty() ? 'Без гаража' : (groupMeta(ui.section).title || ''));
-    toast(`${c.n} → ${where}`, { type: 'ok' });
+    toast(`${c.n} → ${where}${picked ? ` · улучшений: ${picked}` : ''}`, { type: 'ok' });
     ui.selected = null;
     updateCatalogSelection();
   }
@@ -1535,6 +1581,7 @@
         closeModal($('#modal-catalog'));
         openVehicleForm('', { propertyId: allowsProperty() ? ($('#catalog-property').value || '') : '' });
         break;
+      case 'catalog-upgrades': openCatalogUpgrades(); break;
       case 'add-property': openPropertyPicker(); break;
       case 'manual-property': closeModal($('#modal-propcatalog')); openPropertyForm(); break;
       case 'edit-upgrades':
@@ -1615,7 +1662,10 @@
 
       const catalogItem = event.target.closest('[data-catalog-item]');
       if (catalogItem) {
-        ui.selected = ui.selected === catalogItem.dataset.catalogItem ? null : catalogItem.dataset.catalogItem;
+        const next = ui.selected === catalogItem.dataset.catalogItem ? null : catalogItem.dataset.catalogItem;
+        // сменили машину — прежние отметки улучшений к ней не относятся
+        if (next !== ui.selected) catalogUpgrades = [];
+        ui.selected = next;
         updateCatalogSelection();
         return;
       }

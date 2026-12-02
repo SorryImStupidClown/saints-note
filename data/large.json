@@ -1,34 +1,11 @@
 {
- "apocalypse-cerberus": {
-  "upgrades": []
- },
- "future-shock-cerberus": {
-  "upgrades": []
- },
- "nightmare-cerberus": {
-  "upgrades": []
- },
- "hauler-custom": {
-  "upgrades": []
- },
- "mule-custom": {
-  "upgrades": []
- },
- "phantom-wedge": {
-  "upgrades": []
- },
- "pounder-custom": {
-  "upgrades": []
- },
- "stockade": {
-  "upgrades": []
- },
  "terrorbyte": {
   "upgrades": [
    {
     "name": "Turret Station",
     "price": 297000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Вооружение"
    },
    {
     "name": "Drone Station",
@@ -38,7 +15,8 @@
    {
     "name": "Weapon Workshop",
     "price": 245000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Отсеки"
    },
    {
     "name": "Specialized Workshop",
@@ -58,7 +36,8 @@
    {
     "name": "Missile Lock-On Jammer",
     "price": 425000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Вооружение"
    },
    {
     "name": "Master Control Terminal",
@@ -67,104 +46,15 @@
    }
   ]
  },
- "airport-bus": {
-  "upgrades": []
- },
- "brickade": {
-  "upgrades": []
- },
  "brickade-6x6": {
   "upgrades": [
    {
     "name": "Acid Lab Equipment",
     "price": 250000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Прочее"
    }
   ]
- },
- "bus": {
-  "upgrades": []
- },
- "dashound": {
-  "upgrades": []
- },
- "dune": {
-  "upgrades": []
- },
- "festival-bus": {
-  "upgrades": []
- },
- "rental-shuttle-bus": {
-  "upgrades": []
- },
- "taxi": {
-  "upgrades": []
- },
- "tour-bus": {
-  "upgrades": []
- },
- "trashmaster": {
-  "upgrades": []
- },
- "trashmaster-heist": {
-  "upgrades": []
- },
- "vivanite-knoway": {
-  "upgrades": []
- },
- "wastelander": {
-  "upgrades": []
- },
- "anti-aircraft-trailer": {
-  "upgrades": []
- },
- "apc": {
-  "upgrades": []
- },
- "barracks": {
-  "upgrades": []
- },
- "barracks-heist": {
-  "upgrades": []
- },
- "barracks-semi": {
-  "upgrades": []
- },
- "barrage": {
-  "upgrades": []
- },
- "chernobog": {
-  "upgrades": []
- },
- "crusader": {
-  "upgrades": []
- },
- "half-track": {
-  "upgrades": []
- },
- "invade-and-persuade-tank": {
-  "upgrades": []
- },
- "rhino-tank": {
-  "upgrades": []
- },
- "apocalypse-scarab": {
-  "upgrades": []
- },
- "future-shock-scarab": {
-  "upgrades": []
- },
- "nightmare-scarab": {
-  "upgrades": []
- },
- "thruster": {
-  "upgrades": []
- },
- "tm-02-khanjali": {
-  "upgrades": []
- },
- "vetir": {
-  "upgrades": []
  },
  "kosatka": {
   "upgrades": [
@@ -176,12 +66,14 @@
    {
     "name": "Guided Missiles",
     "price": 1900000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Вооружение"
    },
    {
     "name": "Weapon Workshop",
     "price": 350000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Отсеки"
    },
    {
     "name": "Sparrow",
@@ -220,32 +112,262 @@
    {
     "name": "Missile Lock-on Jammer",
     "price": 350000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Вооружение"
    },
    {
     "name": "Front, Top and Rear Turrets",
     "price": 240000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Вооружение"
    },
    {
     "name": "Missile Launchers",
     "price": 240000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Вооружение"
    },
    {
     "name": "Gun Turret",
     "price": 200000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Вооружение"
    },
    {
     "name": "Vehicle Workshop",
     "price": 755000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Отсеки"
    },
    {
     "name": "Weapon Workshop",
     "price": 245000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Отсеки"
+   }
+  ]
+ },
+ "galaxy-super-yacht": {
+  "upgrades": [
+   {
+    "name": "Gold Fittings",
+    "price": 750000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Presidential Blue",
+    "price": 315000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Presidential Rose",
+    "price": 330000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Presidential Gold",
+    "price": 350000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Vivacious Green",
+    "price": 500000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Vivacious Blue",
+    "price": 525000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Vivacious Rose",
+    "price": 550000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Vivacious Gold",
+    "price": 600000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Nautical",
+    "price": 135000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Mariner",
+    "price": 170000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Merchant",
+    "price": 195000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Pristine",
+    "price": 220000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Azure",
+    "price": 300000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Uniform",
+    "price": 315000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Ruby",
+    "price": 340000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Mediterranean",
+    "price": 365000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Vintage",
+    "price": 425000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Continental",
+    "price": 450000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Battleship",
+    "price": 475000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Command",
+    "price": 495000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Classico",
+    "price": 620000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Intrepid",
+    "price": 635000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Voyager",
+    "price": 650000,
+    "priceMax": 0,
+    "group": "Цвет корпуса"
+   },
+   {
+    "name": "Смена флага",
+    "price": 25000,
+    "priceMax": 0,
+    "group": "Прочее"
+   }
+  ]
+ },
+ "mobile-operations-center": {
+  "upgrades": [
+   {
+    "name": "Phantom Custom",
+    "price": 1225000,
+    "priceMax": 0,
+    "group": "Cab"
+   },
+   {
+    "name": "Hauler Custom",
+    "price": 1400000,
+    "priceMax": 0,
+    "group": "Cab"
+   },
+   {
+    "name": "Command Center",
+    "price": 320000,
+    "priceMax": 0,
+    "group": "Отсеки"
+   },
+   {
+    "name": "Living Quarters",
+    "price": 145000,
+    "priceMax": 0,
+    "group": "Отсеки"
+   },
+   {
+    "name": "Weapon Workshop",
+    "price": 245000,
+    "priceMax": 0,
+    "group": "Отсеки"
+   },
+   {
+    "name": "Vehicle Workshop",
+    "price": 955000,
+    "priceMax": 0,
+    "group": "Отсеки"
+   },
+   {
+    "name": "Personal Vehicle Storage",
+    "price": 195000,
+    "priceMax": 0,
+    "group": "Отсеки"
+   },
+   {
+    "name": "Front and Rear Turrets",
+    "price": 210000,
+    "priceMax": 0,
+    "group": "Вооружение"
+   },
+   {
+    "name": "Stars and Stripes",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Ливреи"
+   },
+   {
+    "name": "Eagle Claw",
+    "price": 135000,
+    "priceMax": 0,
+    "group": "Ливреи"
+   },
+   {
+    "name": "Eagle Claw Flag",
+    "price": 170000,
+    "priceMax": 0,
+    "group": "Ливреи"
+   },
+   {
+    "name": "Fighting Freedom",
+    "price": 200000,
+    "priceMax": 0,
+    "group": "Ливреи"
    }
   ]
  }

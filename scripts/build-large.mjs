@@ -5,10 +5,12 @@ const wt = JSON.parse(await fs.readFile('data/wikitext-vehicles.json', 'utf8'));
 const catalog = JSON.parse(await fs.readFile('data/catalog.json', 'utf8'));
 
 const LARGE_CLASSES = new Set(['Service', 'Military']);
+// «Крупный транспорт» — только то, что докупается функционально через сайты игры
+// (Warstock, Freakshop, DockTease): оперцентры, подлодка, яхта, кислотная лаборатория.
+// Автобусы, грузовики, танки и прочее с колёсами живут в «Машинах».
 const LARGE_EXTRA = [
-  'Terrorbyte', 'Hauler Custom', 'Phantom Wedge', 'Pounder Custom', 'Mule Custom', 'Securicar',
-  'Avenger', 'Kosatka', 'Apocalypse Cerberus', 'Future Shock Cerberus', 'Nightmare Cerberus',
-  'Brickade 6x6', 'Anti-Aircraft Trailer',
+  'Terrorbyte', 'Avenger', 'Kosatka', 'Brickade 6x6',
+  'Galaxy Super Yacht', 'Mobile Operations Center',
 ];
 
 const strip = (s) => String(s || '')
@@ -68,7 +70,7 @@ const headOf = (table) => {
   return out.join(' | ');
 };
 
-// Курируемые «магазинные» улучшения (Warstock / Freakshop / мастерские), без тюнинга LSC.
+// Курируемые «магазинные» улучшения (Warstock / Freakshop / DockTease), без тюнинга LSC.
 const CURATED = {
   'terrorbyte': [
     ['Turret Station', 297000], ['Drone Station', 815000], ['Weapon Workshop', 245000],
@@ -84,10 +86,35 @@ const CURATED = {
     ['Stealth Module', 350000], ['Missile Lock-on Jammer', 350000], ['Front, Top and Rear Turrets', 240000],
     ['Missile Launchers', 240000], ['Gun Turret', 200000], ['Vehicle Workshop', 755000], ['Weapon Workshop', 245000],
   ],
+  // Кислотная лаборатория: оборудование и остальное из Brickade 6x6
   'brickade-6x6': [
     ['Acid Lab Equipment', 250000],
   ],
+  // Передвижной операционный центр: кабины и модули отсеков
+  'phantom-wedge': [],
+  'hauler-custom': [],
+  'mule-custom': [],
+  'pounder-custom': [],
 };
+
+// MOC, яхта и кислотная лаборатория — отдельные записи с полным набором опций
+CURATED['mobile-operations-center'] = [
+  ['Phantom Custom', 1225000], ['Hauler Custom', 1400000],
+  ['Command Center', 320000], ['Living Quarters', 145000], ['Weapon Workshop', 245000],
+  ['Vehicle Workshop', 955000], ['Personal Vehicle Storage', 195000],
+  ['Front and Rear Turrets', 210000], ['Stars and Stripes', 100000], ['Eagle Claw', 135000],
+  ['Eagle Claw Flag', 170000], ['Fighting Freedom', 200000],
+];
+CURATED['galaxy-super-yacht'] = [
+  ['Gold Fittings', 750000],
+  ['Presidential Blue', 315000], ['Presidential Rose', 330000], ['Presidential Gold', 350000],
+  ['Vivacious Green', 500000], ['Vivacious Blue', 525000], ['Vivacious Rose', 550000], ['Vivacious Gold', 600000],
+  ['Nautical', 135000], ['Mariner', 170000], ['Merchant', 195000], ['Pristine', 220000],
+  ['Azure', 300000], ['Uniform', 315000], ['Ruby', 340000], ['Mediterranean', 365000],
+  ['Vintage', 425000], ['Continental', 450000], ['Battleship', 475000], ['Command', 495000],
+  ['Classico', 620000], ['Intrepid', 635000], ['Voyager', 650000],
+  ['Смена флага', 25000],
+];
 
 const isLarge = (c) => LARGE_CLASSES.has(c.class) || LARGE_EXTRA.includes(c.name);
 
@@ -95,18 +122,37 @@ const isLarge = (c) => LARGE_CLASSES.has(c.class) || LARGE_EXTRA.includes(c.name
 const SPECIAL = /(workshop|drone|missile|sonar|sparrow|terminal|thruster|scanner|jammer|silent running|equipment|armor plating|weapon|turret|cannon|countermeasure|guided|minigun|grenade|mine|snoop|signal)/i;
 
 const large = {};
-let withUpgrades = 0;
 let totalUpgrades = 0;
+
+// группировка улучшений по смыслу, чтобы в окне не была одна длинная простыня
+const GROUP_OF = {
+  'Cab': /^(Phantom Custom|Hauler Custom)$/i,
+  'Отсеки': /^(Command Center|Living Quarters|Weapon Workshop|Vehicle Workshop|Personal Vehicle Storage|Weapon & Vehicle Workshop)$/i,
+  'Вооружение': /(Turret|Missile|Gun Turret|Cannon)/i,
+  'Ливреи': /(Stars and Stripes|Eagle Claw|Fighting Freedom)/i,
+  'Отделка': /(Fittings|Presidential|Vivacious)/i,
+  'Цвет корпуса': /^(Nautical|Mariner|Merchant|Pristine|Azure|Uniform|Ruby|Mediterranean|Vintage|Continental|Battleship|Command|Classico|Intrepid|Voyager)$/i,
+  'Прочее': /^(Смена флага|Acid Lab Equipment)$/i,
+};
+const groupFor = (name) => {
+  for (const [g, re] of Object.entries(GROUP_OF)) if (re.test(name)) return g;
+  return '';
+};
 
 for (const c of catalog) {
   if (!isLarge(c)) continue;
   const curated = CURATED[c.id] || [];
-  const entry = { upgrades: curated.map(([name, price]) => ({ name, price, priceMax: 0 })) };
-  if (entry.upgrades.length) { withUpgrades++; totalUpgrades += entry.upgrades.length; }
-  large[c.id] = entry;
+  // в «Крупный транспорт» попадает только то, что можно докупить функционально
+  if (!curated.length) continue;
+  large[c.id] = {
+    upgrades: curated.map(([name, price]) => {
+      const group = groupFor(name);
+      return group ? { name, price, priceMax: 0, group } : { name, price, priceMax: 0 };
+    }),
+  };
+  totalUpgrades += curated.length;
 }
 
 await fs.writeFile('data/large.json', JSON.stringify(large, null, 1));
-console.log('large vehicles', Object.keys(large).length, 'with upgrades', withUpgrades, 'upgrade rows', totalUpgrades);
-const sample = Object.entries(large).filter(([, v]) => v.upgrades.length).slice(0, 6);
-for (const [id, v] of sample) console.log(id + ': ' + v.upgrades.map((u) => u.name + ' $' + u.price).join(' | ').slice(0, 260));
+console.log('крупный транспорт:', Object.keys(large).length, '| строк улучшений:', totalUpgrades);
+for (const [id, v] of Object.entries(large)) console.log('  ' + id + ': ' + v.upgrades.map((u) => u.name).join(', ').slice(0, 120));
