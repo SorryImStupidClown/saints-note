@@ -1,0 +1,218 @@
+{{Infobox safehouse
+|Name Change    = OFFICES
+|name           = Office
+|image          = Dynasty8Executive-GTAO-MazeBankTower.png
+|caption        = The [[Maze Bank Tower]], one of four offices available for sale.
+|style          = {{HUDIcons|game=O|office|animated=y}} Office
+|occupants      = *[[Organizations]]
+*{{GTAOP}}
+*[[Assistant]]
+|price          = [[Money|$]]1,000,000 - $4,000,000
+|game           = gtaofreemode
+}}
+{{Quote|Madam/Sir, welcome to your office... The recreational area/breakout space, going through to the executive suite. Check it out, you got everything a founder/CEO/industry leader could want. There's the boardroom... The panels can swap in and out, so you can put in a gun locker or a safe whenever you want to. It's possible to knock through this wall to add some personal quarters. Somewhere to lie down, take some me time. Look at the Dynasty 8 site for details. But the most important thing's your executive terminal...|Assistant's introductory tour}}
+
+'''Executive Offices''' (or simply '''Offices''') are purchasable properties in {{O}} added as part of the [[GTA Online: Further Adventures in Finance and Felony|Further Adventures in Finance and Felony]] update and updated in the [[GTA Online: Import/Export]] update.
+
+==Description==
+The online player can purchase one office location from a selection available on [[Dynasty 8 Executive]], with optional extras such as [[Weapon Lockers|gun lockers]], safes, or accommodation facilities. The offices have customizable interiors, with a selection of 9 different interiors.
+
+{{Help Text|CEO<br>You are now the CEO of [An Organization]}}{{clr}}
+{{Help Text|New CEO Vehicle unlocked: Volatus}}
+{{Quote|Congratulations on your recent purchase. Welcome to the real elite. Your Office purchase allows you to become a CEO at any time for as long as you want, giving you access to our exclusive Special Cargo Network.|SecuroServ text}}
+{{Help Text|You can now become a CEO at any time and start your own Organization via the SecuroServ section of the Interaction Menu. As a CEO you'll have access to Special Cargo, Vehicle Cargo and Special Vehicle Work on your Office computer.}}
+{{Quote|This is a courtesy call, I'm your new assistant, pleased to meet you.<br>I'm here at the office, looks lovely, and I'm ready to get moving.<br>SecuroServ updated your CEO privileges to give you access to the Special Cargo Network. Might be worth a look when you next come in.<br>See you soon, boss.|Assistant}}
+{{Help Text|Go to your Office to log in to the SecuroServ Special Cargo Network. This software allows you to purchase Warehouse properties to gain access to Special Cargo and Vehicle Cargo gameplay.}}
+{{Help Text|You can Hire Associates via the SecuroServ CEO section of the Interaction menu. Offers can be made to all players in session, including those in rival Organizations.}}
+
+Located on the 25th floor, each office has a main entrance where the executive [[Assistant]] is found at their desk, to whom the player can go to request numerous abilities, including the delivery of [[Personal Vehicles|personal]]/[[Pegasus]] vehicles, or ordering free snacks.
+
+If the player elects to install the accommodation upgrade, the office will include a basic room with a bed, wardrobe, and bathroom amenities. The office will then become available as a spawn location in the Online options.
+
+A [[computer]] can be found on the CEO desk to access the [[SecuroServ]] network where [[Ad-Hawk|special cargo]], [[Vehicle Cargo|vehicle cargo]], [[Special Vehicle Work|special vehicle missions]] can be accessed.
+
+As the player successfully completes CEO work (not including Import/Export vehicle work), stacks and rolls of money will accumulate on and around the player's desk, the maximum amount being $25 million. Some of the cargo the player collects will also appear in the office scattered throughout as well. In addition, a SecuroServ statue can be placed on the player's desk once a certain number of special cargo pickup missions have been completed. Completing 50 missions rewards the player with a basic black statue, completing 100 missions rewards a glass statue, completing 250 missions rewards a bronze statue, completing 500 missions rewards a silver statue, and completing 1000 missions rewards the player with a golden statue. Only 1 crate has to be delivered in a mission for it to be counted as successful. If the player also buys the optional money safe, they will see the lower level filled with money that is in the player's bank account, with the maximum amount being $1 million. If the player also has casino [[chips]], they will start to fill the upper levels of the safe, with the maximum amount being 12 million chips. 
+
+Only one office can be owned at a time: purchasing another will trade-in the old one for the new one. 50% of the purchase price of the first office will be refunded to the player (assuming it was not purchased for free), as will 50% of the cost of any decorations and upgrades purchased for that office; all decorations and upgrades desired will have to be repurchased for the new office. Note that Office Garages are not office upgrades, but are merely available to purchase for office owners and thus not affected by moving offices, other than becoming available at the new office.
+
+==Daily Fees==
+Owning an office will incur a combined standard daily fee of $800. This is made up of two separate fees: $500 for the property itself, and a $300 Assistant salary.
+
+==Offices==
+===Map===
+[[File:Dynasty8Executive-GTAO-AllProperties.png|center|500px|All Offices on Dynasty 8 Executive.]]
+
+===Locations===
+{| class="wikitable"
+!Office
+!Image
+!Location
+!Price
+!In-game Description
+|-
+|[[Maze Bank West]]
+|[[File:Dynasty8Executive-GTAO-MazeBankWest.png|center|200px]]
+|[[Del Perro]]
+|$1,000,000<br>FREE <small>(with [[Criminal Enterprise Starter Pack]])</small>
+|"''Maze has been the target for more boycotts, demonstrations and civil rights lawsuits than any other bank in America. Access to that wealth of experience doesn't come cheap, but a good education is an investment worth any price.''"
+|-
+|[[Arcadius Business Center]]
+|[[File:Dynasty8Executive-GTAO-ArcadiusBusinessCenter.png|center|200px]]
+|[[Pillbox Hill]]
+|$2,250,000
+|"''The City within the City, the Arcadius Business Center boasts more AAA hedge funds, smoothie bars, and executive suicides per square foot of office space than any other building in the business district. Welcome to Cutting edge.''"
+|-
+|[[Lombank West]]
+|[[File:Dynasty8Executive-GTAO-LombankWest.png|center|200px]]
+|[[Del Perro]]
+|$3,100,000
+|"''In a radical new step towards diversification of the banking sector. Industry giant Lombank is selling office space to results-driven, high-liquidity kill squads and drug cartels. Be part of the change our financial industry needs.''"
+|-
+|[[Maze Bank Tower]]
+|[[File:Dynasty8Executive-GTAO-MazeBankTower.png|center|200px]]
+|[[Pillbox Hill]]
+|$4,000,000
+|"''The building that defined the LS Skyline for a generation. Taller, Classier, more opulent, more shamelessly phallic, less structurally sound - you name it, the Maze Bank Tower is best in class.''"
+|}
+
+==Customizations==
+
+===Personnel===
+{| class="wikitable"
+!Gender
+!Images
+|-
+|Male
+|[[File:Offices-GTAO-Assistant-Male-Default.png|thumb|center|250px]]
+|-
+|Female
+|[[File:Offices-GTAO-Assistant-Female-Default.png|thumb|center|250px]]
+|}
+
+Note: All custom interiors will result in the assistant's hair and clothing [[Assistant#Gallery|changing in color and/or style]].
+
+Included for free in office purchase, but once the player buys the office, they must spend $150,000 to change the personnel.
+
+===Interiors===
+{| class="wikitable"
+!Interior
+!Image
+!Price
+!Description
+|-
+|Executive Rich
+|[[File:Office-Decor-GTAO-Executive_Rich.png|thumb|center|250px]]
+|FREE
+|Default interior
+|-
+|Executive Cool
+|[[File:Office-Decor-GTAO-Executive_Cool.png|thumb|center|250px]]
+|$415,000
+|
+|-
+|Executive Contrast
+|[[File:Office-Decor-GTAO-Executive_Contrast.png|thumb|center|250px]]
+|$500,000
+|
+|-
+|Old Spice Classical
+|[[File:Office-Decor-GTAO-Old_Spice_Classical.png|thumb|center|250px]]
+|$685,000
+|
+|-
+|Old Spice Vintage
+|[[File:Office-Decor-GTAO-Old_Spice_Vintage.png|thumb|center|250px]]
+|$760,000
+|
+|-
+|Old Spice Warms
+|[[File:Office-Decor-GTAO-Old_Spice_Warm.png|thumb|center|250px]]
+|$950,000
+|
+|-
+|Power Broker Conservative
+|[[File:Office-Decor-GTAO-Power_Broker_Conservative.png|thumb|center|250px]]
+|$835,000
+|
+|-
+|Power Broker Polished
+|[[File:Office-Decor-GTAO-Power_Broker_Polished.png|thumb|center|250px]]
+|$910,000
+|
+|-
+|Power Broker Ice
+|[[File:Office-Decor-GTAO-Power_Broker_Ice.png|thumb|center|250px]]
+|$1,000,000
+|
+|}
+
+===Extras===
+{| class="wikitable"
+!Name
+!Image
+!Price
+! width="250px" |In-Game<br>Description
+! width="200px" |Notes
+|-
+|Organization name
+|[[File:OrganizationName-GTAO.jpg|thumb|center|250px]]
+|Free (When first purchasing an office)<br>$50,000 (After office purchase)
+|''none''
+|The Organization's name<br>
+Free when first purchasing an Office but costs $50,000 when changing afterwards. 13 font options and 8 colour options.
+|-
+|Money Safe
+|[[File:Office-GTAO-MoneySafe.png|thumb|center|250px]]
+|$335,000
+|"''Forget the banks - you know what's actually too big to fail? A huge pile of hard cash in a secure safe on the 50th floor. just close the door, dim the lights and discover that $100 bills are surprisingly comfy and absorbent.''"
+|Money safe in a hidden compartment behind the CEO's desk.<br>
+Purely cosmetic, but the amount of money shown in the safe depends on how much the player has in the bank with a maximum of $1 million.
+|-
+|Gun Locker
+|[[File:Office-GTAO-GunLocker.png|thumb|center|250px]]
+|$520,000
+|"''Tired of bringing your knife to every gunfight? Next time only take what you won't live without, and leave the rest back at base in this secure locker.''"
+| Weapon locker in a hidden compartment behind the CEO's desk.<br>
+Allows the player to set a custom weapon loadout out of their currently owned weapons. Can be disabled in the [[Interaction Menu]].
+|-
+|Accomodation
+|[[File:Office-GTAO-Accomodation.png|thumb|center|250px]]
+|$795,000
+|"''A burgeoning crime syndicate demands late nights and early mornings, Your secretary requires extensive after-hours personal training free of charge. You need somewhere to black out with a bellyful of tequila and junk lite. The answer is simple: add furnished living quarters to your office, kill your commute, and make time for the important things in life.''"
+|Expanded living quarters for the CEO.<br>
+Allows access to amenities such as a wardrobe, bed, toilet and shower and allows the player to set the Office as their spawn point.
+|}
+
+==Office Garages and Custom Auto Shop==
+{{Main|Office Garages}}
+With the addition of the Import/Export update, players can now buy 1 to 3 garage expansions within the same building that they can customize and provide space to store up to 60 vehicles.
+
+Once a garage is added, the player can also add a custom auto shop with a dedicated [[Office Mechanic]] within the building which operates as a combined [[Los Santos Customs]] and [[Benny's Original Motor Works]] facility allowing full customization of the players vehicles.
+
+==Gallery==
+===Features===
+{{Gallery
+|Offices-GTAO-Post-Purchase_Intro.png|Initial entry.
+|Offices-GTAO-Boardroom_Diorama.png|Diorama of Southern San Andreas on the boardroom desk.
+}}
+
+===Interior===
+{{Gallery
+|Floorplan-GTAO-Executive-Office.png|
+|OfficeInterior1-GTAO-SS1.png|
+|OfficeInterior1-GTAO-SS2.png|
+|OfficeInterior1-GTAO-SS3.png|
+|OfficeInterior1-GTAO-SS4.png|
+|OfficeInterior1-GTAO-SS5.png|
+|OfficeInterior1-GTAO-SS6.png|
+|OfficeInterior1-GTAO-SS7.png|
+}}
+
+===Video===
+{{Video Gallery
+|{{YouTube|GaTfmJcVPvU|caption='''All Offices & Warehouses Interiors'''<br>
+'''[Further Adventures in Finance and Felony DLC]'''}}
+}}
+
+[[Category:Properties]]
+[[Category:Properties in GTA Online]]

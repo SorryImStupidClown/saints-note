@@ -1,0 +1,286 @@
+{{Disambiglink|This article describes the property. For the Agency business operations, see [[F. Clinton and Partner]].}}{{Disambiglink|Not to be confused with the [[International Affairs Agency]].}}
+{{Infobox safehouse
+|Name Change    = AGENCY
+|name           = Agency
+|image          = Agencies-GTAOe.gif
+|caption        = 
+|style          = {{HUDIcons|game=O|agency|animated=y}} Agency
+|occupants      = *[[Franklin Clinton]]
+*{{GTAOP}}
+*[[Imani]]
+*Agency Receptionists
+*[[Agency Security Guard]]
+*[[Chop]]
+*[[Motorcycle Clubs]] {{Small|(determinant)}}
+*[[Organizations]] {{Small|(determinant)}}
+|price          = [[Money|$]]2,010,000 - $2,830,000
+|game           = gtaofreemode
+}}
+A '''Celebrity Solution Agency''' (or simply '''Agency''') is a purchasable property in {{O}} added as part of [[GTA Online: The Contract|The Contract]] update.
+
+==Description==
+The player can purchase one agency location from a selection available on [[Dynasty 8 Executive]], with optional extras such as an armory, vehicle workshop and accommodation facilities. Once purchased, it will serve the player as the in-game location of the [[F. Clinton and Partner]] business. Agencies are introduced to the player through a phone call from [[Lamar Davis]].
+
+{{Help Text|Go to dynasty8executive realty.com to purchase a Celebrity Solutions Agency. This property allows you to run a fixer business, accepting Security Contracts to earn legitimate income and investigative work for a VIP client.}}
+{{quote|Hey, what's happening with it, pimp, you know who it is, it's your boy LD.<br>Hey, I know we ain't chopped it up in a minute, but I got a homie that needs something, and y'all might just make a perfect partnership. Let me read this thing.<br>"Looking for a professional operative to co-manage private intelligence business catering to celebrities and high net-worth individuals."<br>If that sound like you, nigga, you need to get your name on the lease over at Dynasty8[sic] Executive, and my boy goin' holla atcha. Peace.|Lamar}}
+
+=== Purchase ===
+{{Help Text|Visit your Agency {{HUDIcons|game=O|agency}} to meet your new business partner and access Security Contracts as a VIP, CEO or MC President.}}
+
+During the introduction after entering the player's new agency, the player is asked by the [[Agency Security Guard|security guard]] to wait at the entrance while he calls the boss before being told that the player is the owner. The guard apologises and proceeds to guide the player upstairs to the boss, [[Franklin Clinton]], who is placing his now-worn "Employee of the Month" plaque from [[Premium Deluxe Motorsport]] (with a few letters missing/loose) for display in his new office.
+
+Shaking hands, he introduces himself to the player as the manager, then to his dog [[Chop]]. Franklin notes how everyone he consulted with on setting up the agency all recommended the Protagonist. He briefly describes himself as a hustler that made it big with the big house, cars, and a family, but misses running things hands-on, and likes how the player runs things in just that fashion. Explaining that his background from the streets will help provide the kind of solutions the rich clientele he regularly comes into contact with need to deal with their "rich folk problems", Franklin leads the player to their own office, where they can manage the business from the desktop computer already set up for them. 
+
+Franklin will be gathering the jobs from clients that will show up on the player's computer; the first jobs will naturally be from "small fry", but once they land an A-list name, the agency will have it made. He also discreetly points out their hacker, [[Imani]], who can be seen preparing what appears to be an espresso machine in the break kitchen through the office's glass walls.
+
+Suddenly, [[Lamar Davis]] shows up at the office side door, claiming credit for setting up the partnership. He claims to be upset that neither Franklin nor the player let him know right away that he brought the Protagonist on board and starts looking for his cellphone, so he can post his grievances about the two on [[Snapmatic]]. Franklin asks him to calm down a bit and assures he was going to look after Lamar. Franklin tries to give him some cash, but Lamar refuses and states he is in the legalized cannabis scene. He comments on the player's early steps after they had just flown into Los Santos, having only been able to afford a coach seat on the plane, to where they are now. Naturally, he doesn't have to reiterate Franklin's rise to the top, but now it's his turn. He produces a packaged sample of weed from his business, [[LD Organics]], which Franklin opens and after taking a long sniff, is impressed by its quality. 
+
+Franklin tells the player they can begin working on the agency's contracts, while Lamar notices Imani and asks about her. Franklin explains her role and that she is the daughter of one of their homegirls, Perlie. Lamar expresses his surprise that Imani's family even had a computer while she was growing up and can't help but feel old, which Franklin agrees with. Again, Franklin tells the player that he will be working on that big A-List client. Lamar mistakes his words as saying that they already have one, and asks if he got [[Tony McTony]] and to see if he can get him posting LD Organics weed on his webpage. Franklin leaves for his own office with the cannabis sample after assuring Lamar that the agency's opportunities will also be opportunities for him, and Lamar comments how he believes that Franklin was lying about the big client. Lamar then claims the player must feel like somebody and an OG now, and leaves the office too while commenting that their "nuts is almost big as mine, but they won't be".
+<includeonly>
+== Daily Fees ==
+Owning an agency will incur a standard daily fee of $250{{vague|+ armory only? needs confirm}} plus a $10 Garage Mechanic fee.
+</includeonly>
+
+==Layout==
+===Agency Levels===
+====Entrance====
+From the entrance of the first floor (10th floor in the elevators), the player can interact with the security guard and select services similar to [[Tom Connors]] at [[The Diamond Casino & Resort]]: selecting any [[Personal Vehicles|Personal Vehicle]] stored in the garage, selecting either the agency's [[SuperVolito Carbon]] or any civilian helicopter from [[Pegasus Lifestyle Management]], or the quick-travel SUV Service option with the same destinations as the casino one. After completing one Security Contract, the second desk will be occupied by a non-interactive female receptionist. Returning to the elevator provides access to the roof, garage or exit to ground level on foot or via vehicle.
+
+On the table in the client waiting area by the reception desk is a bowl of snacks the player can use to restock their inventory.
+
+====Office Level====
+The stairs lead to the upper area of the agency office, where most of the business features are located. Directly in front of the stairs is Franklin's office, where he and Chop are sometimes seen (if the dog is sitting up, the player can pet Chop for an RP award bonus and one-time achievement). Next to the office is a meeting room, similar to the one from the [[Offices]], except with a TV that can be used. Near this area is the player's office. A [[computer]] on the office desk is used to access the [[F. Clinton and Partner]] network, where [[Security Contracts]] and the [[The Contract: Dr. Dre|VIP Contract]] can be started. Past the player's office there is a set of stairs that lead to the second floor (11th floor in the elevators). A [[Telescope]] is available to look out the window; to the left of the telescope the player can lean on the rail looking down at the level below.
+
+====Operations Level====
+From the stairs, there is a meeting room on the left that houses the Armory if purchased. In the main area there are two long workstation desks. Imani is sometimes seen occupying one full side (two stations) and other employees will appear at the other five stations as the player completes contracts; other employees may be seen standing up, leaning against the wall and using their phones. A security camera terminal is on the workstation behind Imani's station, providing cameras covering interior and exterior views. There is a [[Junk Energy Drink]] [[Vending Machines|vending machine]] outside the door to the meeting room/Armory. Beside the workstations there is an open concept break area where anyone invited to the Agency can collect snacks, drink a [[Limey's Juice and Smoothies|Limey's]] juice from the fruit smoothie station or a can of Junk Energy from the island counter, and use the laptop to navigate the [[Internet in GTA Online|internet]]. At the far side of the workstations, there is a separate recreation room where the player can watch TV, drink whiskey or vodka, smoke the bong and interact with the radio. A [[Space Monkey 3: Bananas Gone Bad]] arcade machine is also found beside the recreation room. [[Chop]] will occasionally spawn in this area, asleep under one of the tables.
+
+=====Armory=====
+{{Quote|You making smart moves, homie. I appreciate the investment in our business. These guns are gonna give us the edge we need - for real. Got to come prepared. Speak to our boy in the armory and grab whatever you need to hit those security contracts. Peace.|Frankin's text on approaching the newly purchased armory}}
+The optional Armory (if purchased) is staffed by the [[Requisitions Officer]]. This essentially provides the player with their own private [[Ammu-Nation (HD Universe)|Ammu-Nation]]. The Armory allows players to purchase discounted weapons, upgrade selected weapons into [[:Category:Mk II Weapons|Mk II variants]], buy [[Body Armor]] and [[Parachute]]s from the officer and access a separate equipment section where they can also buy [[Rebreather]]s, [[Night Vision]] goggles and ear pieces. There is also a [[Weapon Lockers|gun locker]] for custom weapon loadouts, and a counter beside it with free ammo pickups (24 rounds of Pistol and 24 rounds of Assault Rifle ammo) and a [[health]] pickup. Organization members, friends, and anyone else invited into the agency enjoys full access to the Armory and pickups, but not the discounted prices.
+
+=====Personal Quarters=====
+The other half of the Operations floor is dedicated to the owner's Personal Quarters (if purchased), complete with a wardrobe, bathroom, bedroom and TV, as well as a kitchen with a whiskey and wine bottle, and a [[The Wizard's Ruin]] arcade machine. Another telescope can be found here. Beside the arcade machine is a small section with elevators, which are only accessible on this level if the Personal Quarters are owned. The elevators allow direct exit to the ground, roof and garage, but not to the other levels of the Agency (and from outside, the elevators only access the main level of the office, not the Personal Quarters). Like most other properties in ''GTA Online'', owning the Personal Quarters allows the player to select the Agency as a spawn location when starting a session (there appears to be only one spawn point for this – the bed). [[Chop]] will occasionally spawn in the quarters, sleeping on a couch or on the player's bed, but he cannot be interacted with.
+
+===Garage Levels===
+The garage is a three-level basement area where the player can store 20 [[Personal Vehicles]]. A stairway at one end allows access to each level. Elevators are available on each level to leave the building or access the Agency office space. If the workshop is owned, players can access it by entering any of their parked vehicles.
+====-1====
+The first storage area has 5 spaces. 4 of the parking spaces on this level are reserved. The first space is marked "F. Clinton" and is usually occupied by Franklin's [[Buffalo STX]] or [[Bagger]]. The player cannot access Franklin's vehicles. Next to this is a "Partner" space reserved for the player, then a "Company Car" space for the agency [[Jubilee]], which will be parked and available for use (though it cannot be modified in the workshop). The final two spaces are marked "Visitor", with the first reserved for mission vehicles, such as [[Ben Brooks]]' [[Ben Brooks' Lawyer|lawyer]]'s [[Super Diamond]], and the second occupied by [[Dr. Dre]]'s dark green [[Champion]] as [[The Contract: Dr. Dre|his contract missions]] progress<ref>{{Quote|In the meantime, one of Dre's people are gonna bring round the car the phone got stolen from. We can do some forensics on it, see if we can get a lead that way.|[[Imani]] to the player explaining the car's presence after [[On Course]].}}</ref>.
+=====Workshop=====
+The topmost floor also holds the optional [[Weaponized Vehicle Workshop|Vehicle Workshop]], staffed by the [[Agency Mechanic]], with a laptop with access to the [[Imani Tech]] vehicle list.
+
+====-2====
+The middle floor is dedicated to 10 player vehicles and has a vehicle management pad to switch vehicles between spaces on all three of the floors.
+====-3====
+The lower floor is a storage area for another 9 of the player's vehicles, with a reserved "Staff" space where [[Imani]]'s [[Reever]] may be found parked. Lamar's [[Emperor]] can also sometimes be found there instead of the Reever.
+
+===Exterior===
+All locations feature a pedestrian entry and a garage entry. Much like [[Offices]], all Agencies include a helipad on the rooftop with automated landing and entry possible from the air.
+
+An [[F. Clinton and Partner]] sign will be added to the exterior of the building.<!--bug that made this appear intermittently or only appear after missions appears to have been hotfixed and it now seems to work as designed-->
+===Locations===
+<div class="stretch-img">[[File:Dynasty8Executive-GTAOe-AllAgencies.png]]</div>
+All Agencies on [[Dynasty 8 Executive]].
+{| class="wikitable"
+!Agency
+!Image
+!Location
+!Price
+!In-game Description
+|-
+|[[Little Seoul]]
+|[[File:Agency-GTAOe-LittleSeoul.png|220px|center]]
+|[[Little Seoul Tower]]<br/>Corner [[San Andreas Avenue]] and [[Palomino Avenue]].
+|$2,010,000
+|"''This grade-A office comes with the delightful addition of Little Seoul ambience, a soothing mix of nightlife, gang crime, and the howling curbside breakdowns of lonely businessmen.''"
+|-
+|[[Vespucci Canals]]
+|[[File:Agency-GTAOe-VespucciCanals.png|220px|center]]
+|[[Celltowa Building]]<br/>Corner [[South Rockford Drive]] and [[San Andreas Avenue]].
+|$2,145,000
+|"''Want to add some European glamor to your agency? It's never been easier with these two simple steps: 1. Pick a spot in Vespucci Canals. 2. Start day-drinking. Eccolo!''"
+|-
+|[[Rockford Hills]]
+|[[File:Agency-GTAOe-RockfordHills.png|220px|center]]
+|Unnamed building<br/>Corner [[Marathon Avenue]] and [[Movie Star Way]].
+|$2,415,000
+|"''For many, the bad part about Rockford Hills is its population of wealthy celebrities endlessly complaining about their problems. For you, the good part about Rockford Hills is the population of wealthy celebrities endlessly complaining about their problems.''"
+|-
+|[[Hawick]]
+|[[File:Agency-GTAOe-Hawick.png|220px|center]]
+|[[Galileo House]]<br/>Corner [[Spanish Avenue]] and [[Meteor Street]].
+|$2,830,000
+|"''This luxurious office space in Galileo House offers splendid views of shameless commercialism at its finest. You know you've made it when you're side by side with Queefstat.''"
+|}
+
+==Customizations==
+===Interiors===
+{| class="wikitable"
+!Option
+!Description
+!Image
+!Price
+|-
+|Art
+|''Pick from three distinctive collections of paintings, prints and sculptures all guaranteed to leave you contemplating, what is art and where's the line?''
+|{{Gallery
+|Agency-GTAOe-Power&MoneyArt.png|Power & Money $195,000*
+|Agency-GTAOe-Pop&HypeArt.png|Pop & Hype $265,000
+|Agency-GTAOe-Loyalty&RespectArt.png|Loyalty & Respect $340,000
+}}
+|3 different options:
+$195,000 - $340,000
+|-
+|Wallpaper
+|''Get ready to create the illusion of unique style and exceptional taste with a catalog of wallpapers that scream We Have So Much Money We Will Plaster It To The Walls.''
+|{{Gallery
+|Agency-GTAOe-FloralWallpaper.png|Floral $187,500*
+|Agency-GTAOe-MarbleWallpaper.png|Marble $208,500
+|Agency-GTAOe-GeometricWallpaper.png|Geometric $232,500
+|Agency-GTAOe-DesignerWallpaper.png|Designer $259,500
+|Agency-GTAOe-PresidentialWallpaper.png|Presidential $286,500
+|Agency-GTAOe-ExoticWallpaper.png|Exotic $322,500
+|Agency-GTAOe-TiledWallpaper.png|Tiled $360,000
+|Agency-GTAOe-OrganicWallpaper.png|Organic $400,500
+|Agency-GTAOe-RoyalWallpaper.png|Royal $442,500
+}}
+|9 different options:
+$187,500 - $442,500
+|-
+|Highlight
+|''Choose from a palette of sophisticated colors, featuring elegant favorites like Gallery Gray, Bodacious Brown, and Rectum Red.''
+|{{Gallery
+|Agency-GTAOe-CharcoalHighlight.png|Charcoal*
+|Agency-GTAOe-SageHighlight.png|Sage
+|Agency-GTAOe-GreenHighlight.png|Green
+|Agency-GTAOe-GrayHighlight.png|Gray
+|Agency-GTAOe-PurpleHighlight.png|Purple
+|Agency-GTAOe-RedHighlight.png|Red
+|Agency-GTAOe-BrownHighlight.png|Brown
+|Agency-GTAOe-AshHighlight.png|Ash
+|Agency-GTAOe-MossHighlight.png|Moss
+}}
+|9 different options each for $100,000
+|-
+|Armory
+|''You might be asking yourself, is it standard practice for an agency to have its own in-house armory and weapons expert? Of course! How do you think these deals get done.''
+|[[File:Agency-GTAOe-ArmoryOption.png|thumb|300px]]
+|$720,000
+|-
+|Accommodation
+|''You know the drill. Work. Sleep. Get Rich, Repeat. Keeping it all in arm's reach isn't lazy. It's business efficiency.''
+|[[File:Agency-GTAOe-AccomodationOption.png|thumb|300px]]
+|$275,000
+|-
+|Vehicle Workshop
+|''Fashionable office? Check. Loyal clients? Check. A workshop to transform vehicles into highly defensive, extremely dangerous weapons of mass destruction? Check.''
+|[[File:Agency-GTAOe-VehicleWorkshopOption.png|thumb|300px]]
+|$800,000
+|}
+<nowiki>*</nowiki> Set by default on the initial purchase. Only charges when switching back during the renovation.
+
+==Gallery==
+===Exterior===
+{{Gallery
+|FClinton&Partner-GTAOe-RockfordHillsLocationSignage.png|[[F. Clinton and Partner]] sign on the exterior of the [[Rockford Hills]] location.
+|FClinton&Partner-GTAOe-CelltowaBuildingSignage.png|F. Clinton and Partner sign on the exterior of the [[Celltowa Building]] in [[Vespucci Canals]].
+|FClinton&Partner-GTAOe-GalileoHouseSignage.png|F. Clinton and Partner sign on the exterior of [[Galileo House]] in [[Hawick]].
+|FClinton&Partner-GTAOe-LittleSeoulSignage.png|F. Clinton and Partner sign on the exterior of the [[Little Seoul]] building.
+}}
+
+===Interior===
+====Overview====
+{{Gallery
+|Agencies-GTAOe-OfficeLevelOverview.png|Office level.
+|Agencies-GTAOe-OfficeReceptionArea.png|Reception area.
+|Agencies-GTAOe-FranklinsOffice.png|[[Franklin Clinton|Franklin]]'s office.
+|Agencies-GTAOe-PlayersOffice.png|[[GTA Online Protagonist]]'s office.
+|Agencies-GTAOe-PlayerOfficeTrophyCollection.png|The player's office with trophy collection.
+|Agencies-GTAOe-ConferenceRoom.png|Conference room.
+|Agencies-GTAOe-Kitchen.png|Office kitchen area.
+|Agencies-GTAOe-Stairwell.png|Stairwell to Operations level.
+|Agencies-GTAOe-OperationsLevelOverview.png|Operations level.
+|Agencies-GTAOe-OperationsBar.png|Operations break area.
+|Agencies-GTAOe-OperationsLoungeRoom.png|Operations lounge room.
+|Agencies-GTAOe-Armory.png|Armory.
+|Agencies-GTAOe-OperationsEmptyArmory.png|Operations boardrooms (if the Armory is not purchased).
+|Agencies-GTAOe-PersonalQuarters.png|Personal quarters.
+|Agencies-GTAOe-PersonalQuartersBed.png|Bed and telescope.
+|Agencies-GTAOe-PersonalQuartersCloset.png|Personal closet.
+|Agencies-GTAOe-PersonalBathroom.png|Personal bathroom.
+|Agencies-GTAOe-VehicleWorkshop.png|Vehicle workshop in the garage.
+|Agencies-GTAOe-GarageNoWorkshopWall.png|Walled off area in the garage (if the workshop is not purchased).
+|Agencies-GTAOe-ParkingSignage-FranklinAndPartner.png|"F. Clinton" and "Partner" parking signs on the top floor of the garage, added in [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update.
+|Agencies-GTAOe-ParkingSignage-CompanyCarAndVisitors.png|"Company Car" and two "Visitor" parking signs on the top floor of the garage, added in The Criminal Enterprises update.
+|Agencies-GTAOe-ParkingSignage-Staff.png|"Staff" parking sign on the bottom of the garage, added in The Criminal Enterprises update.
+}}
+
+====Details====
+{{Gallery
+|Agencies-GTAOe-FranklinsOffice-PlaqueWall.png|Wall of plaques in Franklin's office, featuring [[Los Santos Corkers Baseball Club|Los Santos Corkers]] baseball jerseys and gold records for [[Kill.D.Sac]] and [[Corner Killahz]].
+|Agencies-GTAOe-FranklinsOffice-Shelves1.png|Shelf in Franklin's office, featuring a photograph of [[Denise Clinton]].
+|Agencies-GTAOe-FranklinsOffice-Shelves2.png|Another shelf in Franklin's office, featuring a framed drawing of the "We Missed You" graffiti in [[Chamberlain Hills]].
+|Agencies-GTAOe-FranklinsOffice-ChopDrawing.png|Drawing of [[Chop]] hanging in Franklin's office, referencing the ''Grand Theft Auto Online'' [[Entry Screen]] background of [[:File:EntryScreen-GTAO-TextureFiles-ChopChamberlainHills.png|Chop with a ripped Los Santos Panic jersey]].
+|Agencies-GTAOe-FranklinsOffice-PDMPlaque.png|Franklin's [[Premium Deluxe Motorsport]] Employee of The Month plaque.
+|Agencies-GTAOe-FranklinsOffice-Computer.png|Franklin's computer, featuring a background of Chop and a [[ZiT]] music player.
+|Agencies-GTAOe-FranklinsOffice-Poster.png|"You Own Los Santos" poster, appearing to be a modified version of the "Los Santos Owns You" poster found in Franklin's [[3671 Whispymound Drive|home]].
+|LamarDavis-GTAOe-AgencyIdle.png|[[Lamar Davis]] smoking with [[Chop]] in the Operations lounge room.
+}}
+
+====Trophies and Collectibles====
+{{Gallery
+|OnCourse-GTAOe-PlayerGolfBag.png|A [[ProLaps (HD Universe)|ProLaps]] golf bag that appears in the [[GTA Online Protagonist|player]]'s office after completing [[On Course]].
+|InvestigationTheMarina-GTAOe-EvidencePhoto.png|Evidence photo on the player's desk after completing [[Investigation: The Marina]].
+|NightlifeLeak-GTAOe-ClubPromoterBackpack.png|The [[Club Promoter]]'s backpack in the player's office after completing [[Nightlife Leak/Finale|The Nightlife Leak]].
+|InvestigationTheCountryClub-GTAOe-MansionPhoto.png|Photo of [[Richman Mansion]] on the player's desk after completing [[Investigation: The Country Club]].
+|InvestigationTheCountryClub-GTAOe-LimoDriverWallet.png|Wallet of the limo driver on the player's desk after completing Investigation: The Country Club (replaces the mansion photo).
+|InvestigationGuestList-GTAOe-LawyerCarKeys.png|[[Ben Brooks' Lawyer]]'s [[Super Diamond|car]] keys on the player's desk after completing [[Investigation: Guest List]].
+|InvestigationDavis-GTAOe-FeudBobblehead.png|A [[Feud Baseball Team]] bobblehead on the player's desk after completing [[Investigation: Davis]].
+|InvestigationTheBallas-GTAOe-BoarsBobblehead.png|A [[Boars Baseball Club]] bobblehead on the player's desk after completing [[Investigation: The Ballas]].
+|StudioTime-GTAOe-AndersonPaakDrumstick.png|[[Anderson .Paak]]'s drumstick on the player's desk after completing the [[Studio Time]].
+|Agencies-GTAOe-PlayerOffice-SafePhones&Laptop.jpg|The three target phones and laptop in the player's Agency Safe.
+|NightlifeLeak-GTAOe-GospelGoldRecord.png|Gold record of "Gospel (feat. Eminem)" in the player's office after completing the [[Nightlife Leak/Finale|Nightlife Leak]].
+|HighSocietyLeak-GTAOe-TheScenicRouteGoldRecord.png|Gold record of "The Scenic Route (feat. Rick Ross & [[Anderson .Paak]])" in the player's office after completing the [[High Society Leak/Finale|High Society Leak]].
+|SouthCentralLeak-GTAOe-BlackPrivilegeGoldRecord.png|Gold record of "Black Privilege" in the player's office after completing the [[South Central Leak/Finale|South Central Leak]].
+|StudioTime-GTAOe-ETAGoldRecord.png|Gold record of "ETA (feat. Anderson .Paak, [[Snoop Dogg]], & Busta Rhymes)" in the player's office after completing [[Studio Time]].
+|DontFuckWithDre-GTAOe-FallinUpGoldRecord.png|Gold record of "Fallin' Up (feat. THURZ & Cocoa Sarai)" in the player's office after completing [[Don't Fuck With Dre]].
+|TheDataLeaks-GTAOe-DiamondMindGoldRecord.png|Gold Record of "Diamond Mind (feat. Nipsey Hussle & Ty Dolla Sign)" in the player's office after completing all of [[The Contract: Dr. Dre|The Data Leaks]] missions.
+|ShortTrips-GTAOe-SeedCapitalTrophy.png|A model of the sign on the exterior of [[LD Organics]], trophy for completing [[Short Trip - Seed Capital]].
+|ShortTrips-GTAOe-FireItUpTrophy.png|A small marijuana plant, trophy for completing [[Short Trip - Fire It Up]].
+|ShortTrips-GTAOe-OGKushTrophy.png|A model of the LD Organics [[Youga Custom]], trophy for completing [[Short Trip - OG Kush]].
+|Agency-GTAOe-BonusTrophy-50Contracts.png|A trophy that appears on the player's desk upon completing 50 [[Security Contracts]].
+}}
+
+===Vehicles===
+{{Gallery
+|Agencies-GTAOe-AgencyJubilee-FrontQuarter.png|The Agency-provided armored [[Jubilee]] parked in the Agency garage's "Company Car" parking space.<small>([[:File:Agencies-GTAOe-AgencyJubilee-RearQuarter.png|Rear quarter view]])</small>
+|Agencies-GTAOe-AgencySuperVolitoCarbon-FrontQuarter.png|The Agency-provided [[SuperVolito Carbon]]. <small>([[:File:Agencies-GTAOe-AgencySuperVolitoCarbon-RearQuarter.png|Rear quarter view]])</small>
+|Agencies-GTAOe-FranklinsBuffaloSTX-FrontQuarter.png|[[Franklin Clinton|Franklin]]'s [[Buffalo STX]] sometimes parked in the Agency garage's "F. Clinton" parking space. <small>([[:File:Agencies-GTAOe-FranklinsBuffaloSTX-RearQuarter.png|Rear quarter view]])</small>
+|Agencies-GTAOe-FranklinsBagger-FrontQuarter.png|[[Franklin Clinton|Franklin]]'s [[Bagger]] sometimes parked in the Agency garage's "F. Clinton" parking space. <small>([[:File:Agencies-GTAOe-FranklinsBagger-RearQuarter.png|Rear quarter view]])</small>
+|Agencies-GTAOe-Reever-FrontQuarter.png|[[Imani]]'s [[Reever]] parked in the Agency garage's "Staff" parking space. <small>([[:File:Agencies-GTAOe-Reever-RearQuarter.png|Rear quarter view]])</small>
+|Agencies-GTAOe-Emperor-LamarG.png|Lamar's [[Emperor]], sometimes seen in place of the Reever in the garage's "Staff" parking space after [[Short Trips]].
+|Champion-GTAOe-DrDre-AgencyGarage-FrontQuarter.png |[[Dr. Dre]]'s [[Champion]] parked in the Agency garage's "Visitors" parking space between [[On Course]] and [[Studio Time]]. <small>([[:File:Champion-GTAOe-DrDre-AgencyGarage-RearQuarter.png|Rear quarter view]])</small>
+|SuperDiamond-GTAOe-BenBrooksLawyer-AgencyGarage.png|[[Ben Brooks' Lawyer]]'s [[Super Diamond]] parked in the garage's second "Visitors" parking space between [[Investigation: Guest List]] and [[High Society Leak/Finale]].
+}}
+
+==Oversights==
+*When entering the Agency, players can enter combat stance and throw punches as they exit the elevator. However, they will revert to passive stance right after the entry cutscene ends.
+*Occasionally, the F. Clinton & Partner sign at the entrance of the building might disappear.<ref>[[File:Agencies-GTAVe-MissingSign1.png|thumb|left|270px]][[File:Agencies-GTAVe-MissingSign2.png|thumb|left|270px]]{{Clr}}</ref>
+*Upon purchasing renovations for an Agency, Franklin will text the player with his phone icon from ''[[Grand Theft Auto V|GTA V]]''. It will always be busy and the phone number will show.
+*Entering the Agency garage on a motorcycle will show no entry animation.
+*When using the elevator to access the garage, the doors may not completely open, resulting in the Protagonist glitching through the doors during the entry cutscene.
+*When approaching the elevator lobby from a garage level, the player character may run into an invisible wall momentarily before being able to walk forward to the elevators. This glitch seems to happen if entering from the exterior garage entrance.
+*Attempting to enter the Agency garage while [[On Call]] will give a pop-up erroneously calling the garage an [[Auto Shops|Auto Shop]].<ref>[[File:Agencies-GTAOe-OnCallAutoShopPopupBug.png|thumb|275px|left]]{{Clr}}</ref>
+*Upon the update's release, there was a glitch that allowed the player to drive their agency Jubilee into other players' agency garages in a different location, automatically sending the vehicle back. After this, a duplicated Jubilee would be seen inside their own agency garage, which could be customised and insured to make it a personal vehicle<ref>[[File:Jubilee-GTAOe-ServiceVehicleDupeGlitch.png|thumb|275px|left|The agency Jubilee (right) and the duplicated one (left).]]{{Clr}}</ref>, but unsellable as its value is beyond $50,000. This was patched in later updates.<ref>[https://twitter.com/TezFunz2/status/1483084331895689218 Tez2 on Twitter]</ref>
+*Sometimes, the player's office might revert to its "setup" state (with all contents missing and moving boxes strewn around), and the female receptionist will also vanish from her desk. This can be fixed by exiting and re-entering the Agency. This glitch may also occur after renovating the Agency or setting it as the spawn point.
+*Rarely, the player is unable to request another civilian helicopter from the transportation list other than the free agency [[SuperVolito Carbon]], even if the player already owns one. This can be fixed by exiting and re-entering the Agency.
+*When spawning into the Agency in a public lobby, the armorer might not be at his post, making it impossible to resupply/purchase weapons. Exiting the Agency and re-entering does not always fix this; the only option to restore the armorer is to find a new session.
+*The office safe may occasionally reset to $0 (encountered on [[PS4]]).
+
+==References==
+{{Ref List}}
+
+[[Category:Properties in GTA Online]]
+[[Category:Locations in GTA Online in Los Santos]]
+[[Category:Businesses in GTA Online]]
+
+[[es:Agencia]]

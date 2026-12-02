@@ -1,0 +1,374 @@
+{{Infobox safehouse
+|image          = 
+|style          = {{HUDIcons|game=O|base|animated=y}} Underground bunker
+|occupants      = *{{GTAOP}}
+*[[Motorcycle Clubs]] {{Small|(determinant)}}
+*[[Organizations]] {{Small|(determinant)}}
+|price          = [[Money|$]]1,250,000-2,950,000 base price to $5,767,500
+|game           = O
+}}
+{{Quote|No one puts together a sprawling underground facility quite like the IAA, and no one else is quite as willing to sell it via Maze Bank Foreclosures for a quick injection of liquidity.|Online loading screen description.}}
+'''Facilities''' are underground bases introduced to {{O}} in [[GTA Online: The Doomsday Heist|The Doomsday Heist]] update.
+
+==Description==
+Facilities are huge multilevel underground facilities operated by the [[International Affairs Agency|IAA]]. They may be customized with several additions, similar to [[Bunkers]], Motorcycle [[Clubhouses]] and CEO [[Offices]].
+
+Facilities were originally introduced to the {{GTAOP}} by an unsolicited phone call from [[Lester Crest]], until [[GTA Online: The Contract|The Contract]] update. As part of quality-of-life improvements, such calls were made to be only manually triggered.
+
+{{Quote|Work with Lester Crest to save the world from total annihilation. Purchase a Facility to access the adrenaline-fueled Doomsday Heist and a range of high-tech vehicles.|Map icon description}}
+
+{{Help Text|Visit [[File:TheDoomsdayHeist-GTAO-RadarIcon.png|15px]] to learn more about The Doomsday Heist and prevent the end of the world.}}
+{{Help Text|Contact Lester Crest}}
+
+
+{{Help Text|Go to foreclosures.maze-bank.com to purchase a Facility. This property gives you access to The Doomsday Heist planning room as a Boss.}}
+{{Quote|Hey, uhh, I know we've got that other thing... you're still working on that, right? Right, great...<br>Okay, well I've got something else. Something so big and so secret, we've gotta hide it under a thousand tonnes of reinforced concrete.<br>Buy an ex-government facility on Maze Bank and I'll meet you over there.<br>This'll make any bank job we could pull look like small fry.| Lester}}
+{{Help Text|Visit the [[File:TheDoomsdayHeist-GTAO-RadarIcon.png|15px]] near Lester's house at any time and he'll call you again with details of the job.}}
+
+In a similar manner to [[Bunkers]] and [[Hangars]], facilities can be purchased for use both by [[Organizations]] and [[Motorcycle Clubs]] however there is no on-going business operation within that requires the player to register as a CEO, Biker President or VIP other than the actual Heist missions. If the player is in a [[Crews|crew]], the crew logo will be prominently displayed on walls and the floor throughout the Facility. A new [[Interaction Menu]] Facility Management function allows the player to turn the logo display on or off, invite other players or turn the Heist Planning Screen on or off.
+
+An intercom plays regular announcements indicating the ongoing IAA occupation of the facility.
+
+After completing acts of [[The Doomsday Heist]], memorabilia from said Heist will crop up around the facility:
+*Upon completion of Act I:
+**An IAA "For Valor" plaque will appear on the front desk of the facility.
+**IAA agents begin to spawn around the Lounge. All agents do not have any IAA badge present but are still equipped with a gun belt, sometimes empty or containing a Glock. Female Agents rarely spawn but are character models of random business pedestrians.
+*Upon completion of Act II:
+**A full-size model of the sea mine seen in [[The Bogdan Problem]] will appear in the lobby area.
+**A miniature model of the [[Ramius|submarine]] featured in the Doomsday Heist will appear in a glass case.
+*Upon completion of Act III:
+**A large statue will appear in the previously empty space to the right of the Orbital Cannon room's location. This statue is the same model as that seen outside the [[FIB Headquarters]].
+**Small models of the [[Thruster]], a satellite, and the rocket seen in [[The Doomsday Scenario]] will appear in the Lounge.
+
+These memorabilia are given to anyone who participated in the corresponding finales, meaning those who own a Facility will get these as well. Players who do not own a Facility yet will still get the memorabilia when they purchase one.
+
+==Layout==
+<!--Scrolling size is intentional - do not reduce-->
+<div style="overflow:auto;">
+[[File:Facilities-GTAO-Floorplan_Map_Key.png|thumb|center|1024px|The Layout with security camera locations and other points of interest marked.]]
+</div>
+===Exterior===
+The player enters the facility via a large oval elevator from the surface. Entering the corona on foot or with a vehicle or flying an approach and selecting the option to enter will trigger a small cutscene showing the surface platform splitting into two doors which swing upwards and reveal the elevator platform which descends into the structure. If the player is entering on foot, the cutscene will include them entering a PIN on the keypad controls for the elevator. During the entrance cutscene, the exterior of the Facility shows the style the player has chosen.
+
+===Garage===
+Once underground, players appear in a large oval room containing the garage storage areas. The  level (designated -3) contains storage for large weaponized vehicles including the [[Avenger]]. The [[Weaponized Vehicle Workshop]] with the [[Weapon Mechanic]] is found at one end. A small keypad terminal with a yellow corona is used to return to the surface on foot. Ramps and stairs lead up to the mezzanine level that runs around the outside edge of the oval room. A blue corona in the workshop provides the vehicle management menu to rearrange the stored vehicles. A walkway is visible on a third level but it is inaccessible.
+
+The oval room serves as storage for seven smaller personal vehicles and five large weaponized vehicles; the southern area stores the Avenger on the lower area close to the main elevator, while the southern side of the mezzanine level stores the [[Chernobog]] and the [[RCV]] on the right and left side of the Avenger, respectively, together with three personal vehicles. The northern side of the mezzanine level stores four more personal vehicles and the [[TM-02 Khanjali]] at the center of said area. The circular platform accessed by the double set of stairs stores the [[Thruster]].
+
+From level -3, a walkway at the opposite end to the workshop is manned by an armed guard and leads to the security area.
+
+===Security===
+A walk-through metal detector branded and operated by [[Gruppe Sechs (HD Universe)|Gruppe Sechs]] must be passed through (with an audible buzz). A security guard can be seen typing at one dual-screen [[computer]] and another unattended computer is next to him. A small glass-walled office on the right contains a guard manning another computer and there is a re-spawning [[Minigun]] with 500 rounds that spawns on the counter and can be picked up from inside the office for free reloads. 
+
+If the optional Security Room upgrade was purchased, the entry is on the left directly opposite the Minigun.
+
+Inside the Security Room is a central table with 5 further weapon pickups that re-spawn every 5 minutes:
+*2 [[Sticky Bombs]]
+*[[Combat PDW]]
+**With 60 rounds SMG ammunition
+*[[Special Carbine]]
+**With 120 rounds Assault Rifle ammunition
+*[[Pistol .50]]
+**With 18 rounds Pistol ammunition
+*[[Assault Shotgun]]
+**With 64 rounds Shotgun ammunition
+
+There is a single security staff member operating a CCTV terminal. The player can take over control and view and control the 13 available camera positions (even though there are only 12 monitors on the desk).
+{{Gallery
+|Facilities-GTAO-CCTV-01-HeistPlanningRoom.png|
+|Facilities-GTAO-CCTV-02-SleepingQuarters.png|
+|Facilities-GTAO-CCTV-03-WarRoom.png|
+|Facilities-GTAO-CCTV-04-SecurityRoom.png|
+|Facilities-GTAO-CCTV-05-Lobby1.png|
+|Facilities-GTAO-CCTV-06-Lobby2.png|
+|Facilities-GTAO-CCTV-07-Lobby3.png|
+|Facilities-GTAO-CCTV-08-Office1.png|
+|Facilities-GTAO-CCTV-09-Office2.png|
+|Facilities-GTAO-CCTV-10-Lounge.png|
+|Facilities-GTAO-CCTV-11-Garage1.png|
+|Facilities-GTAO-CCTV-12-Garage2.png|
+|Facilities-GTAO-CCTV-13-Exterior.png|
+}}
+A [[Weapon Lockers|gun locker]] is on the far wall and performs the same function as those found in [[Bunkers]], [[Clubhouses]] and [[Offices]], allowing the player to assign a custom subset of owned weapons to be carried around.
+
+The [[Strike Team]] terminal is located on the desk looking out into the hallway. This allows the player to call 3 levels of mercenary strike on other players.
+
+===Lobby/Reception===
+Next is a large L-Shaped reception desk staffed by a male and a female [[Facility Receptionist]]. These receptionists operate similarly to the [[Assistant]] in an office and will provide free snacks and access to [[Pegasus Lifestyle Management|Pegasus Concierge Services]] to leave the Facility in a helicopter, with a small fee of $200 - $5,000 (depending of the aircraft).
+
+Walkways are accessible behind the reception desk and overlook the office areas below. Three stairways lead down to the lower level. The fire doors on the opposite side of the stairways are inaccessible to the player.
+
+Continuing along the main lobby corridor from reception leads past the sleeping quarters to another lobby.
+
+===Sleeping Quarters===
+A door on the left leads to the sleeping quarters (if purchased). This provides the player with a spawn location option to allow them to start a session inside the facility. <!--"A wardrobe is in here enabling the player to change outfits." (bedroom upgrade may be required, no wardrobe with the first level sleeping quarters upgrade)-->
+
+===Lobby===
+A second lobby area with exits to the War Room on the left and 2 exits to the overhead walkways on the right. The first exit provides most convenient access to the Lounge area overlooking the offices below. The second exit provides access to the Server area and the Heists Setup Room.
+
+===War Room===
+The War Room is a circular room containing eight ceiling mounted curved displays surrounding a central circular control for the [[Orbital Cannon]].
+
+===Lounge===
+The lounge is a rectangular room with seating and a working [[Internet in GTA Online|Internet accessible]] [[iFruit]] computer and can be upgraded to include a wall-mounted [[Television in GTA V|TV]].  Once installed in the Lounge, the privacy glass feature can be turned on or off using the control panel located to the left of the main door when standing in the Lounge. By default, the privacy feature is disabled but can be toggled on or off as desired.
+
+===Office===
+Downstairs from the lobby and gantry, there is a large office space with 8 desks with triple monitor computer displays. Breakout space is directly beneath the lounge with operational [[Vending Machines]] and tables and seats which is then followed by a second office space with a further 4 desks. IAA agents both male and female can only spawn when there isn't an active heist, with the exception of two periodically spawn near the vending machine.
+
+====Open Server Area====
+At the far end of the office space on two levels are computer server towers which are attended by multiple NPCs in white lab coats, all wearing generic doctor ID badges from St. Rytkonen University Medical Center claiming to be "James Smith" Attending Physician.
+
+If the Orbital Cannon is purchased, the server towers are visually updated to be twice as tall with a much cleaner design.
+
+===Heist Planning Room===
+Back upstairs, the final accessible room in the facility is the Heist Planning Room where [[Lester Crest]] introduces the player to [[Avon Hertz]] and [[Cliffford]] to set in motion the events of [[The Doomsday Heist]] itself. Players can access this room to play through the heists and return to replay any of them later.
+
+==Daily Fees==
+Owning a facility will incur a standard daily fee of $500, plus a $50 [[Garage Mechanic]] fee. Opting for the Security Room and Orbital Cannon will cost the maximum fee of $1,050 daily.
+*$500 Base cost + $50 Garage fee
+*+ $100 Security Room
+*+ $400 Orbital Cannon
+
+==Facilities==
+===Map===
+{{Gallery
+|MBF-GTAO-Facilities-Map.png|
+}}
+===Locations===
+{| class="wikitable"
+! colspan="5" align="center" width="100%" | Facilities
+|-
+! width="9%" |Facility
+! width="30%" |Image
+! width="44%" |In-game description
+! width="8%" |Price
+|-
+|[[Paleto Bay]]
+|[[File:Facilities-GTAO-PaletoBay.png|thumb|150px|center]]
+|''If you're the kind of mastermind who likes the calming sound of the ocean to be audible beneath the maniacal laughter echoing through the cavernous halls of your secret lair, then this is the beauty spot for you.''
+|$1,250,000
+|-
+|[[Mount Gordo]]
+|[[File:Facilities-GTAO-MountGordo.png|thumb|150px|center]]
+|''Forget the scare stories; there are no ghosts, and no one does yoga here. The foothills of Mount Gordo are the perfect backwater spot for an off-the-books, nuke-proof hideaway.''
+|$1,465,000
+|-
+|[[Sandy Shores]]
+|[[File:Facilities-GTAO-SandyShores.png|thumb|150px|center]]
+|''These days, Sandy Shores is an up and coming second home hotspot for the criminally deranged, and here's your chance to jump the waiting list. Act now: in this neighborhood an abandoned military installation won't be on the market for long.''
+|$2,740,000
+|-
+|[[Zancudo River]]
+|[[File:Facilities-GTAO-ZancudoRiver.png|thumb|150px|center]]
+|''This charming riverside spot is cold in the winter, baking hot in the summer, and has swarms of malarial mosquitoes all year round. You wanted secluded, well here it is.''
+|$2,100,000
+|-
+|[[Grand Senora Desert]]
+|[[File:Facilities-GTAO-GrandSenoraDesert.png|thumb|150px|center]]
+|''A really fascinating site with lots of history and character. No need to worry about the small print, just tell your lawyer to sign. We are legally required to give notice of documents suggesting this site was recently a nuclear testing facility. No steps have been taken to ensure its safety.''
+|$2,525,000
+|-
+|[[Lago Zancudo]]
+|[[File:Facilities-GTAO-LagoZancudo.png|thumb|150px|center]]
+|''It might not occur to you to excavate a subterranean facility in marshland overlooked by the largest military base in the state. But now the idea's in your head, how can you resist?''
+|$1,670,000
+|-
+|[[Route 68]]
+|[[File:Facilities-GTAO-Route68.png|thumb|150px|center]]
+|''When you're thinking of investing in a labyrinthine military-grade vault hundreds of feet below ground, the address is everything. Just off the iconic Route 68, surrounded by mountain peaks, this little number is just the country retreat you've been looking for.''
+|$2,312,500
+|-
+|[[RON Alternates Wind Farm]]
+|[[File:Facilities-GTAO-RONWindfarm.png|thumb|150px|center]]
+|''You've always suspected the eco movement in San Andreas was a front for something, and now you know. The power from this wind farm has been redirected into your hot tub, and the turbines make an excellent deterrent to inquisitive police helicopters.''
+|$1,855,000
+|-
+|[[Land Act Reservoir]]
+|[[File:Facilities-GTAO-LandActReservoir.png|thumb|150px|center]]
+|''The only thing edgier than owning a sprawling underground facility is owning one that could fill with water at any second. Just avoid target practice near the east wall, and you'll probably be fine.''
+|$2,950,000
+|}
+
+==Modifications/Fortifications==
+{| class="wikitable"
+! colspan="5" align="center" width="100%" | Customization options
+|-
+! width="9%" | Option
+! width="27%" | Description
+! width="27%" | Image
+! width="27%" | Price
+|-
+|Facility Style
+|9 color schemes
+|
+{{Gallery
+|Facilities-GTAO-Style-Utility-Default.png|Utility $150,000* (default option)
+|Facilities-GTAO-Style-Expertise.png|Expertise $187,500
+|Facilities-GTAO-Style-Altitude.png|Altitude $225,000
+|Facilities-GTAO-Style-Power.png|Power $262,500
+|Facilities-GTAO-Style-Authority.png|Authority $300,000
+|Facilities-GTAO-Style-Influence.png|Influence $337,500
+|Facilities-GTAO-Style-Order.png|Order $375,000
+|Facilities-GTAO-Style-Empire.png|Empire $412,500
+|Facilities-GTAO-Style-Supremacy.png|Supremacy $450,000
+}}
+|$150,000-$450,000
+|-
+|Facility Graphics
+|9 wall textures and decorations<sup>?</sup>
+|
+{{Gallery
+|Facilities-GTAO-Graphics-Default.png|$65,000* (default option)
+|Facilities-GTAO-Graphics-77000.png|$77,000
+|Facilities-GTAO-Graphics-90500.png|$90,500
+|Facilities-GTAO-Graphics-106500.png|$106,500
+|Facilities-GTAO-Graphics-124000.png|$124,000
+|Facilities-GTAO-Graphics-134000.png|$134,000
+|Facilities-GTAO-Graphics-145500.png|$145,500
+|Facilities-GTAO-Graphics-159500.png|$159,500
+|Facilities-GTAO-Graphics-175000.png|$175,000
+}}
+|$65,000-$175,000
+|-
+|[[Orbital Cannon]]
+|Weapons System
+|[[File:Facilities-GTAO-OrbitalCannonOption.png|thumb|center|280px]]
+|$900,000
+|-
+|Security Room
+|Surveillance and [[Strike Team]] base.
+|[[File:Facilities-GTAO-SecurityRoomOption.png|thumb|center|280px]]
+|$775,000
+|-
+|Lounge
+|3 levels of fit-out for the default lounge
+|
+{{Gallery
+|Facilities-GTAO-Lounge-Utility-Default.png|Utility $50,000* (default option)
+|Facilities-GTAO-Lounge-Prestige.png|Prestige $186,500
+|Facilities-GTAO-Lounge-Premier.png|Premier $245,000
+|Facilities-GTAO-Lounge-Utility-PrivacyGlassOption.png|+$95,000
+}}
+|$50,000-$245,000
+$95,000 for privacy glass
+|-
+|Sleeping Quarters
+|Add sleeping quarters with 3 levels of fit-out.
+|
+{{Gallery
+|Facilities-GTAO-SleepingQuarters-Utility-Default.png|Utility $150,000
+|Facilities-GTAO-SleepingQuarters-Prestige.png|Prestige $235,000
+|Facilities-GTAO-SleepingQuarters-Premier.png|Premier $290,000
+}}
+|$150,000-$290,000
+|}
+:''*'' Set by default on the initial purchase. Only charges when switching back during the renovation.
+:<sup>?</sup>The Facility Graphics will also affect the facility windows' pattern, and the wall's graphic inside the Lounge.
+
+==Staff==
+*[[Weapon Mechanic]]
+*[[Facility Receptionist]] (2)
+*[[Gruppe Sechs (HD Universe)|Gruppe Sechs]] security gate operator.
+*Computer scientists/doctors
+*[[International Affairs Agency|IAA]] Agents/Security
+
+==Galleries==
+===Opening Tour===
+{{Gallery
+|Facilities-GTAO-PurchaseSummary.png|A purchase summary.
+|Facilities-GTAO-Intro-Garage.png|Garage
+|Facilities-GTAO-Intro-SecurityRoom.png|Security Room
+|Facilities-GTAO-Intro-SleepingQuarters.png|Sleeping Quarters (if purchased)
+|Facilities-GTAO-Intro-Receptionists.png|Reception Services
+|Facilities-GTAO-Intro-Lounge.png|Lounge
+|Facilities-GTAO-Intro-OrbitalCannon.png|Orbital Cannon (if purchased)
+|Facilities-GTAO-Intro-HeistPlanningRoom.png|Heist Planning Room
+}}
+===Features and Details===
+{{Gallery
+
+|Facilities-GTAO-Exterior.png|Exterior from the air.
+|Facilities-GTAO-Access-Keypad.png|Pedestrian access.
+|Avenger2-GTAO-Lift.png|Avenger access.
+|Facilities-GTAO-GarageInterior.png|The interior garage/storage area.
+|AvengerStorage-GTAO-FrontQtr.png|Avenger in storage.
+|Facilities-GTAO-VehicleManagement.png|Personal Vehicle management.
+|Facilities-GTAO-WorkshopMechanic.png|The Weapon Mechanic
+|Facilities-GTAO-ExitKeypad.png|The EXIT keypad.
+|Facilities-GTAO-GarageUpperLevelExit.png|Top level of the garage showing an exit corridor (inaccessible).
+|Facilities-GTAO-GarageSecurityGuard.png|Garage exit guarded doorway.
+|Facilities-GTAO-Gruppe6Station.png|Security station.
+|Facilities-GTAO-Computer-IAA-CloudLogo.png|Computer detail.
+|Facilities-GTAOee-Minigun.jpg|Minigun in the small office.
+|Facilities-GTAO-SecurityRoom-CCTVAccess.png|Security Room CCTV access.
+|Facilities-GTAOee-Weapons.jpg|Weapons inside the Security Room.
+|Facilities-GTAO-SecurityRoom-Gunlocker.png|Gunlocker.
+|Facilities-GTAO-GunlockerMenu.png|Gunlocker Menu.
+|Facilities-GTAO-SecurityRoom-StrikeTeamDesk.png|Strike Team terminal location.
+|Facilities-GTAO-ReceptionServices.png|Reception Services
+|Facilities-GTAO-ReceptionServices-Pegasus.png|Reception Pegasus Concierge Service.
+|Facilities-GTAO-Office.png|Office space.
+|Facilities-GTAO-Office-UpperWalkways.png|Upper walkways over the office.
+|Facilities-GTAO-Lounge.png|The default lounge decor.
+|Facilities-GTAO-Lounge-iFruit-Computer.png|Internet accessible iFruit in the Lounge
+|Facilities-GTAO-ServerRoom.png|Server area with staff.
+|Facilities-GTAO-HeistPlanningRoomInactive.png|The Heist Planning Room.
+|Facility Receptionist-GTAO-Female.png|Female Receptionist.
+|Facility Receptionist-GTAO-Male.png|Male Receptionist.
+|Facilities-GTAOee-LockersLeft.jpg|Lockers on the left.
+|Facilities-GTAOee-LockersRight.jpg|Lockers on the right.
+|Facilities-GTAOee-BenchLeft.jpg|Trinkets on and around the left bench.
+|Facilities-GTAOee-BenchRight.jpg|Trinkets on and around the right bench.
+|Facilities-GTAOee-ForValorSign.jpg|For Valor sign at the front desk.
+|Facilities-GTAOee-Mine.jpg|A Sea Mine near the front desk.
+|Facilities-GTAOee-Submarine.jpg|The Submarine nearby.
+|Facilities-GTAOee-MiniModels.jpg|Mini models of the Jetpack, nuclear missile and the Orbital Canon in the relaxation room.
+|Facilities-GTAOee-BirdStatue.jpg|Giant bird statue near the Orbital Canon room.
+|Facilities-GTAO-VehicleParts-1.png|Avenger's wing and the TM-02 Khanjali's track in the workshop.
+|Facilities-GTAO-VehicleParts-2.png|RVC's water hose, Thruster's exhaust, and Chernobog's headlights.
+|Facilities-GTAO-VehicleParts-3.png|RVC's door, Thruster's small rotors, and TM-02 Khanjali's turret end.
+|Facilities-GTAO-VehicleParts-4.png|Thruster's handlebars.
+|Facilities-GTAO-VehicleParts-5.png|TM-02 Khanjali's turret and track, Chernobog's door, Avenger's nose camera, and a Chernobog's wheel in the back.
+|Facilities-GTAO-VehicleParts-6.png|RVC's plow, Avenger's wing, and Chernobog's wheels.
+|PaletoBayFacility-GTAO-MilitaryStationedOutside.jpg|Military will appear outside the player-owned Facility upon completion of the Doomsday Heist.
+}}
+
+===Video===
+{{Video Gallery
+|{{YouTube|S0Aoq8g8pxU}}
+}}
+
+==NPC-Owned Facilities==
+===The 10th Facility===
+A non-purchasable IAA Facility is located under the [[Radio Telescope Array]], which appears in [[The Doomsday Heist]] Act I Finale, [[The Data Breaches]], and revisited in [[LSA Operation - Whistleblower]]. In this version, the garage area is not present, being replaced by the entrance elevator, directly beside the security scanner. There is another elevator inside this facility which presumably is normally used to access the lower levels.
+
+At the opposite end of this Facility, the Heist Planning Room is replaced with a hallway that leads the players further inside the premises. This section is not accessible in any player-owned Facility. Along the hallway, there are several rooms & internal stairwells leading down through level -2. A Server Room is located on the floor below (level -3) and is only accessible via an internal stairwell at the end of level -2. A larger War Room in this version is located on level -2 & has four terminals which are used to remote-control exterior defence turrets. The turrets themselves have a dual set of a machine gun (similar to most remote guns) and an autocannon (similar to the [[Avenger]]'s cannons).
+
+===The 11th Facility===
+Another non-purchasable IAA facility is located under their [[IAA Headquarters|headquarters]], which appears in [[The Agency Deal]] [[The Agency Deal/Finale|finale]]. This one is mostly identical to the previous one and shares the same interior, but the access point is from an alternative entrance located near the construction site of the [[Pillbox North Station]]. This entrance leads the player to the Server Room on Level -3, and they must reach the interrogation room on Level -2, where the dealer is held. The War Room and Level -1 are inaccessible in this mission, although the stairs leading to Level -1 are still accessible.
+
+==Trivia==
+*Sometimes after completion of the Doomsday Heist, military personnel can be found outside the player's facility. They will not attack the player if approached.
+*The lockers found below the vehicle storage level may be filled with clothing items worn during setups and finales (depending of the roles chosen on said missions). However, they serve only as decorations and cannot be used unless the player purchases the set at the clothing stores. The second, sixth, sixteenth and twenty-third lockers will always stay empty.
+**Similarly, accessories retrieved from [[The Doomsday Heist/Preparations|preparations]] may appear on the benches, such as the black bag, laptop, paramedic equipment, torpedo ECU's and the black box.
+*For completing Acts accessories will show in the following area's of the Facility:
+**Act 1: Valor sign on front desk.
+**Act 2: Mini model of the submarine in a glass box, plus a model of the sea mine nearby.
+**Act 3: Giant statue of a bird on top of a globe beside the Orbital Cannon room. And tiny models of the jetpack, orbital cannon and a nuclear missile in the relaxation room.
+*By destroying each of the five owned facility weaponized vehicles ('''Avenger''', '''Thruster''', '''Khanjali''', '''Chernobog''' and '''RCV''') three to five times, their corresponding vehicle parts will begin to appear scattered around the workshop for every time they're destroyed (driving the vehicle into water also counts). These parts are:
+**'''Avenger''': wing, nose camera and rotor blade.
+**'''Thruster''': exhaust, small rotors and handlebars/joysticks.
+**'''TM-02 Khanjali''': tracks, remote grenade launcher and turret end/muzzle brake.
+**'''Chernobog''': door, dual headlight set and wheels.
+**'''RCV''': plow, door and water hose.
+*Owing to the continued presence of the [[International Affairs Agency|IAA]] and its staff at all player-owned locations, it's very likely that the purchase of a facility is actually a co-ownership with the IAA instead of complete ownership like with other purchasable properties, such as [[Apartments|apartments]], [[Galaxy Super Yacht|yachts]], [[Offices|offices]], [[Clubhouses|clubhouses]], [[Bunkers|bunkers]], [[Hangars|hangars]], and [[Arcades|arcades]].
+**A co-ownership also makes sense because the player does not have access to all visible areas within the facility, such as the 3rd floor walkway in the garage, despite the fact that they can customize the facility and expand it with additional features, like the bedroom and the [[Orbital Cannon|orbital cannon]].
+**Announcements over the intercom indicate that player-owned facilities also have non-visible areas which are inaccessible. For example, there is one announcement that states, ''"Bio-weapons containment area is currently in lockdown."''
+*If the player visits another person's facility without the security room upgrade, the visitor will be able to access the room and find it empty. The windows looking out to the lobby can be seen through while in the room, although if the player exits to the lobby and looks at their location, they will appear as a solid wall, and will stay that way until the upgrade is purchased.
+**If the facility owner attempts to access this room, the door will not open and a message informing the owner of the security room upgrade will appear.
+[[Category:Features]]
+[[Category:Features in GTA Online]]
+[[Category:Properties]]
+[[Category:Properties in GTA Online]]
+[[Category:Locations in GTA Online in Los Santos County]]
+[[Category:Locations in GTA Online in Blaine County]]

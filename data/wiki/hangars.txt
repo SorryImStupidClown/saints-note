@@ -1,0 +1,320 @@
+{{Disambiglink|This page is about the property required to run a Air Freight Cargo business. For operations of the business itself, see [[Free Trade Shipping Co]].}}
+{{Infobox safehouse
+|image = Hangar-GTAO-Interior.PNG
+|style = {{HUDIcons|game=O|smhangar|animated=y}} Aircraft hangar
+|occupants = 
+*[[Ron Jakowski]]
+*{{GTAOP}}
+*[[Charlie Reed]]
+*[[Rooster McCraw]]
+*[[Motorcycle Clubs]] {{Small|(determinant)}}
+*[[Organizations]] {{Small|(determinant)}}
+|price = [[Money|$]]1,200,000 - $5,670,000
+|game = O
+}}
+'''Hangars''' are purchasable properties in {{O}} added in the [[GTA Online: Smuggler's Run|Smuggler's Run]] update.
+
+==Description==
+Hangars are large aircraft storage facilities. They may be customized with several additions, similarly to [[Bunkers]], Biker [[Clubhouses]] and CEO [[Offices]].
+
+{{Help Text|Go to foreclosures.maze-bank.com to purchase a Hangar. This property gives you access to aircraft storage and allows you to start your own Air-Freight Business as a VIP, CEO or MC President.}}
+{{Quote|Hello there.<br>You ever think that something's, like, missing from your life?<br>And I don't mean just that your wife ran off, or that your best friend is too good for you.<br>Maybe it's that you're not running an air-freight operation out of your very own hangar.<br>Go to Maze Bank Foreclosures and get one and I'll be in touch.|Ron Jakowski's introductory phone call}}
+
+{{Quote|Hey, it's Ron... Jakowski... from Sandy Shores...<br>Look, I've got an opportunity... don't hang up... seriously... no, this is interesting...<br>What says interesting opportunity like endless blue skies?<br>If you buy a hangar on Maze Bank Foreclosures, we can build an air-freight business together... that's right, finally we can earn some air miles that are worth something. Ha!|Alternate call}}
+
+{{Quote|Hey, uh, I can't say too much, because they're listening... but there's more to those hangars on Maze Bank Foreclosures than you might realize.<br>You buy one, you buy me... well, I mean, you buy a partnership with me.<br>We'll go in together on the air-freight business. Now, how's that sound, huh?<br>Hello? Hello? You there? Oh goddammit! I hate cold calling.|Alternate call}}
+
+There are five hangars available to purchase from [[Maze Bank Foreclosures]].
+
+Once a hangar is purchased, an introduction cutscene is played upon first entry. The [[GTA Online Protagonist|protagonist]] discovers two corpses near an unoccupied [[Cuban 800]]. [[Ron Jakowski]], using an intercom speaker in the hangar, warns the player that he has a space weapon (Russian). The protagonist eventually finds him behind a stack of boxes, speaking through a microphone and watching through a small CCTV monitor. Ron is startled by the protagonist and gets scared until realizing they are his new business partner. He goes on to describe how he is alone and was supposed to be protected forever by [[Trevor Philips|his best friend]] who has "gone Vinewood" on him. Ron then reveals he is the one who killed the two (assumed) government agents and thinks he screwed up. Eventually, [[Charlie Reed]], the mechanic, appears from a room of the hangar with a [[Burger Shot (HD Universe)|Burger Shot]] bag and a thermos flask in his hands, and he is briefly introduced by Ron before being sent back to work. From there, Ron gives the player a full tour of the hangar, explaining how the facility works, showing the office, the living quarters (if purchased), the supply storage and the mechanic, who is able to modify owned aircraft. After the tour, both Ron and the player load the corpses into Ron's plane while he states he will be in touch with the player once they start the business after taking care of some [[Blaine County Radio Community Hour|radio work]].
+
+Following the [[GTA Online: San Andreas Mercenaries|San Andreas Mercenaries]] update, the player will get a call from [[Rooster McCraw]] to let them know that Ron has recruited him for their hangar business and that he can help them source [[Air Freight Cargo]]. Rooster can afterwards be found inside the hangar and, for a $25,000 fee, can be sent to source 1 or 2 cargo crates.
+
+===Trinkets===
+With the release of the San Andreas Mercenaries update, the room next to Charlie Reed's workshop will fill up with various trinkets from completing [[LSA Operations]] and the [[Project Overthrow]] missions. On top of the desk, there are several trinkets unlocked by completing the bonus objectives of each LSA Operation, while the bottom desk and the floor have certain equipment used and cargo crates collected during Project Overthrow. These trinkets are as follows:
+*[[LSA Operation - Direct Action]]: Merryweather key card and tracking device (can also be from [[LSA Operation - Surgical Strike]]).
+*[[LSA Operation - Whistleblower]]: Nightvision goggles, Charlie Reed's case files, a hard drive and USB.
+*[[Reporting for Duty]]: Black cargo crate.
+*[[Falling In]]: Orange cargo crate.
+*[[Breaking Ranks]]: Small Coil crate.
+*[[Unconventional Warfare]]: Black parachute bag.
+*[[Shock & Awe]]: Big Coil crate with [[Avi Schwartzman]]'s key card on top of it.
+{{Gallery
+|LSAOperations-GTAOee-Trinkets.jpg|
+|ProjectOverthrow-GTAOee-Trinkets1.jpg|
+|ProjectOverthrow-GTAOee-Trinkets2.jpg|
+}}
+
+==Functionality==
+The office provides the player with access to [[Free Trade Shipping Co]] to run their [[Air Freight Cargo|smuggling business]]. However, the player can simply use the hangar and workshop to store and modify aircraft without undertaking any smuggling operations.
+
+If the player has purchased a hangar at [[Fort Zancudo]], then they receive low-level access pass clearance into the base, whereby they will be allowed to drive or fly into the base without incurring a [[Wanted Level in GTA Online|wanted level]]. Additionally, all members of [[Organizations]] or [[Motorcycle Clubs]] will receive the clearance if the CEO or President owns a Zancudo hangar, though it will be revoked if the player leaves or is removed from the MC or Organization.
+
+A complimentary [[Cuban 800]] is supplied with every hangar.
+
+Existing owned (Pegasus) aircraft can be converted to [[Personal Aircraft]] by ordering them from [[Pegasus Lifestyle Management|Pegasus]] and parking them in the hangar. They can then be personalized (resprayed). 
+
+Ownership of a hangar provides the player with an additional [[Interaction Menu]] option to call a personal aircraft from their hangar (floor or storage), in addition to any [[personal vehicle]], CEO or MC Club vehicle or Pegasus vehicles they may already have active. Personal Aircraft deliveries are not instantaneous and are subject to mechanic delivery cool-downs. Personal Aircraft may spawn on open areas and different from Pegasus ones.
+
+Personal Aircraft are automatically insured by [[Mors Mutual Insurance]] and, when destroyed, can be claimed back, subject to a $1,000 deductible.
+
+==Storable Vehicles==
+Below is a list of every available aircraft that the player can store in their hangar. At the rear of the hangar is a Personal Aircraft Management menu, which can be used to move and display the aircraft on the floor of the hangar and move them to and from an unseen storage location.
+
+Aircraft that can be stored in a Hangar are [[:Category:Vehicles storable in a Hangar|classified]] as small, medium, large or extra large. A vehicle's classification dictates how many overall vehicles can be stored on the floor of the hangar. There is on-floor capacity for twelve small, five medium, two large and one extra large aircraft, or various combinations of sizes (except for the extra large category). Attempting to bring in a new aircraft with no spare parking on the floor for that size will move it to storage immediately. Hangar capacity including the unseen storage facility is 20 total aircraft, regardless of their size. On 4 March 2025, 15 extra slots were made available if the player owns the [[McKenzie Field Hangar (GTA Online)|McKenzie Field Hangar]]. [[GTA+]] members got 5 extra [[The Vinewood Club|Vinewood Club Storage]] slots that do not require purchasing the McKenzie Field Hangar.
+
+The player cannot store stolen aircraft, CEO/VIP helicopters or aircraft provided in missions. In addition, the player cannot store the [[Thruster]] or [[Sparrow]], as they belong to dedicated properties.
+
+{| class="wikitable" width="100%"
+|-
+![[:Category:Small vehicles storable in a Hangar|Small]]
+![[:Category:Medium vehicles storable in a Hangar|Medium]]
+![[:Category:Large vehicles storable in a Hangar|Large]]
+![[:Category:Extra Large vehicles storable in a Hangar|Extra Large]]
+|-
+|{{Table list|category=Small vehicles storable in a Hangar}}
+|{{Table list|category=Medium vehicles storable in a Hangar}}
+|{{Table list|category=Large vehicles storable in a Hangar}}
+|{{Table list|category=Extra Large vehicles storable in a Hangar}}
+|}
+
+==Hangars==
+===Map===
+{{Gallery
+|MBF-GTAO-Hangars-Map.png|
+}}
+
+===Locations===
+{| class="wikitable"
+! width="100%" align="center" colspan="5" | Hangars
+|-
+! width="9%" |Hangar
+! width="9%" |Location
+! width="30%" |Image
+! width="44%" |In-game description
+! width="8%" |Price
+|-
+|LSIA Hangar A17
+|[[Los Santos International Airport (HD Universe)|Los Santos International Airport]]
+|[[File:Hangars-GTAO-LSIAA17.jpg|250px|center]]
+|''More tons of contraband enter and leave San Andreas via LSIA than any other point in the state, so if you were looking for the high stakes table, you just found it. Time to pull up a chair.''
+|$1,200,000
+|-
+|LSIA Hangar 1
+|Los Santos International Airport
+|[[File:Hangars-GTAO-LSIA1.jpg|250px|center]]
+|''If you've ever flown out of LSIA, it will come as no surprise that most of the infrastructure has been auctioned off to career criminals. Beat the check-in lines, dodge the taxes, moon the cops: this is commercial flying as it should be.''
+|$1,525,000
+|-
+|Fort Zancudo Hangar 3499
+|[[Fort Zancudo]]
+|[[File:Hangars-GTAO-Zancudo3499.jpg|250px|center]]
+|''Have you viewed too many lifeless, cookie-cutter properties? Are you looking for something with a bit more character? This wonderful property is chock full of history, from the residual nerve agents in the brickwork to the previous occupant's fingernails sunk lovingly into the concrete floor. Please note: this hangar provides the buyer with low level clearance to Fort Zancudo.''
+|$2,650,000
+|-
+|Fort Zancudo Hangar 3497
+|Fort Zancudo
+|[[File:Hangars-GTAO-Zancudo3497.jpg|250px|center]]
+|''Right at the heart of one of the IAA's most exclusive and sought-after black sites, these industrial premises are perfect for the ambitious entrepreneur on the hunt for an address to impress. Just think of the wow-factor when you lead your clients past those lines of hooded detainees. Please note: this hangar provides the buyer with low level clearance to Fort Zancudo.''
+|$2,085,000
+|-
+|Fort Zancudo Hangar A2
+|Fort Zancudo
+|[[File:Hangars-GTAO-ZancudoA2.jpg|250px|center]]
+|''When it comes to hiding in plain sight, it doesn't get much plainer than the largest military installation in the state. On the plus side, they won't ask if you won't tell, and if you need to do any advanced interrogation you're welcome to borrow the bucket. Please note: this hangar provides the buyer with low level clearance to Fort Zancudo.''
+|$3,250,000
+|}
+
+==Customization==
+{| class="wikitable"
+! width="100%" align="center" colspan="4" | Customization options
+|-
+! width="25%" | Option
+! Description
+! Image
+! Price
+|-
+|Hangar Style
+|9 Decoration Styles
+|
+<gallery position="center" type="slideshow">
+Hangars-GTAO-DecorationStyle1.jpg|Style 1 - $90,000*
+Hangars-GTAO-DecorationStyle2.jpg|Style 2 - $100,000
+Hangars-GTAO-DecorationStyle3.jpg|Style 3 - $133,500
+Hangars-GTAO-DecorationStyle4.jpg|Style 4 - $167,000
+Hangars-GTAO-DecorationStyle5.jpg|Style 5 - $200,500
+Hangars-GTAO-DecorationStyle6.jpg|Style 6 - $234,000
+Hangars-GTAO-DecorationStyle7.jpg|Style 7 - $267,500
+Hangars-GTAO-DecorationStyle8.jpg|Style 8 - $301,000
+Hangars-GTAO-DecorationStyle9.jpg|Style 9 - $320,000
+</gallery>
+|$90,000-$320,000
+|-
+| rowspan="9" |Lighting<!--Yes. Everything has their own thumbnails.-->
+|Hangar Style 1<br>(2 styles)
+|align="center"|[[File:Hangars-GTAO-Style1-Lighting1.jpg|250px]]
+[[File:Hangars-GTAO-Style1-Lighting2.jpg|250px]]
+| rowspan="6" |
+*Style 1: $50,000*
+*Style 2: $50,000
+|-
+|Hangar Style 2<br>(2 styles)
+|align="center"|[[File:Hangars-GTAO-Style2-Lighting1.jpg|250px]]
+[[File:Hangars-GTAO-Style2-Lighting2.jpg|250px]]
+|-
+|Hangar Style 3<br>(2 styles)
+|align="center"|[[File:Hangars-GTAO-Style3-Lighting1.jpg|250px]]
+[[File:Hangars-GTAO-Style3-Lighting2.jpg|250px]]
+|-
+|Hangar Style 4<br>(2 styles)
+|align="center"|[[File:Hangars-GTAO-Style4-Lighting1.jpg|250px]]
+[[File:Hangars-GTAO-Style4-Lighting2.jpg|250px]]
+|-
+|Hangar Style 5<br>(2 styles)
+|align="center"|[[File:Hangars-GTAO-Style5-Lighting1.jpg|250px]]
+[[File:Hangars-GTAO-Style5-Lighting2.jpg|250px]]
+|-
+|Hangar Style 6<br>(2 styles)
+|align="center"|[[File:Hangars-GTAO-Style6-Lighting1.jpg|250px]]
+[[File:Hangars-GTAO-Style6-Lighting2.jpg|250px]]
+|-
+|Hangar Style 7<br>(4 styles)
+|
+<gallery position="center" type="slideshow">
+Hangars-GTAO-Style7-Lighting1.jpg|Style 1 - $50,000*
+Hangars-GTAO-Style7-Lighting2.jpg|Style 2 - $60,000
+Hangars-GTAO-Style7-Lighting3.jpg|Style 3 - $80,000
+Hangars-GTAO-Style7-Lighting4.jpg|Style 4 - $95,000
+</gallery>
+| rowspan="3" |
+$50,000-$95,000
+|-
+|Hangar Style 8<br>(4 styles)
+|
+<gallery position="center" type="slideshow">
+Hangars-GTAO-Style8-Lighting1.jpg|Style 1 - $50,000*
+Hangars-GTAO-Style8-Lighting2.jpg|Style 2 - $60,000
+Hangars-GTAO-Style8-Lighting3.jpg|Style 3 - $80,000
+Hangars-GTAO-Style8-Lighting4.jpg|Style 4 - $95,000
+</gallery>
+|-
+|Hangar Style 9<br>(4 styles)
+|
+<gallery position="center" type="slideshow">
+Hangars-GTAO-Style9-Lighting1.jpg|Style 1 - $50,000*
+Hangars-GTAO-Style9-Lighting2.jpg|Style 2 - $60,000
+Hangars-GTAO-Style9-Lighting3.jpg|Style 3 - $80,000
+Hangars-GTAO-Style9-Lighting4.jpg|Style 4 - $95,000
+</gallery>
+|-
+|Floor Graphics
+|9 Floor Styles
+|
+<gallery position="center" type="slideshow">
+Hangars-GTAO-FloorStyle1.jpg|Style 1 - $50,000*
+Hangars-GTAO-FloorStyle2.jpg|Style 2 - $95,000
+Hangars-GTAO-FloorStyle3.jpg|Style 3 - $110,000
+Hangars-GTAO-FloorStyle4.jpg|Style 4 - $125,000
+Hangars-GTAO-FloorStyle5.jpg|Style 5 - $140,000
+Hangars-GTAO-FloorStyle6.jpg|Style 6 - $155,000
+Hangars-GTAO-FloorStyle7.jpg|Style 7 - $170,000
+Hangars-GTAO-FloorStyle8.jpg|Style 8 - $185,000
+Hangars-GTAO-FloorStyle9.jpg|Style 9 - $200,000
+</gallery>
+|$95,000-$200,000
+|-
+|Office Furniture
+|3 Office Styles
+|
+<gallery position="center" type="slideshow">
+Hangars-GTAO-OfficeStyle1.jpg|Standard - $100,000*
+Hangars-GTAO-OfficeStyle2.jpg|Traditional - $195,000
+Hangars-GTAO-OfficeStyle3.jpg|Modern - $280,000
+</gallery>
+|$100,000-$280,000
+|-
+| rowspan="2" |Living Quarters
+|Traditional
+|align="center"|[[File:Hangars-GTAO-LivingQuarters1.jpg|250px]]
+|
+*$235,000 (initial purchase)
+*$95,000 (renovation)
+|-
+|Modern
+|align="center"|[[File:Hangars-GTAO-LivingQuarters2.jpg|250px]]
+|
+*$375,000 (initial purchase)
+*$140,000 (renovation)
+|-
+|Workshop
+|Aircraft workshop (enables the ability to customize aircraft)
+|align="center"|[[File:Hangars-GTAO-Workshop.jpg|250px]]
+|$1,150,000
+|}
+:''*'' Set by default on the initial purchase. Only charges when switching back during the renovation.
+
+==Pickups==
+*A [[Homing Launcher]] with two rockets – located on the catwalk at the top front of the hangar.
+*A [[Heavy Sniper]] with an Advanced Scope and 12 rounds – located on the catwalk in the middle of the back of the hangar.
+*A [[Heavy Revolver]] - located on the catwalk, above the Heavy Sniper.
+*An [[SMG]] - located between the right side buildings, just above the ground floor.
+*[[Sticky Bombs]] – located on the catwalk above the sleeping quarters.
+*A [[Parachute]] - near the business management terminal, at the end of the railing.
+{{Gallery
+|Hangars-GTAOee-Pickups-HomingLauncher.jpg|Homing Launcher.
+|Hangars-GTAOee-Pickups-HeavySniper.jpg|Heavy Sniper.
+|Hangars-GTAOee-Pickups-HeavyRevolver.jpg|Heavy Revolver.
+|Hangars-GTAOee-Pickups-SMG.jpg|SMG.
+|Hangars-GTAOee-Pickups-StickyBomb.jpg|Sticky Bombs.
+|Hangars-GTAOee-Pickups-Parachute.jpg|Parachute.
+}}
+
+==Gallery==
+{{Gallery
+|Hangar-GTAO-AirportAccessGranted.PNG|Airport access granted to owned hangars.
+|Hangar-GTAO-Corona.PNG|Corona outside the hangar.
+|Hangar-GTAO-Interior.PNG|Main floor.
+|Hangar-GTAO-MainDoor.PNG|The main entrance.
+|Hangar-GTAO-LeftSection.PNG|Left section of the hangar.
+|Hangar-GTAO-Crates.PNG|Crate storage.
+|Hangar-GTAO-Office.PNG|Office space.
+|Hangar-GTAO-OfficeInterior.PNG|Office interior.
+|Hangar-GTAO-RightSection.PNG|Right section of the hangar.
+|Hangar-GTAO-PropHavok.PNG|Charlie working on a [[Havok]] helicopter.
+|Hangar-GTAO-Workshop.PNG|The optional workshop.
+|Hangar-GTAO-Storage.PNG|Extra storage for aircraft.
+|Hangar-GTAO-OverheadWalkways.PNG|Overhead cranes and walkways.
+|Hangar-GTAO-Crane.PNG|A large crane inside the hangar.
+|SumgglersRun-GTAO-OfficialScreen-Hangar.png|Pre-release screenshot of a hangar interior.
+|PersonalAircraftManagement-GTAO-HangarFloor.png|Re-arranging aircraft floor storage using the Personal Aircraft Management.
+|PersonalAircraft-GTAO-MapIcons.png|Map with a CEO vehicle (aircraft), a Pegasus delivered aircraft and a Personal Aircraft spawned near the player.
+}}
+
+=== Minimap ===
+<tabber>
+Level 1=
+[[File:Hangar-GTAO-Minimap-Level1.png|450px|center]]
+|-|
+Level 2=
+[[File:Hangar-GTAO-Minimap-Level2.png|450px|center]]
+|-|
+Level 3=
+[[File:Hangar-GTAO-Minimap-Level3.png|450px|center]]
+|-|
+Level 4=
+[[File:Hangar-GTAO-Minimap-Level4.png|450px|center]]
+</tabber>
+
+===Video===
+{{Video Gallery
+|{{YouTube|qMdR4MDZmis|caption='''GTA Online Smuggler's Run - All Hangars and Customization'''}}
+}}
+
+==External Link==
+*{{URL|https://www.se7ensins.com/forums/threads/how-to-organize-your-hanger.1713834/|Overview of the hangar's storage system (prior to the inclusion of the "Extra Large" category)}}
+
+[[Category:Buildings in GTA Online in Los Santos]]
+[[Category:Buildings in GTA Online in Blaine County]]
+[[Category:Hangars]]
+[[Category:Properties]]
+[[Category:Safehouses]]

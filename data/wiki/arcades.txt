@@ -1,0 +1,630 @@
+{{Infobox safehouse
+|image = Arcades-GTAO-ArcadeOverview.png
+|image_label = Arcade
+|image2 = Arcades-GTAO-BasementOverview.png
+|image_label2 = Basement
+|caption = 
+|style = <!--{{HUDIcons|game=O|arcade|animated=y}}-->
+{{HUDIcons|game=O|arcade}} Arcade Buildings
+|occupants = 
+*{{GTAOP}}
+*[[Motorcycle Clubs]] {{Small|(determinant)}}
+*[[Organizations]] {{Small|(determinant)}}
+*[[Lester Crest]]
+*[[Wendy]]
+*[[Jimmy De Santa]]
+|price = 
+*[[Money|$]]1,235,000 - $4,082,500
+*Extra $6,967,500 for [[Pixel Emporium]] purchases
+|game  = O
+}}
+'''Arcades''' are a business venture introduced to {{O}} in [[GTA Online: The Diamond Casino Heist|The Diamond Casino Heist]] update.
+
+==Description==
+Arcades are introduced to the [[GTA Online Protagonist|protagonist]] after meeting [[Lester Crest]] at [[Mirror Park]].
+
+{{quote|OK. Found something perfect. There are sum old arcades on Maze Bank Foreclosures that'd be perfect for the Casino job. If ur in I am 2!|Lester's followup text}}
+{{Help Text|Go to foreclosures.maze-bank.com to purchase an Arcade. This gives you access to The Diamond Casino Heist planning area as a VIP, CEO or MC President.}}
+
+{{quote|I'm getting antsy. U wanna do this Casino job or not?! If you do get yourself on Maze Bank Foreclosures and purchase an Arcade property!!|Lester's second text}}
+{{Help Text|Go to foreclosures.maze-bank.com to purchase an Arcade. This property allows you to access The Diamond Casino Heist and own new arcade games.}}
+
+The player can purchase any one of six locations from [[Maze Bank Foreclosures]].
+
+Upon purchase, the player will receive a free T-shirt with the logo of whatever arcade was bought.
+
+==Locations==
+[[File:MBF-GTAO-Arcades-Map.png|thumb|350px|center|Map of all locations]]
+
+{| class="wikitable"
+! colspan="4" align="center" width="100%" | Arcades
+|-
+! width="15%" |Location
+! width="24%" |Image
+! width="44%" |In-game description
+! width="8%" |Base Price
+|-
+|Warehouse - [[Davis]]<br />
+Formerly: [[Grove Street Garage|Auto Fix Factory]]
+|[[File:Arcades-GTAO-WarehouseDavis.png|center|280px]]
+|''Don't let the economic turmoil of Davis put you off this one-of-a-kind property. The Auto Fix Factory once made great business here, before going under. And Warehouse lasted at least a week before it went bust. But you know what they say. It's not the business. It's the owner. And, after this one, you won't be making the same mistakes.''
+|$2,135,000
+|-
+|[[Videogeddon]] {{nd}} [[La Mesa]]<br />
+Formerly: Unnamed warehouse at 744 [[Popular Street]]
+|[[File:Arcades-GTAO-VideogeddonLaMesa.png|center|280px]]
+|''In the charming industrial district of La Mesa, where dreams of gentrification are few and far between, we present this bargain property. Before closing down, Videogeddon was a hive of heavy metal gamers who played for days at a time, only breaking to do another line. New carpets are recommended.''
+|$1,875,000
+|-
+|Eight-Bit - [[Vinewood (HD Universe)|Vinewood]]<br />
+Formerly: [[Vinewood Records]] & [[DM Pets]]
+|[[File:Arcades-GTAO-EightBitVinewood.png|center|280px]]
+|''As far as renovations go, the Eight-Bit has all the grit and grime needed to be the perfect hangout. This one-time record shop and three-time drug front couldn't feel trendier, Plus, the West Vinewood location guarantees a herd of cold brew drinking hipsters will swarm for retro gratification.''
+|$2,530,000
+|-
+|Insert Coin - [[Rockford Hills]]<br />
+Formerly: [[Fruit of the Vine]]
+|[[File:Arcades-GTAO-InsertCoinRockfordHills.png|center|280px]]
+|''We don't need to convince you of the charms of Rockford Hills, but the residents may need convinced by an arcade's charms. Luckily for you, the musty smell of the wine shop previously on this site adds a touch of class to the ambience.''
+|$2,345,000
+|-
+|Wonderama - [[Grapeseed]]<br />
+Formerly: [[Grapeseed Supermarket]]
+|[[File:Arcades-GTAO-WonderamaGrapeseed.png|center|280px]]
+|''Back in the 80s, Wonderama was the greatest night out in Grapeseed. Ten-pin bowling, soft play, kids' parties and parties of kids running feral for days. You name it, they had it. But it just takes one health inspector and an infested ball pit and suddenly you're out of business. Bad luck for them. Good luck for you.''
+|$1,565,000
+|-
+|Pixel Pete's - [[Paleto Bay]]<br />
+Formerly: [[Helmut's European Autos]]
+|[[File:Arcades-GTAO-PixelPete'sPaletoBay.png|center|280px]]
+|''Pixel Pete's Fun Time Arcade was a legendary dive, run by a hero who loved games so much three heart attacks couldn't convince him to take more breaks. Features hand painted details by Pete's own nephew. It's remarkable that we do not charge extra for this characterful addition. Buy now before we change our mind.''
+|$1,235,000*
+|}
+*The property was free for players who linked their [[Social Club]] account to their Twitch Prime account.
+
+==Customization==
+{| class="wikitable"
+! colspan="4" align="center" width="100%" | Customization options
+|-
+! width="15%" |Option
+! width="27%" |Description
+! width="24%" |Image
+! width="24%" |Price
+|-
+| rowspan="4" | Style
+| colspan="2" |3 schemes
+|$0-$470,000
+|-
+|Total Focus
+|[[File:Arcades-GTAO-Style-TotalFocus.png|center|280px]]
+|$175,000*
+|-
+|Take a Shine
+|[[File:Arcades-GTAO-Style-TakeaShine.png|center|280px]]
+|$290,000
+|-
+|Exposed Hipster
+|[[File:Arcades-GTAO-Style-ExposedHipster.png|center|280px]]
+|$470,000
+|-
+| rowspan="10" | Mural
+| colspan="2" |9 schemes
+|$0 - $107,500
+|-
+|Naked
+|[[File:Arcades-GTAO-Mural-Naked.png|center|280px]]
+|$25,000*
+|-
+|Pixelated Thought
+|[[File:Arcades-GTAO-Mural-PixelatedThought.png|center|280px]]
+|$50,500
+|-
+|Racing Stripes
+|[[File:Arcades-GTAO-Mural-RacingStripes.png|center|280px]]
+|$56,000
+|-
+|Spray Forever
+|[[File:Arcades-GTAO-Mural-SprayForever.png|center|280px]]
+|$61,500
+|-
+|So Kawaii
+|[[File:Arcades-GTAO-Mural-SoKawaii.png|center|280px]]
+|$68,000
+|-
+|Another Realm
+|[[File:Arcades-GTAO-Mural-AnotherRealm.png|center|280px]]
+|$76,000
+|-
+|Wireframed
+|[[File:Arcades-GTAO-Mural-Wireframed.png|center|280px]]
+|$86,000
+|-
+|All The Colors
+|[[File:Arcades-GTAO-Mural-AlltheColors.png|center|280px]]
+|$96,000
+|-
+|O Edgy
+|[[File:Arcades-GTAO-Mural-OEdgy.png|center|280px]]
+|$107,500
+|-
+| rowspan="10" | Floor
+| colspan="2" |9 patterns
+|$0 - $165,000
+|-
+|Naked
+|[[File:Arcades-GTAO-Floor-Naked.png|center|280px]]
+|$50,000*
+|-
+|The Lab
+|[[File:Arcades-GTAO-Floor-TheLab.png|center|280px]]
+|$78,000
+|-
+|Scale Up
+|[[File:Arcades-GTAO-Floor-ScaleUp.png|center|280px]]
+|$86,000
+|-
+|Intergalactic
+|[[File:Arcades-GTAO-Floor-Intergalactic.png|center|280px]]
+|$94,500
+|-
+|Yay Rainbow
+|[[File:Arcades-GTAO-Floor-YayRainbow.png|center|280px]]
+|$104,500
+|-
+|Thunderclap
+|[[File:Arcades-GTAO-Floor-Thunderclap.png|center|280px]]
+|$117,000
+|-
+|Understated Stars
+|[[File:Arcades-GTAO-Floor-UnderstatedStars.png|center|280px]]
+|$132,000
+|-
+|Super Fun Playthings
+|[[File:Arcades-GTAO-Floor-SuperFunPlaythings.png|center|280px]]
+|$148,000
+|-
+|Prim and Proper
+|[[File:Arcades-GTAO-Floor-PrimandProper.png|center|280px]]
+|$165,000
+|-
+| rowspan="10" | Neon Art
+| colspan="2" |9 styles
+|$0 - $320,000
+|-
+|Naked
+|[[File:Arcades-GTAO-NeonArt-Naked.png|center|280px]]
+|$50,000*
+|-
+|Emulator
+|[[File:Arcades-GTAO-NeonArt-Emulator.png|center|280px]]
+|$107,500
+|-
+|Crotch Rocket
+|[[File:Arcades-GTAO-NeonArt-CrotchRocket.png|center|280px]]
+|$128,000
+|-
+|Game Over
+|[[File:Arcades-GTAO-NeonArt-GameOver.png|center|280px]]
+|$149,000
+|-
+|BFFL
+|[[File:Arcades-GTAO-NeonArt-BFFL.png|center|280px]]
+|$171,000
+|-
+|Mighty Sword
+|[[File:Arcades-GTAO-NeonArt-MightySword.png|center|280px]]
+|$201,000
+|-
+|LS Nights
+|[[File:Arcades-GTAO-NeonArt-LSNights.png|center|280px]]
+|$240,500
+|-
+|Penetrator
+|[[File:Arcades-GTAO-NeonArt-Penetrator.png|center|280px]]
+|$280,000
+|-
+|Adult Content
+|[[File:Arcades-GTAO-NeonArt-AdultContent.png|center|280px]]
+|$320,000
+|-
+! colspan="4" | Extras
+|-
+|Personal Quarters
+|''Can't stop gaming? Then make yourself at home with a bed, [[Weapon Lockers|gun locker]] and wardrobe in your own personal quarters.''
+|[[File:Arcades-GTAO-Extras-PersonalQuarters.png|center|280px]]
+|$150,000
+|-
+|High Score Screens
+|''High Score Screens encourage two things: rage quits and addiction. Add them to your arcade to track the top players and enjoy watching them lose their minds.''<br />
+''Please note: Arcade cabinets and games can be purchased using the laptop inside your property.''
+|[[File:Arcades-GTAO-Extras-HighScoreScreens.png|center|280px]]
+|$295,000
+|-
+|Garage
+|''You can game for days in confidence knowing up to 10 vehicles are securely stored in this garage.''
+|[[File:Arcades-GTAO-Garage.png|center|280px]]
+|$215,000
+|}
+:''*'' Set by default on the initial purchase. Only charges when switching back during the renovation.
+
+{{Help Text|Some of your chosen options will appear when the Arcade has been fully set up.}}
+
+==Setup==
+As with other businesses, the player must first conduct Setup work to start up this business. Setups contribute to the advancement of the business, as the site was largely abandoned and, therefore, not ready to operate at full capacity.
+
+===Setup: Equipment===
+{{Main|Arcades/Setup: Equipment}}
+The player needs to collect equipment to be used at the Arcade. Initially, the player is tasked with going to a semi-random location, such as the [[GoPostal Building]], [[Post OP Depository]] or [[The Secure Unit]]. Once they arrive, it turns out the personnel have been killed, with no sight of the required equipment. Eventually, Lester starts locating the equipment and once he finds it, the player has to collect it by finding a [[Flatbed]], killing the driver and driving the truck back to the business. Enemies will start to appear, attempting to take the player out, so one has to be careful.
+
+==Features==
+After collecting the equipment, players are able to access the Arcade, but it is not completely ready, so they need to complete the [[Setup: Casino Scoping]] mission. With said mission done, the Arcade becomes fully operational. If the player decides to switch arcades at any time afterwards, any purchased arcade cabinets and chosen layouts will still carry over to the new location, this also includes any optional heist tools and storage. (Only the personal living quarters will have to be repurchased.)
+
+===Main Floor===
+The entrance is a large room where all the arcade machines are located. Near the entrance is a Trophy Cabinet where Trophies are stored after completing each challenge for every Arcade Game. On the left side of the entrance, there is a large TV screen displaying the name of the Arcade on it when not used and where the [[Don't Cross the Line|Don't Cross The Line]] minigame can be played with 2-4 players. On the right side, there is a bar where players can drink, buy snacks, and a jukebox to play music. This jukebox can play a selection of in-game [[Radio Stations in GTA Online|radio stations]], but with the ads and DJ intermissions removed. Changing the station costs $1 and can only be changed by the Arcade owner.
+
+====List of stations available====
+
+* "Classic Rock" - [[Los Santos Rock Radio]]
+* "Modern Rock" - [[Vinewood Boulevard Radio]]
+* "Hip Hop" - [[West Coast Classics]] / [[Radio Los Santos]] (randomized)
+* "Punk" - [[Channel X]]
+* "Pop" - [[Non-Stop-Pop FM]]
+* "Dance" - [[Soulwax FM]]
+* "EDM" - [[Los Santos Underground Radio]]
+* "Mirror Park" - [[Radio Mirror Park]]
+* "WWFM" - [[WorldWide FM]]
+* "Media Player" - [[Media Player]] (added with [[GTA Online: Los Santos Tuners|Los Santos Tuners]])
+* "MOTOMAMI" - [[MOTOMAMI Los Santos]] (added in unknown update)
+* "Kult" - [[Kult FM]] (added in unknown update)
+* "The Lab" - [[The Lab]] (added in unknown update)
+* "FlyLo" - [[FlyLo FM]] (added in unknown update)
+* "iFruit" - [[iFruit Radio]] (added in unknown update)
+* "MLR" - [[Music Locker Radio]] (added in unknown update)
+* "Reggae" - [[Blue Ark]] (added in unknown update)
+* "Funk" - [[Space 103.2]] (added in unknown update)
+* "Country" - [[Rebel Radio]] (added in unknown update)
+* "Motown" - [[The Lowdown 91.1]] (added in unknown update)
+
+Next to the bar, there is the manager's office; this is where the owner manages the business. A [[Pixel Emporium]] laptop is provided to purchase arcade machines. Trophies for Arcade Games released after The Diamond Casino Heist update are placed on the desk along with the plushies obtained from [[Shiny Wasabi Kitty Claw]]. There is also a safe in the office that stores the Arcade's daily income, the amount of which varies according to the number of arcade games installed in the dedicated floor slots of the arcade. The maximum attainable income is $5,000 per in-game day. All floor slots must be equipped with a game to reach this amount, and the maximum capacity of the safe is $100,000 ($50,000 prior to [[GTA Online: The Contract|The Contract]] update). It must then be emptied for it to accumulate money again. Note that it is not necessary to acquire the most expansive arcade machines to attain the maximum passive daily income of $5,000.
+
+Once an arcade machine is owned, the player can use Arcade Management in the Interaction Menu to place up to four copies of the machine around the main floor in any slot that is large enough to accommodate the machine or group of machines.
+
+===Basement===
+The basement is where the rest of the features are located. It is accessed through the manager's office and serves as the starting point of the business before it is set up.
+
+There is also a Pixel Emporium laptop provided for the initial purchases of the arcade machines, the Master Control Terminal, and the Drone Station. It is located at the center of the basement.
+
+The Master Control Terminal is located on the left side from the entrance, used for management of all other businesses ([[Special Cargo]], [[Vehicle Cargo]], [[Motorcycle Clubs|Motorcycle Club]] businesses, [[Supplies]], [[Air Freight Cargo]], and [[Nightclubs|Nightclub]] businesses). Players can check the supplies' level for all applicable fronts, plus popularity for the nightclub.
+
+The Drone Station is available right behind the desktop with the aforementioned laptop, where players can make use of drones intended for observation of the building. They work in the same manner as those from the [[Terrorbyte]], but they have a seemingly infinite range.
+
+The player can purchase certain extras to help prepare for [[The Diamond Casino Heist]], as follows:
+{| class="wikitable" style="width: 600px;"
+!Item
+!Description
+!Cost
+|-
+|Door Security
+|A replica secure keypad to practice getting through locked doors inside the Casino.
+|$425,000
+|-
+|Vault Door
+|A replica vault door to practice getting into the vault with the drill or laser.
+|$900,000
+|-
+|Casino Model
+|A model of the Casino exterior that highlights potential access points.
+|$130,000
+|}
+The Vault Door can be made available to purchase if the player takes an image of the Vault blueprints in [[Agatha Baker]]'s Office.
+
+A heist planning section is located in front of the desktop, which is where all [[The Diamond Casino Heist]] missions take place. Players may trigger the setups as freemode challenges, similar to resupply missions or [[Preparations]].
+
+On the right side, there are four slots for the getaway vehicles, which the arcade owner can retrieve in the preparations, and can be further upgraded with the following:
+
+{| class="wikitable" style="width: 600px;"
+|-
+! scope="col" |Upgrade
+! scope="col" |Features
+! scope="col" |Price
+|-
+!Level 1
+|
+*Bulletproof Tires
+|$10,000
+|-
+!Level 2
+|
+*Race Brakes
+*Race Transmission
+*EMS Upgrade Level 4
+*Level 1 upgrades
+|$15,000
+|-
+!Level 3
+|
+*Turbo
+*100% Armor
+*Level 1 and 2 upgrades
+|$25,000
+|}
+*Vehicles have a respray option, which only allows the removal of liveries and the change of the main color, with a small range of 25 colors, for $100.
+
+Upon choosing optional support crew for the heist, these individuals will be thereafter found milling about in the basement. A [[Weapon Workshop]] station will also be added to one of the bays once a gunman is chosen.
+
+A garage is located on the left side of the main room, where all personal vehicles are stored. A control panel with the blue corona can be seen in the middle, where the position of each vehicle can be managed, in a similar way to other garages. If not purchased, however, brick walls block the access points of the same.
+
+==Awards==
+The following [[Awards]] are earned for completing gameplay milestones related to Arcade Games content.
+
+They can be tracked from the [[Pause Menu]] in '''Stats > Awards > The Diamond Casino Heist'''.
+
+{| class="wikitable"
+! rowspan="2" |Image
+! rowspan="2" |Name
+! colspan="4" style="text-align:center;" |Levels
+! rowspan="2" |Unlocked by
+! rowspan="2" |Also Unlocks
+|-
+!Bronze
+!Silver
+!Gold
+!Platinum
+|-
+|[[File:Awards-GTAO-DeadEye.png|thumb|100x100px]]
+|Dead Eye
+|—
+|—
+|—
+|1
+|Get over 90% accuracy for an entire playthrough of [[Badlands Revenge II]].
+|
+|-
+|[[File:Awards-GTAO-PistolsAtDawn.png|thumb|100x100px]]
+|Pistols At Dawn
+|—
+|—
+|—
+|1
+|Complete Badlands Revenge II using only pistols.
+|
+|-
+|[[File:Awards-GTAO-Sharpshooter.png|thumb|100x100px]]
+|Sharpshooter
+|5
+|10
+|20
+|40
+|Kill 5 flying critters across all levels of Badlands Revenge II.
+|
+|-
+|[[File:Awards-GTAO-RaceChampion.png|thumb|100x100px]]
+|Race Champion
+|5
+|10
+|20
+|40
+|Win 5 races against an opponent in [[Race and Chase (arcade series)|Race And Chase]].
+|
+|-
+|[[File:Awards-GTAO-BeatTheTraffic.png|thumb|100x100px]]
+|Beat The Traffic
+|—
+|—
+|—
+|1
+|Complete the full race without crashing in Race And Chase.
+|
+|-
+|[[File:Awards-GTAO-AllWheels.png|thumb|100x100px]]
+|All Wheels
+|—
+|—
+|—
+|3
+|Complete Race And Chase with all vehicle types.
+|
+|-
+|[[File:Awards-GTAO-FeelinGroggy.png|thumb|100x100px]]
+|Feelin' Groggy
+|—
+|—
+|—
+|1
+|Complete [[The Wizard's Ruin]] adventure as Grog.
+|
+|-
+|[[File:Awards-GTAO-PlatinumSword.png|thumb|100x100px]]
+|Platinum Sword
+|250,000
+|500,000
+|750,000
+|1,000,000
+|Score at least ''n''{{Ref|name=casinoheist|ref=The displayed number in the description changes based on the required target for the next tier of the given award.}}The displayed number in the description changes based on the required target for the next tier of the given award during a single play of The Wizard's Ruin.
+|
+|-
+|[[File:Awards-GTAO-CoinPurse.png|thumb|100x100px]]
+|Coin Purse
+|200,000
+|450,000
+|700,000
+|950,000
+|Collect ''n''{{Ref|name=casinoheist}} treasures during a single play of The Wizard's Ruin.
+|
+|-
+|[[File:Awards-GTAO-ApeEscape.png|thumb|100x100px]]
+|Ape Escape
+|—
+|—
+|—
+|1
+|Survive any stage without taking any damage in [[Space Monkey 3: Bananas Gone Bad]].
+|
+|-
+|[[File:Awards-GTAO-MonkeyMind.png|thumb|100x100px]]
+|Monkey Mind
+|—
+|—
+|—
+|1
+|Complete Space Monkey 3: Bananas Gone Bad without the use of any powerups or pickups.
+|
+|-
+|[[File:Awards-GTAO-Astrochimp.png|thumb|100x100px]]
+|Astrochimp
+|1,500,000
+|2,000,000
+|2,500,000
+|3,000,000
+|Score over ''n''{{Ref|name=casinoheist}} points in a single game of Space Monkey 3: Bananas Gone Bad.
+|
+|-
+|[[File:Awards-GTAO-AquaticApe.png|thumb|100x100px]]
+|Aquatic Ape
+|—
+|—
+|—
+|1
+|Complete the underwater level in [[Monkey's Paradise (HD Universe)|Monkey Paradise]].
+|
+|-
+|[[File:Awards-GTAO-KeepingTheFaith.png|thumb|100x100px]]
+|Keeping The Faith
+|—
+|—
+|—
+|1
+|Complete a level of [[Defender of the Faith (HD Universe)|Defender of the Faith]] by only pressing right.
+|
+|-
+|[[File:Awards-GTAO-Masterful.png|thumb|100x100px]]
+|Masterful
+|5,000
+|10,000
+|20,000
+|40,000
+|Score over ''n''{{Ref|name=casinoheist}} points in a single game of [[Penetrator (HD Universe arcade game)|Penetrator]].
+|
+|-
+|[[File:Awards-GTAO-TrueLove.png|thumb|100x100px]]
+|True Love
+|—
+|—
+|—
+|1
+|Get a true love rating on [[The Love Professor]].
+|
+|-
+|[[File:Awards-GTAO-Nemesis.png|thumb|100x100px]]
+|Nemesis
+|—
+|—
+|—
+|1
+|Find your nemesis using The Love Professor Cabinet.
+|
+|-
+|[[File:Awards-GTAO-Friendzoned.png|thumb|100x100px]]
+|Friendzoned
+|—
+|—
+|—
+|1
+|The friendzone doesn't exist but perhaps you can find yourself in it using The Love Professor.
+|
+|}
+
+==Gallery==
+===Official Screenshots===
+;2019
+{{Gallery
+|Arcades-GTAO-Advert.jpg|
+|TheDiamondCasinoHeist-GTAO-PromotionalImage6.png|
+}}
+
+;2020
+{{Gallery
+|Arcades-GTAO-Advert-2020-1.jpg|
+|Arcades-GTAO-Advert-2020-2.jpg|
+|Arcades-GTAO-Advert-2020-3.jpg|
+|Videogeddon-GTAO-Advert-2020.jpg|[[Videogeddon]], featuring 6 cars in the image: (left to right) [[Ruiner 2000]], [[Scramjet]], [[Deluxo]], [[Phoenix]], [[Dukes (car)|Dukes]] and [[Gang Burrito]].
+}}
+
+===Animated Logos of the Arcades===
+After the player purchases an arcade, its logo will be displayed on the TV screen inside.
+{{Gallery
+|Warehouse-GTAO-AnimatedLogo.gif|'''Warehouse'''
+|Videogeddon-GTAO-AnimatedLogo.gif|'''Videogeddon'''
+|EightBit-GTAO-AnimatedLogo.gif|'''Eight-Bit'''
+|InsertCoin-GTAO-AnimatedLogo.gif|'''Insert Coin'''
+|Wonderama-GTAO-AnimatedLogo.gif|'''Wonderama'''
+|PixelPete's-GTAO-AnimatedLogo.gif|'''PixelPete's'''
+}}
+
+===Graphics===
+;Murals
+{{Gallery
+|Arcades-GTAO-Mural-Graphic-PixelatedThought.png|'''Pixelated Thought'''
+|Arcades-GTAO-Mural-Graphic-SprayForever.png|'''Spray Forever'''
+|Arcades-GTAO-Mural-Graphic-SoKawaii.png|'''So Kawaii'''
+|Arcades-GTAO-Mural-Graphic-AnotherRealm.png|'''Another Realm'''
+|Arcades-GTAO-Mural-Graphic-Wireframed.png|'''Wireframed'''
+|Arcades-GTAO-Mural-Graphic-AlltheColors.png|'''All the Colors'''
+|Arcades-GTAO-Mural-Graphic-OEdgy.png|'''O Edgy'''
+}}
+
+;Neon Arts
+{{Gallery
+|Arcades-GTAO-NeonArt-Graphic-CrotchRocket.png|'''Crotch Rocket'''
+|Arcades-GTAO-NeonArt-Graphic-GameOver.png|'''Game Over'''
+|Arcades-GTAO-NeonArt-Graphic-BFFL.png|'''BFFL'''
+|Arcades-GTAO-NeonArt-Graphic-MightySword.png|'''Mighty Sword'''
+|Arcades-GTAO-NeonArt-Graphic-LSNights.png|'''LS Nights'''
+|Arcades-GTAO-NeonArt-Graphic-Penetrator.png|'''Penetrator'''
+|Arcades-GTAO-NeonArt-Graphic-AdultContent.png|'''Adult Content'''
+}}
+
+;Floors
+{{Gallery
+|Arcades-GTAO-Floor-Graphic-TheLab.png|'''The Lab'''
+|Arcades-GTAO-Floor-Graphic-ScaleUp.png|'''Scale Up'''
+|Arcades-GTAO-Floor-Graphic-Intergalactic.png|'''Intergalactic'''
+|Arcades-GTAO-Floor-Graphic-YayRainbow.png|'''Yay Rainbow'''
+|Arcades-GTAO-Floor-Graphic-Thunderclap.png|'''Thunderclap'''
+|Arcades-GTAO-Floor-Graphic-UnderstatedStars.png|'''Understated Stars'''
+|Arcades-GTAO-Floor-Graphic-SuperFunPlaythings.png|'''Super Fun Playthings'''
+|Arcades-GTAO-Floor-Graphic-PrimandProper.png|'''Prim and Proper'''
+}}
+
+===Video===
+{{Video Gallery
+|{{YouTube|4pc37QaLMd8|start=443|caption='''The setup starts from 7:23 and ends at 16:45'''}}
+}}
+
+==Trivia==
+*The girl featured in the mural art of '''O Edgy''' and '''Adult Content''' is derived from one of the pictures that can be seen inside the [[Vanilla Unicorn]].
+*The Japanese katakana in the '''LS Nights''' neon art (スタート/''sutāto'') literally translates to "Start".
+**The neon art can also be seen inside the player's [[Auto Shops|Auto Shop]] if the "Super Chibi" style is applied.
+*The Japanese in the '''Wireframed''' murals translate as follows:
+**レベルUP (''reberu appu'') = Level Up
+**ポテト (''poteto'') = Potato
+**ゲームオーバー (''gēmu ōbā'') = Game Over
+**ボーナスステージ (''bōnasusutēji'') = Bonus Stage
+**準備完了? (''junbi kanryō?'') = Ready? (lit. Preparations complete?)
+*Like most purchasable properties, where their interiors are scattered through the map and hidden underground, the Arcade interior is located near the [[NOOSE Headquarters]]. 
+**This is reinforced by the money safe icon while in the office room. If one pauses the game and checks the main map, the same money icon will be there.
+**In addition, when the arcade's drone is activated, an icon will appear on the map near the NOOSE building location.
+*The bathroom is labelled "WC" (water closet) as in the [[United Kingdom|UK]], not [[United States of America|North America]].
+*Unlike [[Nightclubs]], where access to parts of the building can be restricted to friend/associate access only, no such restriction is possible with Arcades without limiting access to the entire property to friends/associates. If arcade access is left public, other players can freely enter the office and basement areas.
+*The Master Control Terminal may be used to launch sell missions for MC and CEO businesses and the Nightclub; however, depending on the nature of the mission, the player will still need to travel to the business, nightclub, bunker, etc. to retrieve the product to be sold, while the mission timer continues to tick down. Depending on the distance between the arcade and business, this may render some sell missions difficult-to-impossible to complete within the time limit unless other team members are waiting at the business.
+*Some games, due to their size, only have a limited number of placement locations. As a result, it is not possible to have one of every type of machine; in particular, there is room for only two of the three [[Race and Chase (arcade series)|Race and Chase]] games if other large-format games are installed.
+
+
+==References==
+{{Ref List}}
+[[pl:Salony gier]]
+
+[[Category:Properties]]
+[[Category:Properties in GTA Online]]
+[[Category:Locations in GTA Online in Los Santos]]
+[[Category:Locations in GTA Online in Blaine County]]

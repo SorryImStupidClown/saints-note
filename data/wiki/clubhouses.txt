@@ -1,0 +1,296 @@
+{{Disambiglink|This page is about the property. For the gameplay element, see [[Motorcycle Clubs]]. For the business operations, see [[The Open Road]].}}
+{{Infobox safehouse
+|image     = Clubhouses-GTAO.gif
+|style     = {{HUDIcons|game=O|bikerclubhouse|animated=y}} Clubhouse
+|occupants = 
+*{{GTAOP}}
+*[[Sindy]]
+*[[Zach Nelson]]
+*[[Motorcycle Clubs]]
+|price     = [[Money|$]]200,000 - $495,000
+|game      = O
+}}
+'''Clubhouses''' are purchasable properties in {{O}} added as part of the [[GTA Online: Bikers|Bikers]] update and expanded upon in [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update.
+
+==Description==
+Clubhouses can be purchased from [[Maze Bank Foreclosures]] and can have multiple decorations, as well as optional extras.
+
+Once the player selects the desired clubhouse for the first time, an introductory cutscene plays, where [[Malc]] (a character from {{TLAD}}) welcomes the player to the new clubhouse and explains how the [[Motorcycle Clubs]] and clubhouse features work.
+
+There are recreational facilities available for the crew, including [[Darts]], jukebox, [[Arm Wrestling]], among others. Malc explains that the player needs some prospects to join to the club and how to establish a hierarchy. Then, Malc explains about jobs that appear on the notice board. The garage is a prominent feature of the club, where up to ten [[Personal Vehicles|player-owned bikes]] can be stored. If the optional bike shop is purchased, it will be available in a corner of the garage. Malc explains that members of the MC still pay for the modifications to [[Zach Nelson]], who runs the bike shop in the clubhouse. The [[Gun Locker]] (if purchased) works in the same way as its [[Offices|office]] counterpart, allowing players to store weapons and equip only what the player needs.
+
+Malc also explains the availability of a [[Computers|laptop]] with access to anonymity network that links to a network server called [[The Open Road]], where the player is able to choose and run illicit businesses. After everything is explained, Malc tells the player he will be in touch if the player "takes any of that club business", but otherwise they can "enjoy the place" and leaves the clubhouse.
+
+Like [[Offices]], the interiors of the Clubhouses will start adding stacks, and rolls of money will accumulate on and around the player's desk, the maximum amount being $25 million. [[Weed]], [[Methamphetamine|meth]], [[cocaine]], [[Document Forgery Office|forged documents]] and counterfeit [[cash]] will also be added to the personal quarters area after those products are sold. 
+
+==Clubhouses==
+===Map===
+[[File:MBF-GTAO-Clubhouses-Map.png|center|width=200x200|The Clubhouse locations map.]]
+
+===Locations===
+{| class="wikitable"
+! colspan="5" align="center" width="100%" | Clubhouses
+|-
+! width="9%" |Clubhouse
+! width="9%" |Location
+! width="30%" |Image
+! width="44%" |In-game description
+! width="8%" |Price
+|-
+|[[Del Perro Beach]] Clubhouse (Layout 1)
+|7 Del Perro Beach
+|[[File:DelPerroBeach-GTAO-MCclubhouse.png|thumb]]
+|''This functional ground floor property used to be a soup kitchen, and repossessing that kind of attack on American values isn't just business for us - it's pleasure. Now available for purchase by a patriotic entrepreneur or kingpin, this place will be serving the community again in no time.''
+|[[Money|$]]365,000
+|-
+|[[Downtown Vinewood]] Clubhouse (Layout 2)
+|2214 [[Clinton Avenue]]
+|[[File:DowntownVinewood-GTAO-MCclubhouse.png|thumb]]
+|''Don't just sit there gorging on welfare and compassion. Take a stand for the trickle down economy today. Plunge capital back into your community. Buy up every last derelict and turn it into a living, breathing, buzzing hive of fugitives and meth heads. It's time to be the change, people.''
+|$472,000
+|-
+|[[Grapeseed]] Clubhouse (Layout 2)
+|2111 [[East Joshua Road]]
+|[[File:Grapeseed-GTAO-MCclubhouse.png|thumb]]
+|''If you're looking for somewhere that's off the beaten path you just found it: miles from anywhere, deemed hazardous by the Los Santos Building Standards Commission, and the last occupants died in murder-suicide pact. How many reassurances of total privacy do you need?''
+|$225,000
+|-
+|[[Great Chaparral]] Clubhouse (Layout 1)
+|101 [[Route 68]]
+|[[File:GreatChaparral-GTAO-MCclubhouse.png|thumb]]
+|''We all thought there was a rock bottom, but nope, it turns out the value of a place like this just falls and falls! Get in here before we burn it for kicks. The authorities just want to forget it exists, so go wild.''
+|$200,000<br>FREE <small>(with [[Criminal Enterprise Starter Pack]])</small>
+|-
+|[[Hawick]] Clubhouse (Layout 2)
+|1778 [[Hawick Avenue]]
+|[[File:Hawick-GTAO-MCclubhouse.png|thumb]]
+|''You know a property must be something really special when the previous occupants have such a hard time letting go. You just can't fake that kind of helpless desperation and rage, and in a world as cynical as this that's the best review of all.''
+|$495,000
+|-
+|[[La Mesa]] Clubhouse (Layout 2)
+|137 [[Capital Boulevard]]
+|[[File:LaMesa-GTAO-MCclubhouse.png|thumb]]
+|''The locals assumed it was abandoned, but in fact this spacious warehouse was the heart and soul of the Los Santos snuff industry for years. Now tax hikes are forcing those pioneering filmmakers out of business, so this is your chance to buy your way under the radar and stay there for good.''
+|$449,000
+|-
+|[[Paleto Bay]] Clubhouse (Layout 1)
+|1 [[Paleto Boulevard]]
+|[[File:PaletoBay1PaletoBlvd-GTAO-MCclubhouse.png|thumb]]
+|''You might assume this is a glass-half-empty kind of place, but the people of Paleto believe the glass is actually half full of cut-price real estate, disenfranchised workers and raw opportunity. That's right, this dingy storage unit is a step towards a brighter future for us all.''
+|$242,000
+|-
+|Paleto Bay Clubhouse (Layout 2)
+|68 Paleto Boulevard
+|[[File:PaletoBay-GTAO-Clubhouse.jpg|thumb]]
+|''Sure, coastal small town America has mile after mile of foreclosed retail premises within fifty feet of a church and a gun store, so why choose this one? Well ask yourself this: can you think of a better way to blend in and disappear? Act now before it stops making sense.''
+|$250,000
+|-
+|[[Pillbox Hill]] Clubhouse (Layout 1)
+|75 [[Elgin Avenue]]
+|[[File:PillboxHill-GTAO-Clubhouse.jpg|thumb]]
+|''The repo guys who raided this place died of smallpox three days later, which is almost certainly a coincidence and has in no way affected the valuation of the property. And hey, worst case scenario, you couldn't pay for a more robust security system.''
+|$455,000
+|-
+|[[Rancho]] Clubhouse (Layout 1)
+|1334 [[Roy Lowenstein Boulevard]]
+|[[File:Rancho-GTAO-MCclubhouse.png|thumb]]
+|''This little gem is nestled so snugly in the heart of longstanding urban squalor that we'd forgotten it was even on our books. As far as we can tell it's not on any property register, so just give us the cash and make it disappear.''
+|$420,000
+|-
+|[[Sandy Shores]] Clubhouse (Layout 1)
+|47 [[Algonquin Boulevard]]
+|[[File:SandyShores-GTAO-MCclubhouse.png|thumb]]
+|''Are you a real fixer upper? Can you share the cool desert evenings with packs of wild dogs and openly incestuous couples? If so this is the project for you. It's got nothing but potential.''
+|$210,000
+|-
+|[[Vespucci Beach]] Clubhouse (Layout 2)
+|4 [[Goma Street]]
+|[[File:VespucciBeach-GTAO-MCclubhouse.png|thumb]]
+|''You know times are tough when not even a million hipsters getting a tattoo of a swallow in flight on their taint could save this place from going under. Bad news for those who wanted to follow up with that bold yet simple triangle design, but the rock bottom pricetag is good news for you.''
+|$395,000
+|}
+
+===Renovations===
+The player is able to choose a wide variety of customization options for the clubhouse. 
+{| class="wikitable"
+! colspan="5" align="center" width="100%" | Customization options
+|-
+! width="5%" | Option
+! width="25%" | Description
+! width="25%" | Feature
+! width="20%" | Image
+! width="25%" | Price
+|-
+|Mural
+|''How many symbols of sex, attitude and self-destruction can you fit onto a single brick wall using only acrylic paints and spit? Dare to dream, and you'll surprise yourself.''
+|Nine different paintings for the inner walls of the clubhouse, usually close to the recreational areas. One-story clubhouses have different Mural options as two-story clubhouses. The chosen Mural also affects the color of the other walls of the clubhouse; however, this can only be previewed on the "Club Emblem" page, not on the "Mural" page itself.
+|
+|From left to right and from up to down:
+#80,000*
+#$86,500
+#$93,000
+#$99,500
+#$106,000
+#$112,500
+#$119,000
+#$132,000
+#$150,000
+|-
+|Style
+|''To the untrained eye it might look like a scuzzy pit, but it takes a lot of money and talent to get a pit looking this scuzzy. Hand craft your levels of grime with custom walls, floors, hangings and furnishings.''
+|Two different options for Wall Style, Wall Hanging and Furniture Option. Option A usually have a traditional look and are free, while option B, although expensive, are more modern and gives the clubhouse a better look.
+|
+|
+*Wall Style A: $74,000*
+*Wall Style B: $138,000
+*Wall Hanging A: $45,000*
+*Wall Hanging B: $98,000
+*Furniture Option A: $81,000*
+*Furniture Option B: $164,000
+|-
+|Club Emblem
+|''A picture is worth a thousand words, so an obscene doodle masquerading as a catchy logo is probably worth about a million pictures. Or something like that.''
+|The option to add an emblem on free spaces in the walls, usually near staircases and hallways.
+
+|<gallery type="slideshow" position="center" widths="250px">
+MCEmblem-GTAO-MCEagle.png|'''MC Eagle'''
+MCEmblem-GTAO-LightingSkull.png|'''Lighting Skull'''
+MCEmblem-GTAO-CloverwithSkull.png|'''Clover with Skull'''
+MCEmblem-GTAO-FlamingBrassKnuckles.png|'''Flaming Brass Knuckles'''
+UptownRiders-GTAV-Logo.png|'''Uptown Riders'''
+MCEmblem-GTAO-FoxandBaseballBats.png|'''Fox and Baseball Bats'''
+MCEmblem-GTAO-CitySunsetandThunderRay.png|'''City Sunset and Thunder Ray'''
+MCEmblem-GTAO-PairofDice.png|'''Pair of Dice'''
+MCEmblem-GTAO-ModEmblem.png|'''Mod Emblem'''
+</gallery>
+
+|From left to right and from up to down:
+#Custom Emblem (crew emblem): Free
+#MC Eagle: $50,000*
+#Lighting Skull: $51,500
+#Clover with Skull: $53,000
+#Flaming Brass Knuckles: $54,500
+#[[Uptown Riders]] emblem: $56,000
+#Fox and Baseball Bats: $57,500
+#City Sunset and Thunder Ray: $59,000
+#Pair of Dice: $60,500
+#Mod Emblem: $62,000
+|-
+|Club name
+|''You've worked long and hard and hot and sweaty on a name that would offend as many people as possible, so make sure it gets the showcasing it deserves.''
+|Options to name the player's club, different fonts to select and eight available colors for the same.
+|
+|
+*Club name (set to "Motorcycle Club" by default): $125,000*<sup>?</sup>
+*Font: $50,000*
+*Color: Free
+|-
+|Gun Locker
+|''An artisan only needs his best tools. Take your signature weaponry with you and leave the rest in the security of a locked safe guarded by the drug-addled murderers and psychos you call friends.''
+|A gun locker that allows the player to store weapons that are not needed, similarly to the ones in [[Offices|offices]].
+|
+|$320,000
+|-
+|Custom Bike Shop
+|''You're a patron of the arts, and supporting local craftsmen is what you're all about. So, if you don't give this guy's location to the feds he'll squat in your garage and mod your rides for the fair market price plus a lungful of draw and the occasional bucket of oats.''
+|A personal mod shop to modify bikes, in the same way as [[Los Santos Customs]] and [[Benny's Original Motor Works]].
+|
+|$530,000
+|}
+:''*'' Set by default on the initial purchase. Only charges when switching back during the renovation.
+:<sup>?</sup> Club name can be changed through the [[Interaction Menu]] as an MC President, for $50,000.
+
+==Layout==
+There are two different layouts available depending on the site selected.
+===Layout 1===
+A single-story building interior where the main entrance leads to the bar area, as well as the recreation room. Next to the bar area, there is the meeting room, where the MC convenes to start any of the MC jobs available. Opposite the entrance, there is an office room where the [[The Open Road|Open Road]] laptop and the owner's bed and wardrobe are located, as well as a bathroom accessed through a wooden door. Next to the recreation room, there is the garage area, divided into two sections. The first where up to ten of the owner's bikes can be stored and sorted via a vehicle management corona. The second section is where club members bikes are temporarily parked when they enter the clubhouse. The bike shop is located on the left side of the same garage door. After The Criminal Enterprises update, when the bike shop is owned, a customer bike can be parked at the rear of the member parking zone.
+
+===Layout 2===
+A two-story interior layout where the main entrance leads to the garage area, with the bikes stored on the right side and the member parking and bike shop on the left. The meeting room is located next to the member parking area, between the bike shop and the bathroom, while the office room is located next to the player's bike storage area. The customer bike parking is right at the back. A set of stairs next to the office door lead to the second floor, where all the recreational features are located. The bar area is located in the corner just ahead of the stairs.
+
+==Functionality==
+===Bar===
+The bar is staffed by the Clubhouse bartender [[Sindy]], whom the player can interact with to order free shots of [[The Mount Distilling Co.|The Mount]] whiskey and, post-[[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update, start a [[Bar Resupply]] mission. Tied to this mission is a cash bag located behind the office desk, where the player can collect their accumulated Bar Earnings, up to a maximum of $100,000.
+
+===Jukebox===
+There is a jukebox in the bar area, which can play a selection of in-game [[Radio Stations in GTA Online|radio stations]], but with the ads and DJ intermissions removed. Changing the station costs $1 and can only be changed by the Clubhouse owner.
+
+====List of stations available====
+*"Classic Rock" - [[Los Santos Rock Radio]]
+*"Modern Rock" - [[Vinewood Boulevard Radio]]
+*"Hip Hop" - [[West Coast Classics]] / [[Radio Los Santos]]
+*"Punk" - [[Channel X]]
+*"Media Player" - [[Media Player]] (added with [[GTA Online: Los Santos Tuners|Los Santos Tuners]])
+
+===Recreation===
+The [[Darts|dartboard]], Arm-wrestling table, [[Television in GTA Online|TV]] and lounge area are available to all visitors.
+
+===Bike Workshop===
+The optional Bike Workshop adds [[Zach Nelson]] and works in the same way as [[Los Santos Customs]] and [[Benny's Original Motor Works]], only that is exclusive for bikes. Players can access the bike shop by getting on any owned bike stored in the clubhouse. The same services are offered to the clubhouse owner whether they have registered as a MC President or not, and to the MC club members who have parked their bikes in the member parking area.
+
+In [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update, the [[Bike Service]] was added which allows players to participate in a new side-line activity.
+
+==MC Jobs==
+{{Main|Clubhouse Contracts}}
+{{Main|Motorcycle Club Work}}
+The clubrooms include a noticeboard that keeps track of various statistics for the MC.<br>
+A variety of [[Motorcycle Clubs#MC Work|jobs]] will be randomly posted 3 at a time for the player to chose one.
+
+==Gallery==
+===Layout 1===
+{{Gallery
+|Clubhouses-GTAOe-Layout1-Map.png|Interior floor plan.
+|MCClubhouse-GTAO-Interior.png|Interior of a clubhouse.
+|MCClubhouse-GTAO-BikeGarage.png|Garage storage for up to 10 bikes.
+|MCClubhouse-GTAO-Bar.png|The working bar.
+|Clubhouses-GTAOe-Layout1-Toilets.png|Toilets.
+|Clubhouses-GTAOe-Layout1-NoBikeShop.png|Garage area with no custom bike shop (default).
+|Clubhouses-GTAOe-Layout1-ZachsBikeShop.png|Zach and the bike shop.
+|Clubhouses-GTAOe-Layout1-BikeInTheShop.png|A player with a bike in the shop.
+|MCClubhouse-GTAOe-BarPatrons.png|Patrons in the Clubhouse bar.
+|MCClubhouse-GTAOe-BarEarningsBag.png|Bar earnings cash bag in the Clubhouse office.
+|Clubhouses-GTAOe-Layout1-GroundFloorCustomerBike.png|A customer bike.
+|Clubhouses-GTAOe-Layout1-ClubMemberParkingConflictCustomerBike.png|Customer bike parked in the same spot as a club member.
+}}
+
+===Layout 2===
+{{Gallery
+|Clubhouses-GTAOe-Layout2-GroundFloorMap.png|Interior floor plan - ground floor.
+|Clubhouses-GTAOe-Layout2-UpperFloorMap.png|Interior floor plan - upper floor.
+|Clubhouses-GTAOe-Layout2-GroundFloorBikeStorageEtc.png|Ground floor from the bike shop.
+|Clubhouses-GTAOe-Layout2-ClubMemberParking.png|MC Club member parking.
+|Clubhouses-GTAOe-Layout2-ClubMemberInBikeShop.png|MC Club member in the bike shop.
+|Clubhouses-GTAOe-Layout2-GroundFloorCustomerBike.png|A customer bike.
+|Clubhouses-GTAOe-Layout2-Office.png|Office and personal quarters.
+|Clubhouses-GTAOe-Layout2-OfficeBed.png|The bed.
+|Clubhouses-GTAOe-Layout2-Clubroom.png|Clubroom.
+|Clubhouses-GTAOe-Layout2-Toilets.png|Toilets.
+|Clubhouses-GTAOe-Layout2-UpperFloorRecreationBar.png|Upstairs bar and recreational facilities.
+}}
+
+===General===
+{{Gallery
+|MCClubhouse-GTAO-Features.png|Malc describing the features.
+|MCClubhouse-GTAO-Heirarchy.png|Malc explaining the MC hierarchy system.
+|MCClubhouse-GTAO-Noticeboard.png|The Job noticeboard.
+|MCClubhouse-GTAO-Noticeboard-Stats.png|Statistics tracking on the noticeboard.
+|BarResupply-GTAOe-SindyInteraction.png|Interacting with Sindy.
+|MCClubhouse-GTAO-Bikeshop.png|The internal bike shop.
+|BikeService-GTAOe-StartService.png|Servicing a customer bike.
+|WeaponLockers-GTAOee-Clubhouse1.jpg|[[Weapon Lockers|Gun Locker]] in the one floor Clubhouse office.
+|WeaponLockers-GTAOee-Clubhouse2.jpg|Gun Locker in the two floors Clubhouse office.
+}}
+
+===Video===
+{{Video Gallery
+|{{YouTube|JTYEQ-IqXa8|caption='''All Clubhouses and Business [Bikers DLC]'''}}
+}}
+
+==Oversights==
+*After [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update, the [[Bike Service]] customer bike can occupy the same parking space as the second club member parking. Bike owners parked there will be unable to get back on their bike inside the clubhouse.
+*When modifying a bike, it may become the player's personal vehicle, making the previously used personal vehicle despawn. If not delivered, a glitch may occur in which the icon for the bike may appear on the map at [[Terminal]], though the bike itself remains in the Clubhouse (likely due to the Clubhouse interior being located somewhere beneath Terminal on the map). 
+
+[[Category:Features]]
+[[Category:Features in GTA Online]]
+[[Category:Properties]]
+[[Category:Properties in GTA Online]]

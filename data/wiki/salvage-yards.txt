@@ -1,0 +1,243 @@
+{{Infobox safehouse
+|image          = SalvageYards-GTAO.gif
+|sign           = SalvageYard-GTAO-Logo.png
+|style          = [[File:Blips-GTAO-SalvageYard.png|25px]] Salvage Yard
+|occupants      = *[[Jamal Amir]]
+*{{GTAOP}}
+*[[Salvage Yard Staff]]
+*[[Motorcycle Clubs]] {{Small|(determinant)}}
+*[[Organizations]] {{Small|(determinant)}}
+|price          = [[Money|$]]1,620,000 - $2,690,000
+|game           = O
+}}'''Salvage Yards''' are purchasable properties in {{O}} added in [[GTA Online: The Chop Shop|The Chop Shop]] update.
+
+==Description==
+Salvage Yards are vehicle auto parts and scrap yard businesses under the name of Red's Auto Parts. They may be personalized with several additions, similar to most functional properties.
+
+Players can choose from five salvage yards available from [[Maze Bank Foreclosures]], after they receive a phone call from [[Yusuf Amir]].
+
+==Purchase==
+Upon entry, the {{GTAOP}} takes a quick look around the salvage yard, and Yusuf Amir introduces himself and his taste for luxury cars. Yusuf's cousin and business manager [[Jamal Amir]] shows the protagonist the computer with Yusuf's wishlist of luxury car for his personal collection. The planning work for each car robbery is kept hidden, visible only in black light, on the wall behind the computer.
+
+==Functionality==
+===Salvage Yard Robberies===
+{{Main|Salvage Yard Robberies}}
+Salvage Yard Robberies are a series of illegal jobs consisting of two preparations and the main job, which are executed in a similar manner to [[Heists in GTA Online|heists]]. These jobs consist of freemode preparations and the finale. Each robbery targets a specific car. The target vehicle and the type of the robbery changes every [[Events|event]] week.
+
+After the completion of a robbery, the player decides whether they ship the car to Yusuf via the [[Terminal]], salvage the car parts, or keep the vehicle for themselves. The last option is only available if a specific vehicle is designated for this option during the event week.
+
+===Tow Truck Service===
+{{Main|Tow Truck Service}}The Tow Truck Service will allow players to earn both active and passive income by towing "abandoned" or derelict vehicles and salvage them for parts. 
+
+===Salvage Yard Safe===
+Once every in-game day (48 minutes), money will be added to the Salvage Yard safe based on the Salvage Yard's Reputation. While Reputation cannot be viewed, it gradually declines each in-game day, with successful Tow Truck Service missions adding 25% Reputation. Owning the Staff upgrade will increase daily income by 20%.
+
+{| class="wikitable"
+|Reputation
+|Without Staff 
+|With Staff Upgrade
+|-
+|{{PercentBar|100|width=150}}
+|$20,000
+|$24,000
+|-
+|{{PercentBar|95|width=150}}
+|$20,000
+|$24,000
+|-
+|{{PercentBar|90|width=150}}
+|$18,000
+|$21,600
+|-
+|{{PercentBar|85|width=150}}
+|$18,000
+|$21,600
+|-
+|{{PercentBar|80|width=150}}
+|$16,000
+|$19,200
+|-
+|{{PercentBar|75|width=150}}
+|$16,000
+|$19,200
+|-
+|{{PercentBar|70|width=150}}
+|$14,000
+|$16,800
+|-
+|{{PercentBar|65|width=150}}
+|$14,000
+|$16,800
+|-
+|{{PercentBar|60|width=150}}
+|$12,000
+|$14,400
+|-
+|{{PercentBar|55|width=150}}
+|$12,000
+|$14,400
+|-
+|{{PercentBar|50|width=150}}
+|$10,000
+|$12,000
+|-
+|{{PercentBar|45|width=150}}
+|$10,000
+|$12,000
+|-
+|{{PercentBar|40|width=150}}
+|$8,000
+|$9,600
+|-
+|{{PercentBar|35|width=150}}
+|$8,000
+|$9,600
+|-
+|{{PercentBar|30|width=150}}
+|$6,000
+|$7,200
+|-
+|{{PercentBar|25|width=150}}
+|$6,000
+|$7,200
+|-
+|{{PercentBar|20|width=150}}
+|$4,000
+|$4,800
+|-
+|{{PercentBar|15|width=150}}
+|$4,000
+|$4,800
+|-
+|{{PercentBar|10|width=150}}
+|$2,000
+|$2,400
+|-
+|{{PercentBar|5|width=150}}
+|$2,000
+|$2,400
+|-
+|{{PercentBar|0|width=150}}
+|$250
+|$300
+|}
+
+==Salvage Yards==
+<!-----
+===Map===
+{{Gallery
+|MBF-GTAO-SalvageYards-Map.png|
+}}
+------>
+===Locations===
+{| class="wikitable"
+! width="100%" align="center" colspan="5" | Salvage Yards
+|-
+! width="15%" |Salvage Yard Location
+! width="30%" |Image
+! width="45%" |In-game description
+! width="10%" |Price
+|-
+|[[Paleto Bay]]
+|[[File:SalvageYard-GTAO-PaletoBay.png|220px|center]]
+|''A delightful community, superb surroundings, and one of the slowest police response times in the country. These are the ingredients that small businesses are made of.''
+|$1,620,000
+|-
+|[[Sandy Shores]]
+|[[File:SalvageYard-GTAO-SandyShores.png|220px|center]]
+|''This former holiday resort boasts one of the lowest rates of disposable income in the developed world. So you're guaranteed almost no customers. On the plus side, you're guaranteed almost no customers...''
+|$2,030,000
+|-
+|[[Murrieta Heights]]
+|[[File:SalvageYard-GTAO-MurrietaHeights.png|220px|center]]
+|''Boasting a lively neighborhood and the Tataviam Mountains within fleeing distance, this popular property has seen a high turnaround of owners over recent years. But with care and a high-quality legal team this could be your business's forever home.''
+|$2,420,000
+|-
+|[[Strawberry]]
+|[[File:SalvageYard-GTAO-Strawberry.png|220px|center]]
+|''Very few entrepreneurs are brave enough to set up shop in Strawberry. But before you turn away from this wonderful property, let us assure you, the deafening sound of machinery drowns out the constant gunfire almost entirely.''
+|$2,570,000
+|-
+|[[La Puerta]]
+|[[File:SalvageYard-GTAO-LaPuerta.png|220px|center]]
+|''Looking for a property with unique character and charm? Then you'll be thrilled to know the last owner of this outlet was crushed to death by the car lift. The standard charges for "interesting history" have been waived.''
+|$2,690,000
+|}
+
+==Customization==
+{| class="wikitable"
+! width="100%" align="center" colspan="5" | Customization options
+|-
+! colspan="2"| Option
+! Description
+! Image
+! Price
+|-
+| colspan="2" rowspan="9" |Tint
+|Gray
+|[[File:SalvageYard-GTAO-GrayTint.png|center|220px]]
+|Free
+|-
+|Red
+|[[File:SalvageYard-GTAO-RedTint.png|center|220px]]
+| rowspan="8" |$75,000
+|-
+|Blue
+|[[File:SalvageYard-GTAO-BlueTint.png|center|220px]]
+|-
+|Orange
+|[[File:SalvageYard-GTAO-OrangeTint.png|center|220px]]
+|-
+|Yellow
+|[[File:SalvageYard-GTAO-YellowTint.png|center|220px]]
+|-
+|Green
+|[[File:SalvageYard-GTAO-GreenTint.png|center|220px]]
+|-
+|Pink
+|[[File:SalvageYard-GTAO-PinkTint.png|center|220px]]
+|-
+|Teal
+|[[File:SalvageYard-GTAO-TealTint.png|center|220px]]
+|-
+|Dark Gray
+|[[File:SalvageYard-GTAO-DarkGrayTint.png|center|220px]]
+|-
+| colspan="2" |Get Trade Rates
+|''Connections to local businesses are priceless, yet surprisingly affordable. Which is why, for a one-off payment, you'll receive discounts on all claims with Mors Mutual and on repairing vehicles with LS Customs.''
+|[[File:SalvageYard-GTAO-TradeRates.png|center|220px]]
+|$450,000
+|-
+| rowspan="2" |Tow Truck
+|Tow Truck
+| rowspan="2" |''Looking to earn a living salvaging parts with your very own Tow Truck Service? Then invest in Vapid's finest towing solution. Or Vapid's not-the-finest towing solution...''
+|[[File:SalvageYard-GTAO-TowTruck.png|center|220px]]
+|$1,100,000
+|-
+|Tow Truck Beater
+|[[File:SalvageYard-GTAO-TowTruckBeater.png|center|220px]]
+|$650,000
+|-
+| colspan="2" |Wall Safe
+|''Nothing flexes your success like a block of steel and concrete large enough to store up to $250,000. Business development is all about tangible goals.''
+|[[File:SalvageYard-GTAO-WallSafe.png|center|220px]]
+|$750,000
+|-
+| colspan="2" |Staff
+|''Looking to speed up the time it takes to salvages parts? Then you need another pair of hands. Remember, you're not just paying for an employee, you're paying for their time, their expertise, and the bribes for their parole officer.''
+|[[File:SalvageYard-GTAO-Staff.png|center|220px]]
+|$625,000
+|}
+
+==Navigation==
+{{Navboxes
+|title = Navigation
+|list1 = 
+{{Gtao safehouses}}
+}}
+
+[[Category:Properties in GTA Online]]
+[[Category:Businesses in GTA Online]]
+[[Category:Scrap yards]]
+
+[[es:Desguace]]

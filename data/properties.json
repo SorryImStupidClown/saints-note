@@ -451,16 +451,6 @@
    "page": "Apartments"
   },
   {
-   "id": "4-hangman-ave",
-   "name": "4 Hangman Ave",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 175000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
    "id": "4-hangman-avenue",
    "name": "4 Hangman Avenue",
    "type": "Апартаменты",
@@ -1201,6 +1191,16 @@
    "page": "2000 Great Ocean Highway"
   },
   {
+   "id": "331-supply-street",
+   "name": "331 Supply Street",
+   "type": "Гараж",
+   "location": "",
+   "price": 135000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "331 Supply Street"
+  },
+  {
    "id": "4531-dry-dock-street",
    "name": "4531 Dry Dock Street",
    "type": "Гараж",
@@ -1401,6 +1401,17 @@
    "page": "Nightclubs"
   },
   {
+   "id": "mission-row-nightclub",
+   "name": "Mission Row",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1440000,
+   "priceMax": 0,
+   "capacity": 30,
+   "page": "Nightclubs",
+   "wikiImage": "Nightclubs-GTAO-Mission Row.png"
+  },
+  {
    "id": "strawberry",
    "name": "Strawberry",
    "type": "Ночной клуб",
@@ -1409,6 +1420,17 @@
    "priceMax": 0,
    "capacity": 0,
    "page": "Nightclubs"
+  },
+  {
+   "id": "vespucci-canals-nightclub",
+   "name": "Vespucci Canals",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1320000,
+   "priceMax": 0,
+   "capacity": 30,
+   "page": "Nightclubs",
+   "wikiImage": "Nightclubs-GTAO-Vespucci Canals.png"
   },
   {
    "id": "west-vinewood",
@@ -1491,7 +1513,7 @@
    "page": "Bail Offices"
   },
   {
-   "id": "la-puerta",
+   "id": "la-puerta-salvage",
    "name": "La Puerta",
    "type": "Свалка",
    "location": "",
@@ -1501,7 +1523,7 @@
    "page": "Salvage Yards"
   },
   {
-   "id": "murrieta-heights",
+   "id": "murrieta-heights-salvage",
    "name": "Murrieta Heights",
    "type": "Свалка",
    "location": "",
@@ -1511,14 +1533,34 @@
    "page": "Salvage Yards"
   },
   {
-   "id": "331-supply-street",
-   "name": "331 Supply Street",
-   "type": "Гараж",
+   "id": "paleto-bay-salvage",
+   "name": "Paleto Bay",
+   "type": "Свалка",
    "location": "",
-   "price": 135000,
+   "price": 1620000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "331 Supply Street"
+   "page": "Salvage Yards"
+  },
+  {
+   "id": "sandy-shores-salvage",
+   "name": "Sandy Shores",
+   "type": "Свалка",
+   "location": "",
+   "price": 2030000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Salvage Yards"
+  },
+  {
+   "id": "strawberry-salvage",
+   "name": "Strawberry",
+   "type": "Свалка",
+   "location": "",
+   "price": 2570000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Salvage Yards"
   },
   {
    "id": "bilgeco-warehouse",
@@ -2748,14 +2790,20 @@
     "group": "Эвакуатор"
    },
    {
-    "name": "Wall Safe",
-    "price": 0,
+    "name": "Tow Truck Beater",
+    "price": 650000,
     "priceMax": 0,
     "group": "Эвакуатор"
    },
    {
+    "name": "Wall Safe",
+    "price": 750000,
+    "priceMax": 0,
+    "group": "Сейф"
+   },
+   {
     "name": "Staff",
-    "price": 0,
+    "price": 625000,
     "priceMax": 0,
     "group": "Персонал"
    }

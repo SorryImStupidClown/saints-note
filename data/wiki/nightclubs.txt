@@ -1,0 +1,852 @@
+{{Disambiglink|For other businesses in the [[Grand Theft Auto]] series, see [[Nightclub]].}}{{Infobox safehouse
+|image = Nightclubs-GTAO-HeaderOverview.png
+|caption = A nightclub dancefloor.
+|style = {{HUDIcons|game=O|batclubproperty|animated=y}} Underground nightclub
+|occupants = 
+*{{GTAOP}}
+*[[Motorcycle Clubs]] {{Small|(determinant)}}
+*[[Organizations]] {{Small|(determinant)}}
+*[[Tony Prince]]
+*[[Lazlow Jones (HD Universe)|Lazlow Jones]]
+*[[Connie]] {{Small|(Head Bartender)}}
+*[[Marcel]] {{Small|(Head Bouncer)}}
+*[[Yohan Blair]] {{Small|(Warehouse Technician)}}
+*[[Nightclubs/Resident DJ|Resident DJ]] {{Small|(determinant)}}
+|price = 
+|game = O}}
+{{Quote|Nightclubs are a way for players to make legitimate income in GTA Online but also act as a Hub for players’ other illegal businesses that they already own via the expandable Nightclub Warehouse underneath. The Nightclub can be customized with a choice of Nightclub Style and Nightclub Name – optional add-ons such as a Light Rig, Storage, Dancers and Dry Ice are also available. Players can purchase a Nightclub from the Maze Bank Foreclosures website from a selection of 10 locations.|Rockstar Games description.<ref>https://support.rockstargames.com/hc/en-us/articles/360001774587</ref>}}
+'''Nightclubs''' are a business venture introduced to {{O}} in the [[GTA Online: After Hours|After Hours]] update.
+
+==Description==
+Nightclubs were originally introduced to the {{GTAOP}} by an unsolicited phone call from [[Tony Prince]], until [[GTA Online: The Contract|The Contract]] update. As part of quality of life improvements, such calls were made to be only manually triggered.
+
+{{Help Text|Visit [yellow T] to learn more about the After Hours update and how to run your own Nightclub.}}
+{{Quote|Listen, err this is Tony Prince... I'll cut straight to the chase.<br>I heard you were a... err, a savvy investor, shall we say? Yes, I like that. A savvy investor.<br>I'm not such a savvy investor... I was going to open up a chain of venues... only that's all gone to shit... again... but head over to foreclosures.maze-bank.com, and buy one out of foreclosure... I can open you the best night club in the whole state. Any of them. Seriously.<br>And so you don't think I don't understand, where there's night clubs there's cash... and where there's cash... there's money that can be... washed.<br>Anyway, think about it. For the love of all that is fine in this world.|Tony Prince introductory phone call}}
+
+{{Quote|Listen... Tony Prince again... the Tony Prince? You know me, Maisonette 9...<br>The Nightclub Prince of Liberty City?  Of course you know. Like I said, I need help.<br>I need help pretty badly. Things have turned to shit in my life again. I was launching a brand... a franchise... but now I'm dying here... the deal fell through and all the properties are up for sale... please, for the love of all that is unholy and unpleasant and desperate and needy, buy one and we will open up the best night club the West Coast has ever seen... and we will launder more dirty cash than you thought possible, foreclosures.maze-bank.com.<br>That's where you want to go.|Tony's second phone call}}
+
+{{Help Text|Go to foreclosures.maze-bank.com to purchase a Nightclub. This property allows you to manage your own personalized style of Nightclub to generate legitimate income and run Club Management missions as a VIP, CEO or MC President.}}
+{{Help Text|Purchasing a Nightclub will also give you access to an underground Warehouse. This Warehouse supplements your existing Businesses, acting as a Hub for a variety of Goods types. Assign staff to manage Weapons, Product or Cargo and automatically accrue them over time to sell for profit.}}
+
+{{Quote|You want to be a club owner, don't you... buy the space - you'll not regret it... Txx|Tony's follow-up text}}
+
+The player can purchase any one of 10 locations from [[Maze Bank Foreclosures]].
+
+==Locations==
+[[File:MBF-GTAO-Nightclubs-Map.png|thumb|350px|center|Map of all locations]]
+
+{| class="wikitable"
+! colspan="5" align="center" width="100%" | Nightclubs
+|-
+! width="15%" |Location
+! width="24%" |Image
+! width="44%" |In-game description
+! width="8%" |Base Price
+|-
+|[[Del Perro]]
+|[[File:Nightclubs-GTAO-Del Perro.png|200px|center]]
+|''This charming 20's-style building in Del Perro has just enough residual class to offer a post-ironic thrill when you turn it into a throbbing techno dungeon.''
+|$1,645,000
+|-
+|[[Vespucci Canals]]
+|[[File:Nightclubs-GTAO-Vespucci Canals.png|200px|center]]
+|''There's only one thing needed to push the Vespucci Canals into being more European than Europe, and that's a wildly pretentious and brutally overpriced nightclub set amid the ruins of once-profitable commerce and industry.''
+|$1,320,000
+|-
+|[[Strawberry]]
+|[[File:Nightclubs-GTAO-Strawberry.png|200px|center]]
+|''One of the little-known perks of setting up a night club in a disused paint factory is the presence of high residual levels of industrial solvent. Good atmosphere, happy patrons, all night. guaranteed.''
+|$1,525,000
+|-
+|[[Los Santos International Airport (HD Universe)|LSIA]]
+|[[File:Nightclubs-GTAO-LSIA.png|200px|center]]
+|''Imagine you're an international businessperson looking for a world-class night out, but you'd rather not stray too far from your private jet just in case the FIB hears you're on American soil. There's only one way to cater to that vital demographic, and this location is it.''
+|$1,135,000
+|-
+|[[Mission Row]]
+|[[File:Nightclubs-GTAO-Mission Row.png|200px|center]]
+|''A wise man once said that wealth is relative. And nothing will accentuate the astonishing wealth of your clientelle like stepping out for a cigarette and gazing at the highest concentration of vagrancy in the state.''
+|$1,440,000
+|-
+|[[La Mesa]]
+|[[File:Nightclubs-GTAO-La Mesa.png|200px|center]]
+|
+As well as being walking distance for the young professionals in Mirror Park, this is also the only location in town where the roar of the interstate doubles as the world's biggest sub-woofer.
+|$1,500,000
+|-
+|[[Cypress Flats]]
+|[[File:Nightclubs-GTAO-Cypress Flats.png|200px|center]]
+|''Cypress Flats is currently in that perfect sweet spot for a new club: it has barrels overflowing with post-industrial cool but very little housing, so there's nowhere for the hipsters to roost. This place is staying on the edge for years to come.''
+|$1,370,000
+|-
+|[[West Vinewood]]
+|[[File:Nightclubs-GTAO-West Vinewood.png|200px|center]]
+|''It's hard to find a suitably scuzzy location in West Vinewood. This place was actually in pristine condition until we paid some drifters to live in it for a couple months: now it has all the character it needs, and then some.''
+|$1,700,000
+|-
+|[[Downtown Vinewood]]
+|[[File:Nightclubs-GTAO-Downtown Vinewood.png|200px|center]]
+|''Downtown Vinewood is the entertainment capital of Los Santos: Oriental Theater, Whirligig Theater, Doppler Cinema — and right in the heart of it. basking in all its abandoned commercial chic, there's a nightclub location with your name on it.''
+|$1,670,000
+|-
+|[[Elysian Island]]
+|[[File:Nightclubs-GTAO-Elysian_Island.png|200px|center]]
+|''Forget homely blue-collar neighborhoods and picturesque abandoned factories. If you want a real challenge, try gentrifying a dockside slum that's knee-deep in industrial discharge and dead fish. If you can bring the A-listers here, you can bring them anywhere.''
+|$1,080,000
+|}
+
+==Customization==
+{| class="wikitable"
+! colspan="5" align="center" width="100%" | Customization options
+|-
+! width="15%" | Option
+! width="27%" | Description
+! width="24%" | Image
+! width="24%" | Price
+|-
+|rowspan="4"|Nightclub Style
+|colspan="2"|3 color schemes
+|$175,000-300,000
+|-
+|This is the kind of authenticity that's made out of nothing but solid concrete
+|
+[[File:Nightclubs-GTAO-Style-Concrete.png|center|280px]]
+|$175,000*
+|-
+|Welcome to the world of possibilities: nothing is forbidden, but nothing is free.
+|
+[[File:Nightclubs-GTAO-Style-Possibilities.png|center|280px]]
+|$225,000
+|-
+|It's amazing what can happen when your only guiding principles are limitless opulence, staggering elitism and the pursuit of overwhelming bodily pleasure.
+|
+[[File:Nightclubs-GTAO-Style-Pleasure.png|center|280px]]
+|$300,000
+|-
+|rowspan="5"|Light Rig
+|colspan="2"|4 Lighting options
+|$88,000-295,000
+|-
+|Cathedral: the night sky is the limit with this spectacular LED tube rig.
+|[[File:Nightclubs-GTAO-Lights-Cathedral.png|center|280px]]
+|$88,000
+|-
+|Lightning Storm: plug yourself into the current with this fast-paced geometric rig.
+|[[File:Nightclubs-GTAO-Lights-Lightning.png|center|280px]]
+|$140,000
+|-
+|Surge: let the rhythm pulse over you in waves with this ribbon lighting rig.
+|[[File:Nightclubs-GTAO-Lights-Surge.png|center|280px]]
+|$217,500
+|-
+|Dazzle: turn up the intensity with the ultimate laser show.
+|[[File:Nightclubs-GTAO-Lights-Dazzle.png|center|280px]]
+|$295,000
+|-
+|Nightclub Name
+|
+*Omega (Default)
+*Gefängnis
+*Paradise
+*Studio Los Santos
+*Maisonette Los Santos
+*The Palace
+*Galaxy
+*Technologie
+*Tony's Fun House
+|{{Gallery
+|Nightclubs-GTAO-Name-Omega.png|$33,500*
+|Nightclubs-GTAO-Name-Gefangnis.png|$33,500
+|Nightclubs-GTAO-Name-Paradise.png|$33,500
+|Nightclubs-GTAO-Name-Studio LS.png|$33,500
+|Nightclubs-GTAO-Name-Maisonette LS.png|$33,500
+|Nightclubs-GTAO-Name-The Palace.png|$33,500
+|Nightclubs-GTAO-Name-Galaxy.png|$33,500
+|Nightclubs-GTAO-Name-Technologie.png|$33,500
+|Nightclubs-GTAO-Name-Tonys Fun House.png|$33,500
+}}
+|$33,500
+|-
+|rowspan="3"|Storage
+|colspan="2"|Additional Warehouse and Garage space
+|$0-2,143,900
+|-
+|Add up to 4 extra floors to your storage facility.<br>
+B2-B5
+|[[File:Nightclubs-GTAO-Storage-Warehouse.png|center|280px]]
+|$0-1,702,550
+|-
+|Add up to three extra floors to your garage, each holding up to ten cars.<br>
+B2-B4
+|[[File:Nightclubs-GTAO-Storage-Garage.png|center|280px]]
+|$0-441,350
+|-
+|rowspan="10"|Dancers
+| colspan="2" |3 styles for 2 dancers of varying gender:{{Gallery
+|Nightclubs-GTAO-Dancers-2Girls_Icon.png|
+|Nightclubs-GTAO-Dancers-2Boys_Icon.png|
+|Nightclubs-GTAO-Dancers-Boy_Girl_Icon.png|
+}}
+|$213,500-255,000
+|-
+|rowspan="3"|Style 1<br>
+Underground: short shorts, neon body paint and plenty of tempo.
+|2 Girls [[File:Nightclubs-GTAO-Dancers-TwoGirls-Underground.png|center|280px]]
+|$213,500
+|-
+|2 Boys [[File:Nightclubs-GTAO-Dancers-TwoBoys-Underground.png|center|280px]]
+|$213,500
+|-
+|1 Boy 1 Girl[[File:Nightclubs-GTAO-Dancers-GirlBoy-Underground.png|center|280px]]
+|$233,500
+|-
+|rowspan="3"|Style 2<br>
+Transgressive: nothing but a surly attitude and just enough leather to perform.
+|2 Girls [[File:Nightclubs-GTAO-Dancers-TwoGirls-Transgressive.png|center|280px]]
+|$220,000
+|-
+|2 Boys [[File:Nightclubs-GTAO-Dancers-TwoBoys-Transgressive.png|center|280px]]
+|$220,000
+|-
+|1 Boy 1 Girl[[File:Nightclubs-GTAO-Dancers-GirlBoy-Transgressive.png|center|280px]]
+|$240,000
+|-
+|rowspan="3"|Style 3<br>
+Grandeur: burlesque rules apply: look, but don't touch.
+|2 Girls [[File:Nightclubs-GTAO-Dancers-TwoGirls-Grandeur.png|center|280px]]
+|$235,000
+|-
+|2 Boys [[File:Nightclubs-GTAO-Dancers-TwoBoys-Grandeur.png|center|280px]]
+|$235,000
+|-
+|1 Boy 1 Girl [[File:Nightclubs-GTAO-Dancers-GirlBoy-Grandeur.png|center|280px]]
+|$255,000
+|-
+|Dry Ice
+|Add instant atmosphere to your dance floor during the key moments of your DJ's set.
+|[[File:Nightclubs-GTAO-Dry Ice.png|center|280px]]
+|$345,000
+|}
+:''*'' Set by default on the initial purchase. Only charges when switching back during the renovation.
+<includeonly>
+==Purchase==
+{{Under Construction}}
+{{Help Text|New Contact<br>Tony}}
+{{Help Text|Go to your new Nightclub [[File:Blips-GTAO-Nightclub.png|15px]] to set up your new business as a VIP, CEO or MC President.}}
+{{Quote|Great choice. That venue could be really special. Come by whenever you can. T}}
+
+On approaching the site of their new business, the player receives an odd text from Tony:
+
+{{Quote|Bad news. Well not bad news. Annoying news. Yes, annoying news. This idiot has come by. You'll see. It's Vinewood, I guess. There's lots of idiots.  Tx}}
+</includeonly>
+
+==Setup==
+As with other businesses, the player must first conduct Setup work to start up their business. After that, the nightclub will be filled with the necessary equipment and employees to keep the club running, and will be ready for use. 
+===Setup: Staff===
+{{Main|Nightclubs/Set Up: Staff}}
+The player will be tasked into picking up three staff members located around [[Los Santos (HD Universe)|Los Santos]] that Tony has poached. Tony requests that the player drives in his [[Schafter V12]] to 3 destinations to pick them up.
+*Head Bartender, [[Connie]] 
+*Head Bouncer, [[Marcel]] 
+*Warehouse Technician, [[Yohan]] 
+The player just needs to pull up and attract the NPC's attention (honking the horn is sufficient). All three can be collected in one trip. After they have been collected, they all need to be taken back to the Nightclub safely.
+
+===Setup: Equipment===
+{{Main|Nightclubs/Set Up: Equipment}}
+The player also needs to collect equipment to be used at the nightclub. The needed equipment is attached to a [[Festival Bus]] being used at a [[Ritual Sacrifice]] wind-down party in the [[Grand Senora Desert]] and the player will need to steal the bus and deliver it to the nightclub warehouse entrance. Tony requests that the player do it without killing anyone.
+
+===Resident DJs===
+{{Main|Nightclubs/Resident DJ}}
+DJ recruitment is then required. Players are automatically sent to collect [[Solomun]] after a short cut scene once the second setup job was completed.
+
+==Interaction Menu==
+A new menu for '''Nightclub Management''' is added to the player's [[Interaction Menu]] after purchasing a club.
+*Invite to Nightclub – Invite players to your Nightclub
+*Entry Cost = (Default: Free) $5 increments from $0 to a maximum of $100
+::Note that the entry fee is purely symbolic and the owner does not directly receive income from other players paying the fee (in-game, it is presumably rolled into the total to be collected each day from the safe; this also applies to other players who purchase drinks).
+*Dry Ice = Enabled/Disabled
+*Nightclub Access = Everyone > Crew > Friends > Crew & Friends > Organization > M/C Club > Associates
+**Default: Everyone
+*DJ Booth Access = Everyone > Crew > Friends > Crew & Friends > Organization > M/C Club > Associates
+**Default: Associates
+*VIP Area Access = Everyone > Crew > Friends > Crew & Friends > Organization > M/C Club > Associates
+**Default: Associates
+*Office Access = Everyone > Crew > Friends > Crew & Friends > Organization > M/C Club > Associates
+**Default: Associates
+*Private Club = Disabled/Enabled
+*Dress Code = None > EDM > Techno
+**Default: None
+
+==Features==
+Once the setup is complete, the club will be fully operational and interactive.
+
+{{Gallery
+|Nightclub-GTAO-GroundFloor.png|Ground floor.
+|Nightclub-GTAO-VIPFloor.png|VIP and office floor.
+|Nightclub-GTAO-B1.png|Basement Level 1 – Warehouse and delivery vehicle garage/workshop.<br>Same layout used for and B2-B4 if both garages and storage purchased
+|Nightclub-GTAO-B2-B4.png|Levels B2-B4 – If garage only purchased.
+<!--Image for storage only B2-B5 required-->
+}}
+
+===Front Entry===
+====Exterior====
+The exterior of the club will show an entry corona at a doorway, manned by a bouncer. As the nightclub increases or decreases in popularity, the number of NPCs queuing outside will vary. It can be noted that if the dress code of the nightclub is changed then the exterior queue may reflect the change, unless multiple clubs for different players in the session are located at the same place. 
+<!--Scaring waiting patrons – affects popularity or not?-->
+Entering another player's club presents the player with an access menu which will list all owners of that location in the current free-roam session.
+
+====Cashiers Desk====
+An unnamed female is at the front desk. She is interactive to set the player entry restrictions, entry cost and dress code (these options are also available from the interaction menu). 
+
+====Security====
+The head of security, Marcel, usually stands on the main stairwell down from the cashiers desk into the main club and will greet the player as "boss" but he is otherwise non-interactive.
+
+===Main Club Floor===
+====Bar====
+The main bar is straight ahead and is staffed by an unnamed female bartender. Drinks are free for the owner of the club, visitors pay. If the staff upgrade option is purchased, a second female bartender will be behind the bar.
+{| class="wikitable"
+!Beverage
+!Price (visitor)
+!Price (owner)
+|-
+|[[Pißwasser|Pisswasser]]
+|$5
+|FREE
+|-
+|[[Nogo Vodka|Vodka]] Shot
+|$10
+|FREE
+|-
+|[[The Mount Distilling Co.|The Mount Whiskey]] Shot
+|$55
+|FREE
+|-
+|[[Richard's Whiskey]] Shot
+|$190
+|FREE
+|-
+|[[Macbeth]] Whisky Shot
+|$350
+|FREE
+|}
+
+====Dance floor====
+The main dance floor space with two circular slightly elevated platforms for the paid dancers (if hired). A stairway on the left leads up to the VIP area. The DJ stage and sound system is directly ahead. If the staff upgrade option is purchased, a bouncer will be standing at the back of the dance floor. 
+====DJ Stage====
+An elevated stage area with sound and light equipment where the resident DJs perform. Access to the stage from the dance floor is on its left side and a further stairway leads up from the booth to the second level VIP area. To the right of the DJ stage a doorway leads to the restrooms.
+
+If the player is not a member of the groups that have been allowed access, a bouncer will stop the player from accessing either stairway to the booth.
+
+====Restrooms====
+Unisex restrooms with 4 cubicles, 6 wall mounted urinals opposite, or two large troughs depending on the style. A large mirror over the sinks.
+
+A restroom attendant, who is an [[Epsilon Program (HD Universe)|Epsilonist]], is stationed next to the condom vending machine and can be tipped $1 at a time. When tipped 577 times in a single session, the Epsilon Robes will be unlocked.
+
+A doorway to the right is guarded by a bouncer and leads to the elevator and rear garage entry. There is a service elevator in this corridor which can be used to access the basement levels. It does not go up to the office level.
+
+====Award====
+{| class="wikitable"
+! rowspan="2" |Image
+! rowspan="2" |Name
+! colspan="4" style="text-align:center;" |Levels
+! rowspan="2" |Unlocked by
+! rowspan="2" |Also Unlocks
+|-
+!Bronze
+!Silver
+!Gold
+!Platinum
+|-
+|[[File:Awards-GTAO-HotSpot.png|center|100px]]
+|Hot Spot
+|—
+|—
+|—
+|100
+|Have 100 unique player characters{{Ref|name=description|ref=Although the Hot Spot award's description says "unique players", in reality unique characters count, even of the same player.}} visit your nightclub over time
+|
+|}
+
+===Garage Entry===
+====Exterior====
+A corona at the garage door will allow access by vehicle directly to the service entrance parking spot. If additional garage space is purchased, a menu will allow selection of the desired garage level.
+
+When entering through the garage on foot, options to enter the nightclub (the default parking space area) or access any of the garage or warehouse levels are provided.
+====Nightclub Service Entrance====
+A smaller garage area capable of storing one personal vehicle. If the player has completed [[Nightclub Management: Recover supplies]] for the first time, the [[Mule]] delivered in the mission will be parked in here but will become a static prop.
+
+A short wide stairway on the left leads directly up to the office space and this provides the quickest access to the office without needing to walk through multiple levels of nightclub floor.
+
+The passage to the right leads to the service elevator providing access to the basement levels in into the club via the restrooms.
+
+If the player is not a member of the groups that have been allowed access, the bouncer will stop the player from accessing this area from the foyer outside the restrooms.
+
+===VIP Area===
+The stairway from the main dance floor leads up to the VIP area of the club. 
+====Bar====
+The VIP bar staffed by head bartender, Connie. Expensive champagne can be purchased from this bar, as well as the cheaper fare offered in the downstairs bar. Even the owner must pay for the expensive bottles here. If the staff upgrade option is purchased, a second female bartender will be behind the bar.
+{| class="wikitable"
+!Beverage
+!Price (visitor)
+!Price (owner)
+|-
+|[[Pißwasser|Pisswasser]]
+|$5
+|FREE
+|-
+|[[Nogo Vodka|Vodka]] Shot
+|$10
+|FREE
+|-
+|[[The Mount Distilling Co.|The Mount Whiskey]] Shot
+|$55
+|FREE
+|-
+|[[Richard's Whiskey]] Shot
+|$190
+|FREE
+|-
+|[[Macbeth]] Whisky Shot
+|$350
+|FREE
+|-
+|[[Blêuter'd]] Champagne Silver
+|$30,000
+|$30,000
+|-
+|Blêuter'd Champagne Gold
+|$50,000
+|$50,000
+|-
+|Blêuter'd Champagne Diamond
+|$150,000
+|$150,000
+|}
+The player can also enter the bar service area and serve free drinks to other players currently visiting their club themselves. The player will not serve drinks to NPCs though.
+
+====VIP Lounge====
+A VIP lounge area is located to the left side and a balcony overlooks the main dance floor. The player can sit on the couch. Tony Prince can often be found in this area when he is not in the office space. Celebrities delivered to the club will be found here, dancing or drinking. There is a bottle of vodka or rum that can be consumed and there are [[Drugs|joints]] or [[Smoking|cigarettes]] (depending on the active Resident DJ) on two of the tables that can be smoked.
+
+If the player is not a member of the groups that have been allowed access, they will be unable to cross the threshold into the lounge area from the upper floor, but can still access the VIP bar. If the staff upgrade is purchased, a bouncer will be stationed here to stop unauthorised access.
+===Office===
+Another bouncer will be monitoring the door to the office space at the far end of the VIP lounge area. If the player is not a member of the groups that have been allowed access, he will stop the player from accessing either the office or the stairway down to the DJ booth.
+
+A small lobby leads to a circular room with two executive style desks in the center. One of these desks belongs to Tony, the other to the player. Tony's desk includes a small framed photograph of [[Luis Fernando Lopez]].
+
+The player's desk includes a management computer and trophies awarded as part of the nightclub will appear on this desk as they are earned. If the security upgrade is purchased, security camera monitors will be accessible from this desk.
+
+====Elevator====
+The main elevator is accessible from this circular office space to lead down into the basement warehouse and garage levels. This elevator does not stop at the main club floor.
+====Safe====
+Earnings from the club operations are added to a hidden safe in the wall opposite the player's desk. The player needs to open and collect from this safe weekly.
+====Gun Locker====
+A hidden [[Weapon Lockers|gun locker]] will appear opposite Tony's desk, but only if the optional security upgrade is installed.
+====Bar====
+A self-service bar is located behind a privacy glass wall overlooking the top of the DJ Stage and dance floor.
+
+Controls on the wall in the office allow the player to dim the lights of the private bar and activate the privacy glass between the bar and the dance floor.
+====Bed====
+A small sofa serves as a bed where the player can sleep. A [[Heavy Revolver]] can be found on the opposite side if the security upgrade is installed.
+====Wardrobe====
+There is a fully-functional wardrobe next to the sofa in the corridor leading to the rear garage entrance.
+===Basement===
+Accessed from the elevator or exterior garage entrance.
+====Delivery Garage Level B1====
+A garage for the three nightclub delivery vehicles including a [[Weaponized Vehicle Workshop]]. Personal vehicles cannot access this level or be stored here.
+
+A free [[Speedo Custom]] is automatically provided. The [[Mule Custom]] and [[Pounder Custom]] will be stored here if purchased.
+
+====Default Warehouse Level B1====
+The warehouse is on a shared level with the delivery vehicle garage. Yohan is based here and will usually be sitting at one of three computer terminals in one of the connected circular rooms. An [[Assault SMG]] will also spawn here if the security upgrade is purchased. The central circular room has a management computer for the player. Warehouse goods will be stored in the adjoining circular rooms as they are produced.
+====Optional Basement Levels B2-B4====
+If purchased, up to three additional 10 car garage levels for personal vehicles can be accessed by the internal elevator and if purchased, the first three additional warehouse levels will be on these levels. Much like on Level B1, a weapon will spawn on the computer room desk if the security upgrade is purchased, with B2 spawning a [[Pump Shotgun]], B3 spawning an [[Advanced Rifle]], and B4 spawning a [[Heavy Sniper]].
+====Optional Terrorbyte Garage and Basement Level B5====
+The fourth additional warehouse level if purchased. Storage space for nightclub goods. Contains a third management computer. if the security upgrade is purchased, one SecuroServ guard will be stationed on this level, and a [[Grenade Launcher]] will spawn on the computer room desk.
+
+If the [[Terrorbyte]] is purchased, it will be exclusively stored in another fully equipped garage area on this level, and can be upgraded/customized on-site. Some business resupply missions, such as special cargo, can be launched from the garage, but most features, such as the drone and client jobs, require the Terrorbyte to exit the garage first.
+
+==Activities==
+
+===Dancing===
+{{Main|Nightclubs/Dancing}}
+The player can begin dancing anywhere on the two main levels of the club. Dancing in the club to each DJ set [[Awards|awards]] the player with new achievements and trophies for their desk, as well as limited edition t-shirts. Dancing in an owned nightclub will increase popularity by 1% per minute if the popularity bar is under 50%. After reaching 50% in popularity, the bar will not increase if the player continues dancing.
+
+Dancing on the dance floor level (including in the DJ booth) allows the player to activate a cinematic camera while dancing.
+
+====Awards list====
+
+{| class="wikitable"
+! rowspan="2" |Image
+! rowspan="2" |Name
+! colspan="4" style="text-align:center;" |Levels
+! rowspan="2" |Unlocked by
+! rowspan="2" |Also Unlocks
+|-
+!Bronze
+!Silver
+!Gold
+!Platinum
+|-
+|[[File:Awards-GTAO-Coordinated.png|center|100px]]
+|Coordinated
+|—
+|—
+|—
+|1
+|Dance with no miss beats for 5 minutes (must be continuous)
+|
+|-
+|[[File:Awards-GTAO-Solomun258.png|center|100px]]
+|Solomun 25/8
+|5
+|15
+|30
+|60
+| Dance to [[Solomun]]'s set
+|$50,000<br>Solomun T-Shirt
+|-
+|[[File:Awards-GTAO-Afterlight.png|center|100px]]
+|AFTERLIGHT
+|5
+|'''15'''
+|30
+|60
+|Dance to [[Tale of Us]]'s set
+|$50,000<br>Tale of Us T-Shirt
+|-
+|[[File:Awards-GTAO-Wilderness.png|center|100px]]
+|Wilderness
+|5
+|15
+|30
+|60
+|Dance to [[Dixon]]'s set
+|$50,000<br>Dixon T-Shirt
+|-
+|[[File:Awards-GTAO-WeBelieve.png|center|100px]]
+|We Believe
+|5
+|15
+|30
+|60
+|Dance to [[The Black Madonna]]'s set
+|$50,000<br>The Black Madonna T-Shirt
+|-
+|[[File:Awards-GTAO-Clubber.png|center|100px]]
+|Clubber
+|—
+|—
+|—
+|1
+|Dance to all 4 DJ Acts in your own club
+|
+|}
+
+=====Trophy=====
+*Greatest Dancer (Player's desk) for dancing to DJs:
+**Gold: 6 hours
+**Silver: 3 hours
+**Bronze: 1 hour
+
+===Drinking===
+{{Main|Drinking#Grand Theft Auto Online}}
+The player can drink at any of the three bars or consume their own Pißwasser from their inventory anywhere. There are also drinks sitting on tables throughout the club that the players can freely drink. 
+
+From the self-serve bar, the player has a selection of whiskey or wine which use existing drinking mechanics, but an additional bottle of alcohol requires the player to step up to the table and to pour the shots first, before drinking. As the player becomes more intoxicated, the animation of pouring becomes noticeably more labored and messy.
+
+Ordering a single shot of [[Macbeth]] from either bar will cause the player to pass out instantly, but drinking anything else will require at least three rounds depending on the strength of the beverage of choice. Once the player passes out from drinking, they will awaken in a random location. New awards are available for repeatedly drinking oneself to oblivion. Passing out from the shot gives a very small chance of being awarded the [[Kifflom T-Shirt]] and the [[UFO tattoo]].
+
+When drinking from one of the bars, the bar staff will motion to refuse service when the player is already intoxicated, but owners will continue to be served until they pass out.
+
+====Awards====
+{| class="wikitable"
+! rowspan="2" |Image
+! rowspan="2" |Name
+! colspan="4" style="text-align:center;" |Levels
+! rowspan="2" |Unlocked by
+! rowspan="2" |Also Unlocks
+|-
+!Bronze
+!Silver
+!Gold
+!Platinum
+|-
+|[[File:Awards-GTAO-ClubDrunk.png|center|100px]]
+|Club Drunk
+|5
+|25
+|50
+|100
+|Get drunk in a club
+|
+|}
+
+'''Reward'''
+*[[Kifflom T-Shirt]]
+
+The "Club Drunk" award counter does not require that the player pass out, but the Kifflom T-Shirt does. The Player has to pass out and wake up on the roof of the [[Epsilon Center]], this is random as there are more possible locations.
+
+==Management==
+Players manage their club from the computers in the office or basement levels. The player can also watch a livestream of the current DJ from their computer. 
+The '''Home''' screen gives a summary of the club status.
+===Nightclub Management===
+{{Main|Nightclubs/Nightclub Management}}
+This application shows the popularity of the nightclub, number of player visits, current clientele, current daily income, safe capacity, and celebrity appearances as statistics. The player can start a promotion mission using the 'Promote Club' button as well as view a graph of the daily income changes.
+
+In order to increase and maintain the popularity of the nightclub, the player must undergo regular club management. As the player progresses through management missions, they will encounter various celebrities who will also give the club high popularity. There are various examples of club management which revolve around promoting the club and its DJs. This can be performed in any session type.
+
+====Trophy====
+*Number One Nightclub (Player's desk) for keeping your popularity over 90% for:
+**Gold: 11.2 hours
+**Silver: 5.6 hours
+**Bronze: 2.4 hours
+
+===Resident DJ===
+{{Main|Nightclubs/Resident DJ}}
+This application allows the player to manage which DJ will perform. A sample of the DJ mix can be played back.
+;Music
+*Solomun will play Johannes Brecht – Page Blanche
+*Tale Of Us will play Fisherman’s Horizon
+*Dixon will play Future Four – Connection (I:Cube Rework)
+*The Black Madonna will play Metro Area – Miura
+
+When a new DJ becomes available, the player can book them for $100,000 and undertake a mission to collect them. If the player wishes to revert to a previous DJ, a $10,000 fee is payable. Changing DJ for the first time will refill the popularity bar, while subsequent changes to previously used DJs will only increase the bar by 10%.
+
+===Warehouse Management===
+{{Main|Nightclubs/Warehouse Management}}
+An application used for assigning the warehouse technician (and hiring more techs) to goods production which allows passive accrual of goods for additional profit. Up to five technicians can be hired and assigned to goods accumulation. The seven goods types are classified by the type of business and are only available if the player already owns the corresponding business.
+*Cargo and Shipments (CEO Office Special Cargo Warehouse or Smuggler's Hangar)
+*Sporting Goods (Gunrunning Bunker)
+*South American Imports (M/C Cocaine Lockup)
+*Pharmaceutical Research (M/C Methamphetamine Lab)
+*Organic Produce (M/C Weed Farm)
+*Printing & Copying (M/C Document Forgery Office)
+*Cash Creation (M/C Counterfeit Cash Factory)
+
+====Trophies====
+*Selling Goods (Player's safe)
+**'''Jewerly Box:''' Sell a full inventory of Cargo and Shipments
+**'''Ammunations:''' Sell a full inventory of Sporting Goods
+**'''Impotent Rage statue:''' Sell a full inventory of South American Imports
+**'''Bag of meth:''' Sell a full inventory of Pharmaceutical Research
+**'''Brick of weed:''' Sell a full inventory of Organic Products
+**'''Passports:''' Sell a full inventory of Printing and Copying
+**'''Counterfeit money:''' Sell a full inventory of Cash Creation
+
+===Sell Goods===
+{{Main|Nightclubs/Sell Goods}}
+Application used to sell goods produced by the warehouse techs. The goods can be sold by type, by special order or selling total inventory, depending on the capacity of the owned delivery vehicles.
+
+===Upgrades===
+The following upgrades are available for Nightclubs. It should be noted that if the player chooses to trade Nightclubs, all upgrades installed from the previous Nightclub will not be carried over to the new one. The upgrades are:
+{| class="wikitable"
+! width="15%" |Upgrade
+! width="15%" |Price
+! width="35%" |Description
+! width="35%" |Impact
+|-
+|Equipment Upgrade
+|$1,425,000
+|This will improve the productivity of your Warehouse Technicians allowing them to accrue Goods faster.
+|
+*TV monitors throughout the club and basement levels
+*Computers are added to basement levels 2-4
+*Doubles the rate of production of crates
+|-
+|Staff Upgrade
+|$475,000
+|This will reduce the daily popularity loss of the Nightclub.
+|
+*1 additional barmaid at each of the bars.
+*Additional bouncers.
+|-
+|Security Upgrade
+|$695,000
+|This will reduce the likelihood of the Nightclub being attacked by enemies.<br>
+|
+*Adds a gun locker to the office.
+*Security camera monitors on the player's desk.
+*Weapons will spawn throughout the office and basement.
+*Security guards will be found in the basement levels.
+*Reduces frequency of "[[Nightclubs/Raids|Help/Raid]]" mission events by half.
+|}
+
+==Raids==
+{{Main|Nightclubs/Raids}}
+
+==Popularity and Rewards==
+{{Quote|Oi, you've done wrong by your DJs... Tale Of Us should be filling the Vinewood Bowl. Pull your finger out and start promoting them properly. Alright?|A possible message from [[English Dave]] if the DJs are [[Tale Of Us]].}}
+{{Help Text|Access the computer in your Nightclub {{HUDIcons|game=O|batclubproperty}} and select the Promote Club option to begin a Club Management mission. Completing these missions will increase your Nightclub's popularity.}}
+
+===Cash===
+Once set up, a Nightclub on its own will generate up to [[Money|$]]50,000 cash every in-game day (48 minutes) as long as the player is in session and keeps popularity high through the management missions. As the popularity bar reduces, so does the payout. With the [[Grand Theft Auto Online/Editions|PS5 and Xbox Series X|S]] releases of {{O}}, the Nightclub increased from  [[Money|$]]10,000 to [[Money|$]]50,000 cash every in-game day (48 minutes). This updated value was later added to the PC and [[Grand Theft Auto V/Editions|Enhanced Edition]] versions.<ref>https://twitter.com/RockstarGames/status/1520154376064618499</ref>
+
+{| class="wikitable"
+|{{PercentBar|100|width=150}}
+|$50,000
+|-
+|{{PercentBar|95|width=150}}
+|$50,000
+|-
+|{{PercentBar|90|width=150}}
+|$45,000
+|-
+|{{PercentBar|85|width=150}}
+|$25,000
+|-
+|{{PercentBar|80|width=150}}
+|$24,000
+|-
+|{{PercentBar|75|width=150}}
+|$23,000
+|-
+|{{PercentBar|70|width=150}}
+|$22,000
+|-
+|{{PercentBar|65|width=150}}
+|$21,000
+|-
+|{{PercentBar|60|width=150}}
+|$20,000
+|-
+|{{PercentBar|55|width=150}}
+|$10,000
+|-
+|{{PercentBar|50|width=150}}
+|$9,500
+|-
+|{{PercentBar|45|width=150}}
+|$9,000
+|-
+|{{PercentBar|40|width=150}}
+|$8,500
+|-
+|{{PercentBar|35|width=150}}
+|$8,000
+|-
+|{{PercentBar|30|width=150}}
+|$2,500
+|-
+|{{PercentBar|25|width=150}}
+|$2,200
+|-
+|{{PercentBar|20|width=150}}
+|$2,000
+|-
+|{{PercentBar|15|width=150}}
+|$1,800
+|-
+|{{PercentBar|10|width=150}}
+| $1,600
+|-
+|{{PercentBar|5|width=150}}
+| $1,500
+|-
+|{{PercentBar|0|width=150}}
+| $1,500
+|}
+
+{{Help Text|Your Nightclub daily earnings are stored in the wall safe {{HUDIcons|game=V|cashpickup|green}} in your office.}}
+The money is stored in the safe in the office to a maximum value of $250,000 and must be manually claimed at least weekly and banked by the player. When the safe is full ({{HUDIcons|game=V|cashpickup|red}}), Tony will message the player and start keeping excess funds for himself.
+
+The safe capacity was $70,000 prior to [[GTA Online: The Contract|The Contract]] update; afterwards, it was increased to $250,000. After the [[Double Down Week]] event, it was decreased to $210,000 to avoid a bug where the cash disappeared upon pickup.<ref>{{URL|https://twitter.com/TezFunz2/status/1481569823259873283|Tez2 on Twitter}}</ref> The capacity was then re-raised to $250,000 with the launch of [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update.
+
+===Other impacts===
+As popularity lowers, other impacts will be seen in the club.
+
+Lazlow Jones has at least eight different stations, four when the club exceeds 50% popularity and four when the club is unpopular:
+*Popular (happy dialogue)
+**Dancing on the main dance floor with a unicorn hobby-horse.<!--My Little Pony?-->
+**Dancing on the balcony overlooking the dance floor with two oversized red glow sticks.
+**Sitting in the VIP lounge.
+** Dancing on a hired dancer's podium to the left of the DJ booth.
+* Unpopular (depressed dialogue)
+**Sitting at the VIP bar.
+**Lying on the sofa in the office private bar.
+**In the far toilet cubicle in the restrooms.
+**Sitting on the floor in the corridor leading from the service entrance near the elevator.
+
+The drinks available at the bars will become "out of stock", starting with the most expensive whisky and champagne at 60% and progressing until only Pißwasser, vodka, The Mount and silver Blêuter'd are available at 0%.
+
+The club will become emptier, starting with the VIP Lounge and then the VIP bar area, progressing to the public bar and eventually the dance floor.
+
+Tony Prince will not change his activities or dialogue as popularity increases or decreases.
+
+==Staff==
+*[[Connie]] {{nd}} Head Bartender (plus up to three other unnamed bar staff).
+*[[Marcel]] {{nd}} Head Bouncer (plus other unnamed bouncers).
+*[[Yohan]] {{nd}} Warehouse Technician (plus up to four other unnamed techs if hired).
+*Unnamed restroom attendant.
+*Resident DJ:
+**[[Solomun]] {{nd}} From 24/7/2018
+**[[Tale of Us]] {{nd}} From 31/7/2018
+**[[Dixon]] {{nd}} From 7/8/2018
+**[[The Black Madonna]] {{nd}} From 14/8/2018
+*Two unnamed dancers (optional).
+*Security guards (optional).
+Yohan's dialogue indicates he finds Connie attractive, but Connie tells the player that she thinks he is a creep. Yohan and the other warehouse staff will remark about their isolation in the basement when visited; some may also recommend the player purchase certain businesses.
+
+After [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update, Yohan can be called to start a [[Nightclubs/Steal Goods|Nightclub resupply mission]].
+
+==Celebrities==
+Occasionally, as one of the night club management missions, Lazlow will require the player to pick up celebrities and drop them off at the club. Once picked up, these celebrities can be found dancing in the nightclub's VIP area. It is possible to have multiple celebrities in the VIP area at one time.
+
+Celebrities include:
+*[[Poppy Mitchell]]
+*[[Lacey Jonas]]
+*[[Kerry McIntosh]]
+*[[Miranda Cowan]]
+*[[Jimmy Boston]]
+*[[Tyler Dixon]]
+
+Lazlow will also task the player with collecting local unnamed VIPs for the VIP area, however these NPCs will not appear in the VIP room after they are delivered to the club.
+
+English Dave may also task the player with bringing friends of the resident DJ into the club, but like the VIPs, these NPCs will not be seen anywhere after they are delivered.
+
+==Gallery==
+===Features and Details===
+{{Gallery
+|Nightclubs-GTAO-Warehouse Garage Official.jpg|Official screenshot of the B1 delivery garage.
+}}
+
+===Setup===
+{{Gallery
+|Nightclubs-GTAO-Missions-Setup.png|Computer management denied until setup completed.
+|Nightclubs-GTAO-SetupStaff-Passed.png|Delivering the staff.
+|Nightclubs-GTAO-SetupEquipment-Passed.png|Delivering the equipment.
+|Solomun-GTAO-At the club.png|DJ arrives.
+}}
+
+===Management===
+{{Gallery
+|Nightclubs-GTAO-Management-HomeScreen.png|Nightclub management PC.
+}}
+
+===Video===
+{{Video Gallery
+|{{YouTube|wG8xYEcLC1g|caption='''GTA Online: After Hours - All Nightclubs and Upgrades'''}}
+|{{YouTube|5dnAc61aaxM|caption='''GTA Online: After Hours - Nightclub Introduction, Setup & Solomun Mission'''}}
+|{{YouTube|aeTYpY80TXU|caption='''GTA Online: After Hours - All Lazlow's Missions [Nightclub VIP]'''}}
+|{{YouTube|khJuEZekcSw|caption='''GTA Online: After Hours - All English Dave's Missions'''}}
+}}
+
+==Trivia==
+*As part of [[GTA Online: The Contract|The Contract]] update, [[Franklin Clinton]] mentions he has been at the player's Nightclub prior to meeting them, and congratulates them for successfully managing it.
+
+==See Also==
+*[[The Music Locker]] {{nd}} A nightclub introduced as part of [[GTA Online: The Cayo Perico Heist|The Cayo Perico Heist]] update. It is underneath [[The Diamond Casino & Resort]] and is accessible to all players.
+
+==References==
+{{Ref List}}
+[[de:Nachtclubs (O)]]
+[[es:Club nocturno]]
+[[fr:Boites de nuit]]
+[[pt:Boates]]
+[[ru:Ночные клубы (O)]]
+[[Category:Features]]
+[[Category:Features in GTA Online]]
+[[Category:Properties]]
+[[Category:Properties in GTA Online]]
+
+[[Category:Locations in GTA Online in Los Santos]]
+[[Category:Businesses in GTA Online]]
+
+[[Category:Nightclubs| ]]
