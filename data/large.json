@@ -43,7 +43,7 @@
     "name": "Missile Lock-On Jammer",
     "price": 425000,
     "priceMax": 0,
-    "group": "Вооружение"
+    "group": "Защита автопилота"
    },
    {
     "name": "Master Control Terminal",
@@ -98,28 +98,32 @@
    {
     "name": "Operations Terminal",
     "price": 1450000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Прочее"
    },
    {
     "name": "Mammoth Avenger Thruster",
     "price": 1250000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Прочее"
    },
    {
     "name": "Autopilot Defenses",
     "price": 50000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Защита автопилота"
    },
    {
     "name": "Stealth Module",
     "price": 350000,
-    "priceMax": 0
+    "priceMax": 0,
+    "group": "Защита автопилота"
    },
    {
     "name": "Missile Lock-on Jammer",
     "price": 350000,
     "priceMax": 0,
-    "group": "Вооружение"
+    "group": "Защита автопилота"
    },
    {
     "name": "Front, Top and Rear Turrets",

@@ -85,9 +85,11 @@ const CURATED = {
     ['Sparrow', 1815000], ['Kraken Avisa', 1545000],
   ],
   'avenger': [
-    ['Operations Terminal', 1450000], ['Mammoth Avenger Thruster', 1250000], ['Autopilot Defenses', 50000],
-    ['Stealth Module', 350000], ['Missile Lock-on Jammer', 350000], ['Front, Top and Rear Turrets', 240000],
-    ['Missile Launchers', 240000], ['Gun Turret', 200000], ['Vehicle Workshop', 755000], ['Weapon Workshop', 245000],
+    ['Operations Terminal', 1450000], ['Mammoth Avenger Thruster', 1250000],
+    // защиты автопилота: в игре можно поставить только одну из двух
+    ['Autopilot Defenses', 50000], ['Stealth Module', 350000], ['Missile Lock-on Jammer', 350000],
+    ['Front, Top and Rear Turrets', 240000], ['Missile Launchers', 240000], ['Gun Turret', 200000],
+    ['Vehicle Workshop', 755000], ['Weapon Workshop', 245000],
   ],
   // Кислотная лаборатория: оборудование и остальное из Brickade 6x6
   'brickade-6x6': [
@@ -131,11 +133,12 @@ let totalUpgrades = 0;
 const GROUP_OF = {
   'Cab': /^(Phantom Custom|Hauler Custom)$/i,
   'Отсеки': /^(Command Center|Living Quarters|Weapon Workshop|Vehicle Workshop|Personal Vehicle Storage|Weapon & Vehicle Workshop)$/i,
+  'Защита автопилота': /^(Autopilot Defenses|Stealth Module|Missile Lock-on Jammer)$/i,
   'Вооружение': /(Turret|Missile|Gun Turret|Cannon)/i,
   'Ливреи': /(Stars and Stripes|Eagle Claw|Fighting Freedom)/i,
   'Отделка': /(Fittings|Presidential|Vivacious)/i,
   'Цвет корпуса': /^(Nautical|Mariner|Merchant|Pristine|Azure|Uniform|Ruby|Mediterranean|Vintage|Continental|Battleship|Command|Classico|Intrepid|Voyager)$/i,
-  'Прочее': /^(Смена флага|Acid Lab Equipment)$/i,
+  'Прочее': /^(Смена флага|Acid Lab Equipment|Operations Terminal|Mammoth Avenger Thruster)$/i,
 };
 const groupFor = (name) => {
   for (const [g, re] of Object.entries(GROUP_OF)) if (re.test(name)) return g;
