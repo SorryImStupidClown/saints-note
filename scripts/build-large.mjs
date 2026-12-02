@@ -1,4 +1,4 @@
-// Build data/large.json: ids of "крупный транспорт" + parsed upgrade tables.
+// Сборка data/large.json: id «крупного транспорта» + разобранные таблицы улучшений.
 import fs from 'node:fs/promises';
 
 const wt = JSON.parse(await fs.readFile('data/wikitext-vehicles.json', 'utf8'));

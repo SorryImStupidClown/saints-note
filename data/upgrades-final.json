@@ -102,7 +102,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Gun Locker",
+     "name": "Оружейный шкаф",
      "price": 320000
     }
    ]
@@ -111,7 +111,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Custom Bike Shop",
+     "name": "Мастерская байков",
      "price": 530000
     }
    ]
@@ -139,7 +139,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Personal Quarters",
+     "name": "Личные апартаменты",
      "price": 265000
     }
    ]
@@ -148,11 +148,11 @@
    "single": false,
    "variants": [
     {
-     "name": "Black",
+     "name": "Чёрный",
      "price": 740000
     },
     {
-     "name": "White",
+     "name": "Белый",
      "price": 845000
     }
    ]
@@ -161,7 +161,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Gun Locker",
+     "name": "Оружейный шкаф",
      "price": 175000
     }
    ]
@@ -285,7 +285,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Orbital Cannon",
+     "name": "Орбитальная пушка",
      "price": 900000
     }
    ]
@@ -294,7 +294,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Security Room",
+     "name": "Комната безопасности",
      "price": 775000
     }
    ]
@@ -358,7 +358,7 @@
      "price": 0
     },
     {
-     "name": "Modern",
+     "name": "Современный",
      "price": 0
     },
     {
@@ -375,7 +375,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Tint",
+     "name": "Тонировка",
      "price": 187500
     }
    ]
@@ -384,7 +384,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Car Lift",
+     "name": "Подъёмник",
      "price": 0
     }
    ]
@@ -393,7 +393,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Staff",
+     "name": "Персонал",
      "price": 0
     }
    ]
@@ -463,7 +463,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Emulator",
+     "name": "Эмулятор",
      "price": 107500
     }
    ]
@@ -472,7 +472,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Personal Quarters",
+     "name": "Личные апартаменты",
      "price": 150000
     }
    ]
@@ -481,7 +481,7 @@
    "single": true,
    "variants": [
     {
-     "name": "High Score Screens",
+     "name": "Экраны с рекордами",
      "price": 295000
     }
    ]
@@ -490,7 +490,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Garage",
+     "name": "Гараж",
      "price": 215000
     }
    ]
@@ -567,19 +567,19 @@
      "price": 100000
     },
     {
-     "name": "Green",
+     "name": "Зелёный",
      "price": 100000
     },
     {
-     "name": "Gray",
+     "name": "Серый",
      "price": 100000
     },
     {
-     "name": "Purple",
+     "name": "Фиолетовый",
      "price": 100000
     },
     {
-     "name": "Red",
+     "name": "Красный",
      "price": 100000
     },
     {
@@ -600,7 +600,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Armory",
+     "name": "Арсенал",
      "price": 720000
     }
    ]
@@ -609,7 +609,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Accommodation",
+     "name": "Жилые помещения",
      "price": 275000
     }
    ]
@@ -618,7 +618,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Vehicle Workshop",
+     "name": "Мастерская для транспорта",
      "price": 800000
     }
    ]
@@ -693,7 +693,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Dry Ice",
+     "name": "Сухой лёд",
      "price": 345000
     }
    ]
@@ -720,7 +720,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Equipment Upgrade",
+     "name": "Улучшение оборудования",
      "price": 1425000
     }
    ]
@@ -729,7 +729,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Staff Upgrade",
+     "name": "Улучшение персонала",
      "price": 475000
     }
    ]
@@ -738,50 +738,50 @@
    "single": true,
    "variants": [
     {
-     "name": "Security Upgrade",
+     "name": "Улучшение охраны",
      "price": 695000
     }
    ]
   }
  },
- "Свалка": {
+ "Утилизационный цех": {
   "Тонировка": {
    "single": false,
    "variants": [
     {
-     "name": "Gray",
+     "name": "Серый",
      "price": 0
     },
     {
-     "name": "Red",
+     "name": "Красный",
      "price": 75000
     },
     {
-     "name": "Blue",
+     "name": "Синий",
      "price": 75000
     },
     {
-     "name": "Orange",
+     "name": "Оранжевый",
      "price": 75000
     },
     {
-     "name": "Yellow",
+     "name": "Жёлтый",
      "price": 75000
     },
     {
-     "name": "Green",
+     "name": "Зелёный",
      "price": 75000
     },
     {
-     "name": "Pink",
+     "name": "Розовый",
      "price": 75000
     },
     {
-     "name": "Teal",
+     "name": "Бирюзовый",
      "price": 75000
     },
     {
-     "name": "Dark Gray",
+     "name": "Тёмно-серый",
      "price": 75000
     }
    ]
@@ -790,7 +790,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Get Trade Rates",
+     "name": "Договорные тарифы",
      "price": 450000
     }
    ]
@@ -799,11 +799,11 @@
    "single": false,
    "variants": [
     {
-     "name": "Tow Truck",
+     "name": "Эвакуатор",
      "price": 1100000
     },
     {
-     "name": "Wall Safe",
+     "name": "Настенный сейф",
      "price": 0
     }
    ]
@@ -812,7 +812,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Staff",
+     "name": "Персонал",
      "price": 0
     }
    ]
@@ -882,7 +882,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Office Furniture",
+     "name": "Офисная мебель",
      "price": 100000
     }
    ]
@@ -891,7 +891,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Modern",
+     "name": "Современный",
      "price": 140000
     }
    ]
@@ -900,7 +900,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Workshop",
+     "name": "Мастерская",
      "price": 1150000
     }
    ]
@@ -1020,15 +1020,15 @@
    "single": false,
    "variants": [
     {
-     "name": "Money Safe",
+     "name": "Сейф для денег",
      "price": 335000
     },
     {
-     "name": "Gun Locker",
+     "name": "Оружейный шкаф",
      "price": 520000
     },
     {
-     "name": "Accommodation",
+     "name": "Жилые помещения",
      "price": 795000
     }
    ]
@@ -1086,12 +1086,29 @@
   }
  },
  "Офис залога": {
+  "Интерьер": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Тюремный винтаж",
+     "price": 0
+    },
+    {
+     "name": "Криминальные узоры",
+     "price": 125000
+    },
+    {
+     "name": "Тиковый суд",
+     "price": 145000
+    }
+   ]
+  },
   "Личные апартаменты": {
    "single": true,
    "variants": [
     {
-     "name": "Personal Quarters",
-     "price": 0
+     "name": "Личные апартаменты",
+     "price": 295000
     }
    ]
   },
@@ -1099,17 +1116,21 @@
    "single": true,
    "variants": [
     {
-     "name": "Gun Locker",
-     "price": 0
+     "name": "Оружейный шкаф",
+     "price": 175000
     }
    ]
   },
   "Агенты": {
-   "single": true,
+   "single": false,
    "variants": [
     {
-     "name": "Дополнительный агент",
-     "price": 0
+     "name": "1 агент",
+     "price": 750000
+    },
+    {
+     "name": "2 агента",
+     "price": 1500000
     }
    ]
   },
@@ -1117,8 +1138,8 @@
    "single": true,
    "variants": [
     {
-     "name": "Armor Plating",
-     "price": 0
+     "name": "Бронирование Burrito",
+     "price": 125000
     }
    ]
   }

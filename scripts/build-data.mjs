@@ -33,6 +33,12 @@ const GROUPS = {
 
 // фото объектов + картинка-заглушка по типу (для своих объектов без адреса)
 const catalogProps = properties.properties.map((p) => ({ ...p, image: `assets/props/${p.id}.webp` }));
+
+// Русские названия типов (data/ru-names.json). Старые сохранения в localStorage
+// могут держать прежний тип («Свалка») — приводим его к новому названию.
+const RU_NAMES = JSON.parse(await fs.readFile('data/ru-names.json', 'utf8').catch(() => '{}'));
+const TYPE_RU = RU_NAMES.types || {};
+const TYPE_RENAMES = Object.entries(TYPE_RU).filter(([old, ru]) => old !== ru);
 const typeImages = {};
 for (const p of [...catalogProps].sort((a, b) => (b.price || 0) - (a.price || 0))) {
   if (!typeImages[p.type]) typeImages[p.type] = p.image;
@@ -139,6 +145,7 @@ const out = [
   `window.GTA_PROPERTIES = ${JSON.stringify(catalogProps)};`,
   `window.GTA_TYPE_IMAGES = ${JSON.stringify(typeImages)};`,
   `window.GTA_UPGRADES = ${JSON.stringify(properties.upgrades)};`,
+  `window.GTA_TYPE_RENAMES = ${JSON.stringify(TYPE_RENAMES)};`,
   `window.GTA_LARGE = ${JSON.stringify(large)};`,
   `window.GTA_DEMO = ${JSON.stringify({ properties: demoProperties, vehicles: demoVehicles })};`,
   `window.GTA_SEED = ${JSON.stringify({ properties: userProperties, vehicles: userVehicles })};`,

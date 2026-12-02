@@ -1,4 +1,4 @@
-// Cache wikitext of every GTA Online property page (category members + known landing pages).
+// Кеширует викитекст всех страниц объектов GTA Online (члены категории + известные сводные страницы).
 import fs from 'node:fs/promises';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';

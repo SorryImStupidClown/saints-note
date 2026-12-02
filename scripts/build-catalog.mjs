@@ -143,7 +143,7 @@ for (const e of entries) {
   catalog.push(entry);
 }
 
-// drop duplicate exact ids/names where a drift-tune variant repeats the base page image
+// убираем повторы id/названий, когда вариант тюнинга повторяет картинку базовой страницы
 await fs.writeFile('data/catalog.json', JSON.stringify(catalog, null, 1));
 
 const withPrice = catalog.filter((c) => c.price).length;

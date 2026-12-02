@@ -1,4 +1,4 @@
-// Download property photos from GTA Wiki (640px thumbs) into _tmp_props.
+// Качает фото объектов с GTA Wiki (превью 640 px) в _tmp_props.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 

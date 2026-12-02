@@ -1,4 +1,4 @@
-// Build data/properties.json: GTA Online property catalog with prices + upgrade presets.
+// Сборка data/properties.json: каталог объектов GTA Online с ценами и наборами улучшений.
 import fs from 'node:fs/promises';
 
 const texts = JSON.parse(await fs.readFile('data/properties-wikitext.json', 'utf8'));
@@ -235,7 +235,7 @@ function add(name, type, price, extra = {}) {
 }
 
 
-/* ---- aggregate pages: one row per purchasable location ---- */
+/* ---- сводные страницы: по строке на каждый покупаемый адрес ---- */
 // страницы, где есть только улучшения (гаражи офиса дополняют набор «Офиса»)
 const UPGRADE_ONLY_PAGES = { 'Office Garages': 'Офис' };
 
@@ -304,7 +304,7 @@ for (const [page, type] of [...Object.entries(TYPE_BY_PAGE), ...Object.entries(U
   }
 }
 
-/* ---- infobox fallback: houses, garages, single-location businesses ---- */
+/* ---- запасной разбор по инфобоксу: дома, гаражи, одиночные бизнесы ---- */
 for (const [page, text] of Object.entries(texts)) {
   if (TYPE_BY_PAGE[page] && perPageCount[page]) continue;
   const m = text.match(/\{\{Infobox (?:location|safehouse)/i);
@@ -336,13 +336,16 @@ for (const [page, text] of Object.entries(texts)) {
   report.push(`${page} (infobox) → ${type}`);
 }
 
-/* ---- defaults for capacities by type ---- */
+/* ---- вместимость по умолчанию для каждого типа ---- */
 const CAP = { 'Апартаменты': 10, 'Дом': 10, 'Гараж': 10, 'Офис': 0, 'Гараж офиса': 20, 'Бункер': 0, 'Фасилити': 0, 'Ночной клуб': 0, 'Аркада': 10, 'Агентство': 20, 'Автомастерская': 10, 'Байк-клуб': 10, 'Свалка': 10, 'Ангар': 20, 'Склад': 0, 'Склад транспорта': 0, 'Офис залога': 0, 'Магазин': 0, 'Мойка': 0, 'Вертодром': 0, 'Лаборатория': 0 };
 for (const p of properties) if (!p.capacity && CAP[p.type]) p.capacity = CAP[p.type];
 
 properties.sort((a, b) => a.type.localeCompare(b.type, 'ru') || a.name.localeCompare(b.name, 'ru'));
 await fs.writeFile('data/properties.json', JSON.stringify({ properties, upgrades }, null, 1));
 await fs.writeFile('data/property-images.json', JSON.stringify(images, null, 1));
+
+// русские названия объектов и типов (data/ru-names.json) — сразу после пересборки
+await import('./translate-properties.mjs');
 
 const withImg = properties.filter((p) => images[p.id]).length;
 console.log('images', withImg, '/', properties.length);

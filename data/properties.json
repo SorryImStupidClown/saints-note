@@ -1,1394 +1,1423 @@
 {
  "properties": [
   {
-   "id": "auto-body-shop-rancho",
-   "name": "Auto Body Shop - Rancho",
+   "id": "mission-row",
+   "name": "Мишн-Роу",
    "type": "Автомастерская",
    "location": "",
-   "price": 1750000,
+   "price": 1670000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Auto Shops"
-  },
-  {
-   "id": "auto-garage-burton",
-   "name": "Auto Garage - Burton",
-   "type": "Автомастерская",
-   "location": "",
-   "price": 1830000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Auto Shops"
-  },
-  {
-   "id": "auto-shop-la-mesa",
-   "name": "Auto Shop - La Mesa",
-   "type": "Автомастерская",
-   "location": "",
-   "price": 1920000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Auto Shops"
+   "page": "Auto Shops",
+   "nameEn": "Mission Row"
   },
   {
    "id": "flints-autos-strawberry",
-   "name": "Flints Autos - Strawberry",
+   "name": "Flints Autos — Строберри",
    "type": "Автомастерская",
    "location": "",
    "price": 1705000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Auto Shops"
+   "page": "Auto Shops",
+   "nameEn": "Flints Autos - Strawberry"
   },
   {
-   "id": "mission-row",
-   "name": "Mission Row",
+   "id": "auto-body-shop-rancho",
+   "name": "Кузовная мастерская — Ранчо",
    "type": "Автомастерская",
    "location": "",
-   "price": 1670000,
+   "price": 1750000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Auto Shops"
+   "page": "Auto Shops",
+   "nameEn": "Auto Body Shop - Rancho"
   },
   {
-   "id": "hawick",
-   "name": "Hawick",
-   "type": "Агентство",
+   "id": "auto-garage-burton",
+   "name": "Автогараж — Бёртон",
+   "type": "Автомастерская",
    "location": "",
-   "price": 2830000,
+   "price": 1830000,
    "priceMax": 0,
-   "capacity": 20,
-   "page": "Agencies"
+   "capacity": 10,
+   "page": "Auto Shops",
+   "nameEn": "Auto Garage - Burton"
+  },
+  {
+   "id": "auto-shop-la-mesa",
+   "name": "Автомастерская — Ла-Меса",
+   "type": "Автомастерская",
+   "location": "",
+   "price": 1920000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Auto Shops",
+   "nameEn": "Auto Shop - La Mesa"
   },
   {
    "id": "little-seoul",
-   "name": "Little Seoul",
+   "name": "Маленький Сеул",
    "type": "Агентство",
    "location": "",
    "price": 2010000,
    "priceMax": 0,
    "capacity": 20,
-   "page": "Agencies"
-  },
-  {
-   "id": "rockford-hills",
-   "name": "Rockford Hills",
-   "type": "Агентство",
-   "location": "",
-   "price": 2415000,
-   "priceMax": 0,
-   "capacity": 20,
-   "page": "Agencies"
+   "page": "Agencies",
+   "nameEn": "Little Seoul"
   },
   {
    "id": "vespucci-canals",
-   "name": "Vespucci Canals",
+   "name": "Каналы Веспуччи",
    "type": "Агентство",
    "location": "",
    "price": 2145000,
    "priceMax": 0,
    "capacity": 20,
-   "page": "Agencies"
+   "page": "Agencies",
+   "nameEn": "Vespucci Canals"
   },
   {
-   "id": "fort-zancudo-hangar-3497",
-   "name": "Fort Zancudo Hangar 3497",
-   "type": "Ангар",
+   "id": "rockford-hills",
+   "name": "Рокфорд-Хиллз",
+   "type": "Агентство",
    "location": "",
-   "price": 2085000,
+   "price": 2415000,
    "priceMax": 0,
    "capacity": 20,
-   "page": "Hangars"
+   "page": "Agencies",
+   "nameEn": "Rockford Hills"
   },
   {
-   "id": "fort-zancudo-hangar-3499",
-   "name": "Fort Zancudo Hangar 3499",
-   "type": "Ангар",
+   "id": "hawick",
+   "name": "Хавик",
+   "type": "Агентство",
    "location": "",
-   "price": 2650000,
+   "price": 2830000,
    "priceMax": 0,
    "capacity": 20,
-   "page": "Hangars"
-  },
-  {
-   "id": "fort-zancudo-hangar-a2",
-   "name": "Fort Zancudo Hangar A2",
-   "type": "Ангар",
-   "location": "",
-   "price": 3250000,
-   "priceMax": 0,
-   "capacity": 20,
-   "page": "Hangars"
-  },
-  {
-   "id": "lsia-hangar-1",
-   "name": "LSIA Hangar 1",
-   "type": "Ангар",
-   "location": "",
-   "price": 1525000,
-   "priceMax": 0,
-   "capacity": 20,
-   "page": "Hangars"
-  },
-  {
-   "id": "lsia-hangar-a17",
-   "name": "LSIA Hangar A17",
-   "type": "Ангар",
-   "location": "",
-   "price": 1200000,
-   "priceMax": 0,
-   "capacity": 20,
-   "page": "Hangars"
-  },
-  {
-   "id": "mckenzie-field-hangar",
-   "name": "McKenzie Field Hangar",
-   "type": "Ангар",
-   "location": "",
-   "price": 1475000,
-   "priceMax": 0,
-   "capacity": 20,
-   "page": "McKenzie Field Hangar (GTA Online)"
-  },
-  {
-   "id": "0069-cougar-avenue-apt-19",
-   "name": "0069 Cougar Avenue, Apt 19",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 112000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
+   "page": "Agencies",
+   "nameEn": "Hawick"
   },
   {
    "id": "0112-south-rockford-drive-apt-13",
-   "name": "0112 South Rockford Drive, Apt 13",
+   "name": "Саут-Рокфорд-драйв, 0112, ап. 13",
    "type": "Апартаменты",
    "location": "",
    "price": 80000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "0115-bay-city-avenue-apt-45",
-   "name": "0115 Bay City Avenue, Apt 45",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 150000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "0184-milton-road-apt-13",
-   "name": "0184 Milton Road, Apt 13",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 146000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "0232-paleto-boulevard",
-   "name": "0232 Paleto Boulevard",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 121000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "0325-south-rockford-drive",
-   "name": "0325 South Rockford Drive",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 137000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "0504-south-mo-milton-drive",
-   "name": "0504 South Mo Milton Drive",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 141000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "0604-las-lagunas-boulevard-apt-4",
-   "name": "0604 Las Lagunas Boulevard, Apt 4",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 126000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "0605-spanish-avenue-apt-1",
-   "name": "0605 Spanish Avenue, Apt 1",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 128000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "1115-boulevard-del-perro-apt-18",
-   "name": "1115 Boulevard Del Perro, Apt 18",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 93000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "1162-power-street-apt-3",
-   "name": "1162 Power Street, Apt 3",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 130000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "12-sustancia-road",
-   "name": "12 Sustancia Road",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 143000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "1237-prosperity-street-apt-21",
-   "name": "1237 Prosperity Street, Apt 21",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 105000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "140-zancudo-avenue",
-   "name": "140 Zancudo Avenue",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 120000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "1561-san-vitas-street-apt-2",
-   "name": "1561 San Vitas Street, Apt 2",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 99000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "1893-grapeseed-avenue",
-   "name": "1893 Grapeseed Avenue",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 118000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "2044-north-conker-avenue",
-   "name": "2044 North Conker Avenue",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 762000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "2045-north-conker-avenue",
-   "name": "2045 North Conker Avenue",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 727000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "0112 South Rockford Drive, Apt 13"
   },
   {
    "id": "2057-vespucci-boulevard-apt-1",
-   "name": "2057 Vespucci Boulevard, Apt 1",
+   "name": "Бульвар Веспуччи, 2057, ап. 1",
    "type": "Апартаменты",
    "location": "",
    "price": 87000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "2057 Vespucci Boulevard, Apt 1"
   },
   {
-   "id": "2113-mad-wayne-thunder-drive",
-   "name": "2113 Mad Wayne Thunder Drive",
+   "id": "1115-boulevard-del-perro-apt-18",
+   "name": "Бульвар Дель-Перро, 1115, ап. 18",
    "type": "Апартаменты",
    "location": "",
-   "price": 449000,
+   "price": 93000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "1115 Boulevard Del Perro, Apt 18"
   },
   {
-   "id": "2117-milton-road",
-   "name": "2117 Milton Road",
+   "id": "1561-san-vitas-street-apt-2",
+   "name": "Сан-Витус-стрит, 1561, ап. 2",
    "type": "Апартаменты",
    "location": "",
-   "price": 608000,
+   "price": 99000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "1561 San Vitas Street, Apt 2"
+  },
+  {
+   "id": "1237-prosperity-street-apt-21",
+   "name": "Просперити-стрит, 1237, ап. 21",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 105000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "1237 Prosperity Street, Apt 21"
+  },
+  {
+   "id": "0069-cougar-avenue-apt-19",
+   "name": "Кугуар-авеню, 0069, ап. 19",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 112000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "0069 Cougar Avenue, Apt 19"
   },
   {
    "id": "2143-las-lagunas-boulevard-apt-9",
-   "name": "2143 Las Lagunas Boulevard, Apt 9",
+   "name": "Бульвар Лас-Лагунас, 2143, ап. 9",
    "type": "Апартаменты",
    "location": "",
    "price": 115000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "2143 Las Lagunas Boulevard, Apt 9"
   },
   {
-   "id": "2862-hillcrest-avenue",
-   "name": "2862 Hillcrest Avenue",
+   "id": "1893-grapeseed-avenue",
+   "name": "Грейпсид-авеню, 1893",
    "type": "Апартаменты",
    "location": "",
-   "price": 705000,
+   "price": 118000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "1893 Grapeseed Avenue"
   },
   {
-   "id": "2866-hillcrest-avenue",
-   "name": "2866 Hillcrest Avenue",
+   "id": "140-zancudo-avenue",
+   "name": "Занкудо-авеню, 140",
    "type": "Апартаменты",
    "location": "",
-   "price": 525000,
+   "price": 120000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "140 Zancudo Avenue"
   },
   {
-   "id": "2868-hillcrest-avenue",
-   "name": "2868 Hillcrest Avenue",
+   "id": "0232-paleto-boulevard",
+   "name": "Бульвар Палето, 0232",
    "type": "Апартаменты",
    "location": "",
-   "price": 672000,
+   "price": 121000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "2874-hillcrest-avenue",
-   "name": "2874 Hillcrest Avenue",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 571000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "3-alta-street-tower-apt-10",
-   "name": "3 Alta Street Tower, Apt 10",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 217000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "3-alta-street-tower-apt-57",
-   "name": "3 Alta Street Tower, Apt 57",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 223000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "3655-wild-oats-drive",
-   "name": "3655 Wild Oats Drive",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 800000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "3677-whispymound-drive",
-   "name": "3677 Whispymound Drive",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 478000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "4-hangman-avenue",
-   "name": "4 Hangman Avenue",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 175000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "4 Hangman Avenue"
-  },
-  {
-   "id": "4-integrity-way-apt-28",
-   "name": "4 Integrity Way, Apt. 28",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 476000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "4-integrity-way-apt-30",
-   "name": "4 Integrity Way, Apt. 30",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 235000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "4-integrity-way-apt-35",
-   "name": "4 Integrity Way, Apt. 35",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 247000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "4401-procopio-drive",
-   "name": "4401 Procopio Drive",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 165000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "4584-procopio-drive",
-   "name": "4584 Procopio Drive",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 155000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "del-perro-heights-apt-20",
-   "name": "Del Perro Heights, Apt 20",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 205000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "del-perro-heights-apt-7",
-   "name": "Del Perro Heights, Apt 7",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 200000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "del-perro-heights-apt-4",
-   "name": "Del Perro Heights, Apt. 4",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 468000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "dream-tower-apt-15",
-   "name": "Dream Tower, Apt 15",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 134000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-apt-31",
-   "name": "Eclipse Towers, Apt 31",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 400000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-apt-40",
-   "name": "Eclipse Towers, Apt 40",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 391000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-apt-5",
-   "name": "Eclipse Towers, Apt 5",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 382000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-apt-9",
-   "name": "Eclipse Towers, Apt 9",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 373000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-apt-3",
-   "name": "Eclipse Towers, Apt. 3",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 500000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-penthouse-suite-1",
-   "name": "Eclipse Towers, Penthouse Suite 1",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 985000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-penthouse-suite-2",
-   "name": "Eclipse Towers, Penthouse Suite 2",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 905000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "eclipse-towers-penthouse-suite-3",
-   "name": "Eclipse Towers, Penthouse Suite 3",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 1100000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "richards-majestic-apt-4",
-   "name": "Richards Majestic Apt. 4",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 241000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "richards-majestic-apt-51",
-   "name": "Richards Majestic, Apt 51",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 253000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "richards-majestic-apt-2",
-   "name": "Richards Majestic, Apt. 2",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 484000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "0232 Paleto Boulevard"
   },
   {
    "id": "the-royale-apt-19",
-   "name": "The Royale, Apt 19",
+   "name": "The Royale, ап. 19",
    "type": "Апартаменты",
    "location": "",
    "price": 125000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "The Royale, Apt 19"
   },
   {
-   "id": "tinsel-towers-apt-29",
-   "name": "Tinsel Towers, Apt 29",
+   "id": "0604-las-lagunas-boulevard-apt-4",
+   "name": "Бульвар Лас-Лагунас, 0604, ап. 4",
    "type": "Апартаменты",
    "location": "",
-   "price": 286000,
+   "price": 126000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "0604 Las Lagunas Boulevard, Apt 4"
+  },
+  {
+   "id": "0605-spanish-avenue-apt-1",
+   "name": "Спэниш-авеню, 0605, ап. 1",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 128000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "0605 Spanish Avenue, Apt 1"
+  },
+  {
+   "id": "1162-power-street-apt-3",
+   "name": "Пауэр-стрит, 1162, ап. 3",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 130000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "1162 Power Street, Apt 3"
+  },
+  {
+   "id": "dream-tower-apt-15",
+   "name": "Dream Tower, ап. 15",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 134000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Dream Tower, Apt 15"
+  },
+  {
+   "id": "0325-south-rockford-drive",
+   "name": "Саут-Рокфорд-драйв, 0325",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 137000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "0325 South Rockford Drive"
+  },
+  {
+   "id": "0504-south-mo-milton-drive",
+   "name": "Саут-Мо-Милтон-драйв, 0504",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 141000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "0504 South Mo Milton Drive"
+  },
+  {
+   "id": "12-sustancia-road",
+   "name": "Сустансия-роуд, 12",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 143000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "12 Sustancia Road"
+  },
+  {
+   "id": "0184-milton-road-apt-13",
+   "name": "Милтон-роуд, 0184, ап. 13",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 146000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "0184 Milton Road, Apt 13"
+  },
+  {
+   "id": "0115-bay-city-avenue-apt-45",
+   "name": "Бэй-Сити-авеню, 0115, ап. 45",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 150000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "0115 Bay City Avenue, Apt 45"
+  },
+  {
+   "id": "4584-procopio-drive",
+   "name": "Прокопио-драйв, 4584",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 155000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "4584 Procopio Drive"
+  },
+  {
+   "id": "4401-procopio-drive",
+   "name": "Прокопио-драйв, 4401",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 165000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "4401 Procopio Drive"
+  },
+  {
+   "id": "4-hangman-avenue",
+   "name": "Хэнгмен-авеню, 4",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 175000,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "4 Hangman Avenue",
+   "nameEn": "4 Hangman Avenue"
+  },
+  {
+   "id": "del-perro-heights-apt-7",
+   "name": "Del Perro Heights, ап. 7",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 200000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Del Perro Heights, Apt 7"
+  },
+  {
+   "id": "del-perro-heights-apt-20",
+   "name": "Del Perro Heights, ап. 20",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 205000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Del Perro Heights, Apt 20"
+  },
+  {
+   "id": "3-alta-street-tower-apt-10",
+   "name": "Башня на Альта-стрит, 3, ап. 10",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 217000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "3 Alta Street Tower, Apt 10"
+  },
+  {
+   "id": "3-alta-street-tower-apt-57",
+   "name": "Башня на Альта-стрит, 3, ап. 57",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 223000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "3 Alta Street Tower, Apt 57"
+  },
+  {
+   "id": "4-integrity-way-apt-30",
+   "name": "Интегрити-Вей, 4, ап. 30",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 235000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "4 Integrity Way, Apt. 30"
+  },
+  {
+   "id": "richards-majestic-apt-4",
+   "name": "Richards Majestic, ап. 4",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 241000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Richards Majestic Apt. 4"
+  },
+  {
+   "id": "4-integrity-way-apt-35",
+   "name": "Интегрити-Вей, 4, ап. 35",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 247000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "4 Integrity Way, Apt. 35"
+  },
+  {
+   "id": "richards-majestic-apt-51",
+   "name": "Richards Majestic, ап. 51",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 253000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Richards Majestic, Apt 51"
   },
   {
    "id": "tinsel-towers-apt-45",
-   "name": "Tinsel Towers, Apt 45",
+   "name": "Tinsel Towers, ап. 45",
    "type": "Апартаменты",
    "location": "",
    "price": 270000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "Tinsel Towers, Apt 45"
   },
   {
-   "id": "tinsel-towers-apt-42",
-   "name": "Tinsel Towers, Apt. 42",
+   "id": "tinsel-towers-apt-29",
+   "name": "Tinsel Towers, ап. 29",
    "type": "Апартаменты",
    "location": "",
-   "price": 492000,
+   "price": 286000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
-  },
-  {
-   "id": "weazel-plaza-apt-101",
-   "name": "Weazel Plaza, Apt 101",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 335000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "Tinsel Towers, Apt 29"
   },
   {
    "id": "weazel-plaza-apt-26",
-   "name": "Weazel Plaza, Apt 26",
+   "name": "Weazel Plaza, ап. 26",
    "type": "Апартаменты",
    "location": "",
    "price": 304000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "Weazel Plaza, Apt 26"
   },
   {
    "id": "weazel-plaza-apt-70",
-   "name": "Weazel Plaza, Apt 70",
+   "name": "Weazel Plaza, ап. 70",
    "type": "Апартаменты",
    "location": "",
    "price": 319000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Apartments"
+   "page": "Apartments",
+   "nameEn": "Weazel Plaza, Apt 70"
+  },
+  {
+   "id": "weazel-plaza-apt-101",
+   "name": "Weazel Plaza, ап. 101",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 335000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Weazel Plaza, Apt 101"
+  },
+  {
+   "id": "eclipse-towers-apt-9",
+   "name": "Eclipse Towers, ап. 9",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 373000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Apt 9"
+  },
+  {
+   "id": "eclipse-towers-apt-5",
+   "name": "Eclipse Towers, ап. 5",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 382000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Apt 5"
+  },
+  {
+   "id": "eclipse-towers-apt-40",
+   "name": "Eclipse Towers, ап. 40",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 391000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Apt 40"
+  },
+  {
+   "id": "eclipse-towers-apt-31",
+   "name": "Eclipse Towers, ап. 31",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 400000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Apt 31"
+  },
+  {
+   "id": "2113-mad-wayne-thunder-drive",
+   "name": "Мэд-Уэйн-Тандер-драйв, 2113",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 449000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2113 Mad Wayne Thunder Drive"
+  },
+  {
+   "id": "del-perro-heights-apt-4",
+   "name": "Del Perro Heights, ап. 4",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 468000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Del Perro Heights, Apt. 4"
+  },
+  {
+   "id": "4-integrity-way-apt-28",
+   "name": "Интегрити-Вей, 4, ап. 28",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 476000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "4 Integrity Way, Apt. 28"
+  },
+  {
+   "id": "3677-whispymound-drive",
+   "name": "Уиспимаунд-драйв, 3677",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 478000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "3677 Whispymound Drive"
+  },
+  {
+   "id": "richards-majestic-apt-2",
+   "name": "Richards Majestic, ап. 2",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 484000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Richards Majestic, Apt. 2"
+  },
+  {
+   "id": "tinsel-towers-apt-42",
+   "name": "Tinsel Towers, ап. 42",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 492000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Tinsel Towers, Apt. 42"
+  },
+  {
+   "id": "eclipse-towers-apt-3",
+   "name": "Eclipse Towers, ап. 3",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 500000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Apt. 3"
+  },
+  {
+   "id": "2866-hillcrest-avenue",
+   "name": "Хилкрест-авеню, 2866",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 525000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2866 Hillcrest Avenue"
+  },
+  {
+   "id": "2874-hillcrest-avenue",
+   "name": "Хилкрест-авеню, 2874",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 571000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2874 Hillcrest Avenue"
+  },
+  {
+   "id": "2117-milton-road",
+   "name": "Милтон-роуд, 2117",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 608000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2117 Milton Road"
+  },
+  {
+   "id": "2868-hillcrest-avenue",
+   "name": "Хилкрест-авеню, 2868",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 672000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2868 Hillcrest Avenue"
+  },
+  {
+   "id": "2862-hillcrest-avenue",
+   "name": "Хилкрест-авеню, 2862",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 705000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2862 Hillcrest Avenue"
+  },
+  {
+   "id": "2045-north-conker-avenue",
+   "name": "Норт-Конкер-авеню, 2045",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 727000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2045 North Conker Avenue"
+  },
+  {
+   "id": "2044-north-conker-avenue",
+   "name": "Норт-Конкер-авеню, 2044",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 762000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "2044 North Conker Avenue"
+  },
+  {
+   "id": "3655-wild-oats-drive",
+   "name": "Уайлд-Оутс-драйв, 3655",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 800000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "3655 Wild Oats Drive"
+  },
+  {
+   "id": "eclipse-towers-penthouse-suite-2",
+   "name": "Eclipse Towers, пентхаус 2",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 905000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Penthouse Suite 2"
+  },
+  {
+   "id": "eclipse-towers-penthouse-suite-1",
+   "name": "Eclipse Towers, пентхаус 1",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 985000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Penthouse Suite 1"
+  },
+  {
+   "id": "eclipse-towers-penthouse-suite-3",
+   "name": "Eclipse Towers, пентхаус 3",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 1100000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments",
+   "nameEn": "Eclipse Towers, Penthouse Suite 3"
   },
   {
    "id": "arena-workshop",
-   "name": "Arena Workshop",
+   "name": "Мастерская на арене",
    "type": "Арена",
    "location": "",
    "price": 995000,
    "priceMax": 4365000,
    "capacity": 10,
-   "page": "Arena Workshop"
-  },
-  {
-   "id": "eight-bit-vinewood",
-   "name": "Eight-Bit - Vinewood",
-   "type": "Аркада",
-   "location": "",
-   "price": 2530000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Arcades"
-  },
-  {
-   "id": "insert-coin-rockford-hills",
-   "name": "Insert Coin - Rockford Hills",
-   "type": "Аркада",
-   "location": "",
-   "price": 2345000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Arcades"
+   "page": "Arena Workshop",
+   "nameEn": "Arena Workshop"
   },
   {
    "id": "pixel-pete-s-paleto-bay",
-   "name": "Pixel Pete's - Paleto Bay",
+   "name": "Pixel Pete's — Палето-Бэй",
    "type": "Аркада",
    "location": "",
    "price": 1235000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Arcades"
-  },
-  {
-   "id": "videogeddon-la-mesa",
-   "name": "Videogeddon La Mesa",
-   "type": "Аркада",
-   "location": "",
-   "price": 1875000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Arcades"
-  },
-  {
-   "id": "warehouse-davis",
-   "name": "Warehouse - Davis",
-   "type": "Аркада",
-   "location": "",
-   "price": 2135000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Arcades"
+   "page": "Arcades",
+   "nameEn": "Pixel Pete's - Paleto Bay"
   },
   {
    "id": "wonderama-grapeseed",
-   "name": "Wonderama - Grapeseed",
+   "name": "Wonderama — Грейпсид",
    "type": "Аркада",
    "location": "",
    "price": 1565000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Arcades"
+   "page": "Arcades",
+   "nameEn": "Wonderama - Grapeseed"
   },
   {
-   "id": "del-perro-beach-clubhouse-layout-1",
-   "name": "Del Perro Beach Clubhouse (Layout 1)",
-   "type": "Байк-клуб",
+   "id": "videogeddon-la-mesa",
+   "name": "Videogeddon — Ла-Меса",
+   "type": "Аркада",
    "location": "",
-   "price": 365000,
+   "price": 1875000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Clubhouses"
+   "page": "Arcades",
+   "nameEn": "Videogeddon La Mesa"
   },
   {
-   "id": "downtown-vinewood-clubhouse-layout-2",
-   "name": "Downtown Vinewood Clubhouse (Layout 2)",
-   "type": "Байк-клуб",
+   "id": "warehouse-davis",
+   "name": "Склад — Дэвис",
+   "type": "Аркада",
    "location": "",
-   "price": 472000,
+   "price": 2135000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Clubhouses"
+   "page": "Arcades",
+   "nameEn": "Warehouse - Davis"
   },
   {
-   "id": "grapeseed-clubhouse-layout-2",
-   "name": "Grapeseed Clubhouse (Layout 2)",
-   "type": "Байк-клуб",
+   "id": "insert-coin-rockford-hills",
+   "name": "Insert Coin — Рокфорд-Хиллз",
+   "type": "Аркада",
    "location": "",
-   "price": 225000,
+   "price": 2345000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Clubhouses"
+   "page": "Arcades",
+   "nameEn": "Insert Coin - Rockford Hills"
+  },
+  {
+   "id": "eight-bit-vinewood",
+   "name": "Eight-Bit — Вайнвуд",
+   "type": "Аркада",
+   "location": "",
+   "price": 2530000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Arcades",
+   "nameEn": "Eight-Bit - Vinewood"
   },
   {
    "id": "great-chaparral-clubhouse-layout-1",
-   "name": "Great Chaparral Clubhouse (Layout 1)",
+   "name": "Клабхаус Грейт-Чапаррала (планировка 1)",
    "type": "Байк-клуб",
    "location": "",
    "price": 200000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Clubhouses"
-  },
-  {
-   "id": "hawick-clubhouse-layout-2",
-   "name": "Hawick Clubhouse (Layout 2)",
-   "type": "Байк-клуб",
-   "location": "",
-   "price": 495000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Clubhouses"
-  },
-  {
-   "id": "la-mesa-clubhouse-layout-2",
-   "name": "La Mesa Clubhouse (Layout 2)",
-   "type": "Байк-клуб",
-   "location": "",
-   "price": 449000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Clubhouses"
-  },
-  {
-   "id": "paleto-bay-clubhouse-layout-1",
-   "name": "Paleto Bay Clubhouse (Layout 1)",
-   "type": "Байк-клуб",
-   "location": "",
-   "price": 242000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Clubhouses"
-  },
-  {
-   "id": "paleto-bay-clubhouse-layout-2",
-   "name": "Paleto Bay Clubhouse (Layout 2)",
-   "type": "Байк-клуб",
-   "location": "",
-   "price": 250000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Clubhouses"
-  },
-  {
-   "id": "pillbox-hill-clubhouse-layout-1",
-   "name": "Pillbox Hill Clubhouse (Layout 1)",
-   "type": "Байк-клуб",
-   "location": "",
-   "price": 455000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Clubhouses"
-  },
-  {
-   "id": "rancho-clubhouse-layout-1",
-   "name": "Rancho Clubhouse (Layout 1)",
-   "type": "Байк-клуб",
-   "location": "",
-   "price": 420000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Clubhouses"
+   "page": "Clubhouses",
+   "nameEn": "Great Chaparral Clubhouse (Layout 1)"
   },
   {
    "id": "sandy-shores-clubhouse-layout-1",
-   "name": "Sandy Shores Clubhouse (Layout 1)",
+   "name": "Клабхаус Сэнди-Шорса (планировка 1)",
    "type": "Байк-клуб",
    "location": "",
    "price": 210000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Clubhouses"
+   "page": "Clubhouses",
+   "nameEn": "Sandy Shores Clubhouse (Layout 1)"
+  },
+  {
+   "id": "grapeseed-clubhouse-layout-2",
+   "name": "Клабхаус Грейпсида (планировка 2)",
+   "type": "Байк-клуб",
+   "location": "",
+   "price": 225000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Grapeseed Clubhouse (Layout 2)"
+  },
+  {
+   "id": "paleto-bay-clubhouse-layout-1",
+   "name": "Клабхаус Палето-Бэй (планировка 1)",
+   "type": "Байк-клуб",
+   "location": "",
+   "price": 242000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Paleto Bay Clubhouse (Layout 1)"
+  },
+  {
+   "id": "paleto-bay-clubhouse-layout-2",
+   "name": "Клабхаус Палето-Бэй (планировка 2)",
+   "type": "Байк-клуб",
+   "location": "",
+   "price": 250000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Paleto Bay Clubhouse (Layout 2)"
+  },
+  {
+   "id": "del-perro-beach-clubhouse-layout-1",
+   "name": "Клабхаус Дель-Перро-Бич (планировка 1)",
+   "type": "Байк-клуб",
+   "location": "",
+   "price": 365000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Del Perro Beach Clubhouse (Layout 1)"
   },
   {
    "id": "vespucci-beach-clubhouse-layout-2",
-   "name": "Vespucci Beach Clubhouse (Layout 2)",
+   "name": "Клабхаус Веспуччи-Бич (планировка 2)",
    "type": "Байк-клуб",
    "location": "",
    "price": 395000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Clubhouses"
+   "page": "Clubhouses",
+   "nameEn": "Vespucci Beach Clubhouse (Layout 2)"
   },
   {
-   "id": "chumash-bunker",
-   "name": "Chumash Bunker",
-   "type": "Бункер",
+   "id": "rancho-clubhouse-layout-1",
+   "name": "Клабхаус Ранчо (планировка 1)",
+   "type": "Байк-клуб",
    "location": "",
-   "price": 1650000,
+   "price": 420000,
    "priceMax": 0,
-   "capacity": 0,
-   "page": "Bunkers"
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Rancho Clubhouse (Layout 1)"
   },
   {
-   "id": "farmhouse-bunker",
-   "name": "Farmhouse Bunker",
-   "type": "Бункер",
+   "id": "la-mesa-clubhouse-layout-2",
+   "name": "Клабхаус Ла-Месы (планировка 2)",
+   "type": "Байк-клуб",
    "location": "",
-   "price": 2375000,
+   "price": 449000,
    "priceMax": 0,
-   "capacity": 0,
-   "page": "Bunkers"
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "La Mesa Clubhouse (Layout 2)"
   },
   {
-   "id": "grand-senora-desert-bunker",
-   "name": "Grand Senora Desert Bunker",
-   "type": "Бункер",
+   "id": "pillbox-hill-clubhouse-layout-1",
+   "name": "Клабхаус Пиллбокс-Хилла (планировка 1)",
+   "type": "Байк-клуб",
    "location": "",
-   "price": 2120000,
+   "price": 455000,
    "priceMax": 0,
-   "capacity": 0,
-   "page": "Bunkers"
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Pillbox Hill Clubhouse (Layout 1)"
   },
   {
-   "id": "grand-senora-oilfields-bunker",
-   "name": "Grand Senora Oilfields Bunker",
-   "type": "Бункер",
+   "id": "downtown-vinewood-clubhouse-layout-2",
+   "name": "Клабхаус Центра Вайнвуда (планировка 2)",
+   "type": "Байк-клуб",
    "location": "",
-   "price": 2035000,
+   "price": 472000,
    "priceMax": 0,
-   "capacity": 0,
-   "page": "Bunkers"
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Downtown Vinewood Clubhouse (Layout 2)"
   },
   {
-   "id": "grapeseed-bunker",
-   "name": "Grapeseed Bunker",
-   "type": "Бункер",
+   "id": "hawick-clubhouse-layout-2",
+   "name": "Клабхаус Хавика (планировка 2)",
+   "type": "Байк-клуб",
    "location": "",
-   "price": 1750000,
+   "price": 495000,
    "priceMax": 0,
-   "capacity": 0,
-   "page": "Bunkers"
-  },
-  {
-   "id": "lago-zancudo-bunker",
-   "name": "Lago Zancudo Bunker",
-   "type": "Бункер",
-   "location": "",
-   "price": 1550000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Bunkers"
+   "capacity": 10,
+   "page": "Clubhouses",
+   "nameEn": "Hawick Clubhouse (Layout 2)"
   },
   {
    "id": "paleto-forest-bunker",
-   "name": "Paleto Forest Bunker",
+   "name": "Бункер Леса Палето",
    "type": "Бункер",
    "location": "",
    "price": 1165000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bunkers"
+   "page": "Bunkers",
+   "nameEn": "Paleto Forest Bunker"
   },
   {
    "id": "raton-canyon-bunker",
-   "name": "Raton Canyon Bunker",
+   "name": "Бункер Каньона Ратон",
    "type": "Бункер",
    "location": "",
    "price": 1450000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bunkers"
+   "page": "Bunkers",
+   "nameEn": "Raton Canyon Bunker"
+  },
+  {
+   "id": "lago-zancudo-bunker",
+   "name": "Бункер Лаго-Занкудо",
+   "type": "Бункер",
+   "location": "",
+   "price": 1550000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Bunkers",
+   "nameEn": "Lago Zancudo Bunker"
+  },
+  {
+   "id": "chumash-bunker",
+   "name": "Бункер Чумаш",
+   "type": "Бункер",
+   "location": "",
+   "price": 1650000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Bunkers",
+   "nameEn": "Chumash Bunker"
+  },
+  {
+   "id": "grapeseed-bunker",
+   "name": "Бункер Грейпсида",
+   "type": "Бункер",
+   "location": "",
+   "price": 1750000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Bunkers",
+   "nameEn": "Grapeseed Bunker"
   },
   {
    "id": "route-68-bunker",
-   "name": "Route 68 Bunker",
+   "name": "Бункер Шоссе 68",
    "type": "Бункер",
    "location": "",
    "price": 1950000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bunkers"
+   "page": "Bunkers",
+   "nameEn": "Route 68 Bunker"
+  },
+  {
+   "id": "grand-senora-oilfields-bunker",
+   "name": "Бункер нефтепромыслов Гранд-Сеноры",
+   "type": "Бункер",
+   "location": "",
+   "price": 2035000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Bunkers",
+   "nameEn": "Grand Senora Oilfields Bunker"
+  },
+  {
+   "id": "grand-senora-desert-bunker",
+   "name": "Бункер Пустыни Гранд-Сенора",
+   "type": "Бункер",
+   "location": "",
+   "price": 2120000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Bunkers",
+   "nameEn": "Grand Senora Desert Bunker"
   },
   {
    "id": "smoke-tree-road-bunker",
-   "name": "Smoke Tree Road Bunker",
+   "name": "Бункер Смоук-Три-роуд",
    "type": "Бункер",
    "location": "",
    "price": 2205000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bunkers"
+   "page": "Bunkers",
+   "nameEn": "Smoke Tree Road Bunker"
   },
   {
    "id": "thomson-scrapyard-bunker",
-   "name": "Thomson Scrapyard Bunker",
+   "name": "Бункер «Свалка Томсона»",
    "type": "Бункер",
    "location": "",
    "price": 2290000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bunkers"
+   "page": "Bunkers",
+   "nameEn": "Thomson Scrapyard Bunker"
   },
   {
-   "id": "0432-davis-avenue",
-   "name": "0432 Davis Avenue",
-   "type": "Гараж",
+   "id": "farmhouse-bunker",
+   "name": "Бункер «Фермерский дом»",
+   "type": "Бункер",
    "location": "",
-   "price": 72500,
+   "price": 2375000,
    "priceMax": 0,
-   "capacity": 6,
-   "page": "0432 Davis Avenue"
-  },
-  {
-   "id": "0552-roy-lowenstein-boulevard",
-   "name": "0552 Roy Lowenstein Boulevard",
-   "type": "Гараж",
-   "location": "",
-   "price": 80000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "0552 Roy Lowenstein Boulevard"
-  },
-  {
-   "id": "0754-roy-lowenstein-boulevard",
-   "name": "0754 Roy Lowenstein Boulevard",
-   "type": "Гараж",
-   "location": "",
-   "price": 29500,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "0754 Roy Lowenstein Boulevard"
-  },
-  {
-   "id": "0897-mirror-park-boulevard",
-   "name": "0897 Mirror Park Boulevard",
-   "type": "Гараж",
-   "location": "",
-   "price": 35000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "0897 Mirror Park Boulevard"
-  },
-  {
-   "id": "1-strawberry-avenue",
-   "name": "1 Strawberry Avenue",
-   "type": "Гараж",
-   "location": "",
-   "price": 26000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "1 Strawberry Avenue"
-  },
-  {
-   "id": "12-little-bighorn-avenue",
-   "name": "12 Little Bighorn Avenue",
-   "type": "Гараж",
-   "location": "",
-   "price": 32000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "12 Little Bighorn Avenue"
-  },
-  {
-   "id": "120-murrieta-heights",
-   "name": "120 Murrieta Heights",
-   "type": "Гараж",
-   "location": "",
-   "price": 150000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "120 Murrieta Heights"
-  },
-  {
-   "id": "1200-route-68",
-   "name": "1200 Route 68",
-   "type": "Гараж",
-   "location": "",
-   "price": 28000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "1200 Route 68"
-  },
-  {
-   "id": "1337-exceptionalists-way",
-   "name": "1337 Exceptionalists Way",
-   "type": "Гараж",
-   "location": "",
-   "price": 112500,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "1337 Exceptionalists Way"
-  },
-  {
-   "id": "142-paleto-boulevard",
-   "name": "142 Paleto Boulevard",
-   "type": "Гараж",
-   "location": "",
-   "price": 26000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "142 Paleto Boulevard"
-  },
-  {
-   "id": "1623-south-shambles-street",
-   "name": "1623 South Shambles Street",
-   "type": "Гараж",
-   "location": "",
-   "price": 105000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "1623 South Shambles Street"
-  },
-  {
-   "id": "1905-davis-avenue",
-   "name": "1905 Davis Avenue",
-   "type": "Гараж",
-   "location": "",
-   "price": 75000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "1905 Davis Avenue"
-  },
-  {
-   "id": "1920-senora-way",
-   "name": "1920 Senora Way",
-   "type": "Гараж",
-   "location": "",
-   "price": 32000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "1920 Senora Way"
-  },
-  {
-   "id": "1932-grapeseed-avenue",
-   "name": "1932 Grapeseed Avenue",
-   "type": "Гараж",
-   "location": "",
-   "price": 27500,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "1932 Grapeseed Avenue"
-  },
-  {
-   "id": "197-route-68",
-   "name": "197 Route 68",
-   "type": "Гараж",
-   "location": "",
-   "price": 29000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "197 Route 68"
-  },
-  {
-   "id": "2000-great-ocean-highway",
-   "name": "2000 Great Ocean Highway",
-   "type": "Гараж",
-   "location": "",
-   "price": 31500,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "2000 Great Ocean Highway"
-  },
-  {
-   "id": "331-supply-street",
-   "name": "331 Supply Street",
-   "type": "Гараж",
-   "location": "",
-   "price": 135000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "331 Supply Street"
-  },
-  {
-   "id": "4531-dry-dock-street",
-   "name": "4531 Dry Dock Street",
-   "type": "Гараж",
-   "location": "",
-   "price": 67500,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "4531 Dry Dock Street"
-  },
-  {
-   "id": "634-boulevard-del-perro",
-   "name": "634 Boulevard Del Perro",
-   "type": "Гараж",
-   "location": "",
-   "price": 33500,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "634 Boulevard Del Perro"
-  },
-  {
-   "id": "870-route-68-approach",
-   "name": "870 Route 68 Approach",
-   "type": "Гараж",
-   "location": "",
-   "price": 62500,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "870 Route 68 Approach"
-  },
-  {
-   "id": "8754-route-68",
-   "name": "8754 Route 68",
-   "type": "Гараж",
-   "location": "",
-   "price": 65000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "8754 Route 68"
-  },
-  {
-   "id": "eclipse-boulevard-garage",
-   "name": "Eclipse Boulevard Garage",
-   "type": "Гараж",
-   "location": "",
-   "price": 2740000,
-   "priceMax": 0,
-   "capacity": 50,
-   "page": "Eclipse Boulevard Garage"
-  },
-  {
-   "id": "garage-innocence-boulevard",
-   "name": "Garage Innocence Boulevard",
-   "type": "Гараж",
-   "location": "",
-   "price": 34000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "Garage Innocence Boulevard"
-  },
-  {
-   "id": "unit-1-olympic-freeway",
-   "name": "Unit 1 Olympic Freeway",
-   "type": "Гараж",
-   "location": "",
-   "price": 70000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "Unit 1 Olympic Freeway"
+   "capacity": 0,
+   "page": "Bunkers",
+   "nameEn": "Farmhouse Bunker"
   },
   {
    "id": "unit-124-popular-street",
-   "name": "Unit 124 Popular Street",
+   "name": "Юнит 124, Попьюлар-стрит",
    "type": "Гараж",
    "location": "",
    "price": 25000,
    "priceMax": 0,
    "capacity": 2,
-   "page": "Unit 124 Popular Street"
+   "page": "Unit 124 Popular Street",
+   "nameEn": "Unit 124 Popular Street"
+  },
+  {
+   "id": "142-paleto-boulevard",
+   "name": "Бульвар Палето, 142",
+   "type": "Гараж",
+   "location": "",
+   "price": 26000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "142 Paleto Boulevard",
+   "nameEn": "142 Paleto Boulevard"
+  },
+  {
+   "id": "1-strawberry-avenue",
+   "name": "Строберри-авеню, 1",
+   "type": "Гараж",
+   "location": "",
+   "price": 26000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "1 Strawberry Avenue",
+   "nameEn": "1 Strawberry Avenue"
+  },
+  {
+   "id": "1932-grapeseed-avenue",
+   "name": "Грейпсид-авеню, 1932",
+   "type": "Гараж",
+   "location": "",
+   "price": 27500,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "1932 Grapeseed Avenue",
+   "nameEn": "1932 Grapeseed Avenue"
+  },
+  {
+   "id": "1200-route-68",
+   "name": "Шоссе 68, 1200",
+   "type": "Гараж",
+   "location": "",
+   "price": 28000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "1200 Route 68",
+   "nameEn": "1200 Route 68"
+  },
+  {
+   "id": "197-route-68",
+   "name": "Шоссе 68, 197",
+   "type": "Гараж",
+   "location": "",
+   "price": 29000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "197 Route 68",
+   "nameEn": "197 Route 68"
+  },
+  {
+   "id": "0754-roy-lowenstein-boulevard",
+   "name": "Бульвар Роя Левенштейна, 0754",
+   "type": "Гараж",
+   "location": "",
+   "price": 29500,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "0754 Roy Lowenstein Boulevard",
+   "nameEn": "0754 Roy Lowenstein Boulevard"
+  },
+  {
+   "id": "2000-great-ocean-highway",
+   "name": "Шоссе 1, 2000",
+   "type": "Гараж",
+   "location": "",
+   "price": 31500,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "2000 Great Ocean Highway",
+   "nameEn": "2000 Great Ocean Highway"
+  },
+  {
+   "id": "12-little-bighorn-avenue",
+   "name": "Литтл-Бигхорн-авеню, 12",
+   "type": "Гараж",
+   "location": "",
+   "price": 32000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "12 Little Bighorn Avenue",
+   "nameEn": "12 Little Bighorn Avenue"
+  },
+  {
+   "id": "1920-senora-way",
+   "name": "Сенора-Вей, 1920",
+   "type": "Гараж",
+   "location": "",
+   "price": 32000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "1920 Senora Way",
+   "nameEn": "1920 Senora Way"
+  },
+  {
+   "id": "634-boulevard-del-perro",
+   "name": "Бульвар Дель-Перро, 634",
+   "type": "Гараж",
+   "location": "",
+   "price": 33500,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "634 Boulevard Del Perro",
+   "nameEn": "634 Boulevard Del Perro"
+  },
+  {
+   "id": "garage-innocence-boulevard",
+   "name": "Гараж на Бульваре Инносенс",
+   "type": "Гараж",
+   "location": "",
+   "price": 34000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "Garage Innocence Boulevard",
+   "nameEn": "Garage Innocence Boulevard"
+  },
+  {
+   "id": "0897-mirror-park-boulevard",
+   "name": "Бульвар Миррор-Парк, 0897",
+   "type": "Гараж",
+   "location": "",
+   "price": 35000,
+   "priceMax": 0,
+   "capacity": 2,
+   "page": "0897 Mirror Park Boulevard",
+   "nameEn": "0897 Mirror Park Boulevard"
+  },
+  {
+   "id": "870-route-68-approach",
+   "name": "Подъезд к Шоссе 68, 870",
+   "type": "Гараж",
+   "location": "",
+   "price": 62500,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "870 Route 68 Approach",
+   "nameEn": "870 Route 68 Approach"
+  },
+  {
+   "id": "8754-route-68",
+   "name": "Шоссе 68, 8754",
+   "type": "Гараж",
+   "location": "",
+   "price": 65000,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "8754 Route 68",
+   "nameEn": "8754 Route 68"
+  },
+  {
+   "id": "4531-dry-dock-street",
+   "name": "Драй-Док-стрит, 4531",
+   "type": "Гараж",
+   "location": "",
+   "price": 67500,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "4531 Dry Dock Street",
+   "nameEn": "4531 Dry Dock Street"
+  },
+  {
+   "id": "unit-1-olympic-freeway",
+   "name": "Юнит 1, Олимпийское шоссе",
+   "type": "Гараж",
+   "location": "",
+   "price": 70000,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "Unit 1 Olympic Freeway",
+   "nameEn": "Unit 1 Olympic Freeway"
+  },
+  {
+   "id": "0432-davis-avenue",
+   "name": "Дэвис-авеню, 0432",
+   "type": "Гараж",
+   "location": "",
+   "price": 72500,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "0432 Davis Avenue",
+   "nameEn": "0432 Davis Avenue"
+  },
+  {
+   "id": "1905-davis-avenue",
+   "name": "Дэвис-авеню, 1905",
+   "type": "Гараж",
+   "location": "",
+   "price": 75000,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "1905 Davis Avenue",
+   "nameEn": "1905 Davis Avenue"
   },
   {
    "id": "unit-14-popular-street",
-   "name": "Unit 14 Popular Street",
+   "name": "Юнит 14, Попьюлар-стрит",
    "type": "Гараж",
    "location": "",
    "price": 77500,
    "priceMax": 0,
    "capacity": 6,
-   "page": "Unit 14 Popular Street"
+   "page": "Unit 14 Popular Street",
+   "nameEn": "Unit 14 Popular Street"
   },
   {
-   "id": "unit-2-popular-street",
-   "name": "Unit 2 Popular Street",
+   "id": "0552-roy-lowenstein-boulevard",
+   "name": "Бульвар Роя Левенштейна, 0552",
    "type": "Гараж",
    "location": "",
-   "price": 142000,
+   "price": 80000,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "0552 Roy Lowenstein Boulevard",
+   "nameEn": "0552 Roy Lowenstein Boulevard"
+  },
+  {
+   "id": "1623-south-shambles-street",
+   "name": "Саут-Шамблс-стрит, 1623",
+   "type": "Гараж",
+   "location": "",
+   "price": 105000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Unit 2 Popular Street"
+   "page": "1623 South Shambles Street",
+   "nameEn": "1623 South Shambles Street"
+  },
+  {
+   "id": "1337-exceptionalists-way",
+   "name": "Эксепшионалистс-Вей, 1337",
+   "type": "Гараж",
+   "location": "",
+   "price": 112500,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "1337 Exceptionalists Way",
+   "nameEn": "1337 Exceptionalists Way"
   },
   {
    "id": "unit-76-greenwich-parkway",
-   "name": "Unit 76 Greenwich Parkway",
+   "name": "Юнит 76, Гринвич-Парквей",
    "type": "Гараж",
    "location": "",
    "price": 120000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "Unit 76 Greenwich Parkway"
+   "page": "Unit 76 Greenwich Parkway",
+   "nameEn": "Unit 76 Greenwich Parkway"
+  },
+  {
+   "id": "331-supply-street",
+   "name": "Сэплай-стрит, 331",
+   "type": "Гараж",
+   "location": "",
+   "price": 135000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "331 Supply Street",
+   "nameEn": "331 Supply Street"
+  },
+  {
+   "id": "unit-2-popular-street",
+   "name": "Юнит 2, Попьюлар-стрит",
+   "type": "Гараж",
+   "location": "",
+   "price": 142000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Unit 2 Popular Street",
+   "nameEn": "Unit 2 Popular Street"
+  },
+  {
+   "id": "120-murrieta-heights",
+   "name": "Мурьета-Хайтс, 120",
+   "type": "Гараж",
+   "location": "",
+   "price": 150000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "120 Murrieta Heights",
+   "nameEn": "120 Murrieta Heights"
+  },
+  {
+   "id": "eclipse-boulevard-garage",
+   "name": "Гараж на Бульваре Эклипс",
+   "type": "Гараж",
+   "location": "",
+   "price": 2740000,
+   "priceMax": 0,
+   "capacity": 50,
+   "page": "Eclipse Boulevard Garage",
+   "nameEn": "Eclipse Boulevard Garage"
   },
   {
    "id": "methamphetamine-lab",
-   "name": "Methamphetamine Lab",
+   "name": "Лаборатория метамфетамина",
    "type": "Лаборатория",
    "location": "",
    "price": 910000,
    "priceMax": 1729000,
    "capacity": 0,
-   "page": "Methamphetamine Lab"
+   "page": "Methamphetamine Lab",
+   "nameEn": "Methamphetamine Lab"
   },
   {
    "id": "vespucci-beach",
-   "name": "Vespucci Beach",
+   "name": "Веспуччи-Бич",
    "type": "Магазин",
    "location": "",
    "price": 850000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Smoke on the Water (GTA Online)"
+   "page": "Smoke on the Water (GTA Online)",
+   "nameEn": "Vespucci Beach"
   },
   {
    "id": "hands-on-car-wash",
-   "name": "Hands On Car Wash",
+   "name": "Автомойка Hands On",
    "type": "Мойка",
    "location": "",
    "price": 1000000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Hands On Car Wash (GTA Online)"
-  },
-  {
-   "id": "cypress-flats",
-   "name": "Cypress Flats",
-   "type": "Ночной клуб",
-   "location": "",
-   "price": 1370000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Nightclubs"
-  },
-  {
-   "id": "del-perro",
-   "name": "Del Perro",
-   "type": "Ночной клуб",
-   "location": "",
-   "price": 1645000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Nightclubs"
-  },
-  {
-   "id": "downtown-vinewood",
-   "name": "Downtown Vinewood",
-   "type": "Ночной клуб",
-   "location": "",
-   "price": 1670000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Nightclubs"
+   "page": "Hands On Car Wash (GTA Online)",
+   "nameEn": "Hands On Car Wash"
   },
   {
    "id": "elysian-island",
-   "name": "Elysian Island",
+   "name": "Элизиан-Айленд",
    "type": "Ночной клуб",
    "location": "",
    "price": 1080000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Nightclubs"
-  },
-  {
-   "id": "la-mesa",
-   "name": "La Mesa",
-   "type": "Ночной клуб",
-   "location": "",
-   "price": 1500000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Nightclubs"
+   "page": "Nightclubs",
+   "nameEn": "Elysian Island"
   },
   {
    "id": "lsia",
@@ -1398,79 +1427,98 @@
    "price": 1135000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Nightclubs"
-  },
-  {
-   "id": "mission-row-nightclub",
-   "name": "Mission Row",
-   "type": "Ночной клуб",
-   "location": "",
-   "price": 1440000,
-   "priceMax": 0,
-   "capacity": 30,
    "page": "Nightclubs",
-   "wikiImage": "Nightclubs-GTAO-Mission Row.png"
-  },
-  {
-   "id": "strawberry",
-   "name": "Strawberry",
-   "type": "Ночной клуб",
-   "location": "",
-   "price": 1525000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Nightclubs"
+   "nameEn": "LSIA"
   },
   {
    "id": "vespucci-canals-nightclub",
-   "name": "Vespucci Canals",
+   "name": "Каналы Веспуччи",
    "type": "Ночной клуб",
    "location": "",
    "price": 1320000,
    "priceMax": 0,
    "capacity": 30,
    "page": "Nightclubs",
-   "wikiImage": "Nightclubs-GTAO-Vespucci Canals.png"
+   "wikiImage": "Nightclubs-GTAO-Vespucci Canals.png",
+   "nameEn": "Vespucci Canals"
+  },
+  {
+   "id": "cypress-flats",
+   "name": "Сайпресс-Флэтс",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1370000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Nightclubs",
+   "nameEn": "Cypress Flats"
+  },
+  {
+   "id": "mission-row-nightclub",
+   "name": "Мишн-Роу",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1440000,
+   "priceMax": 0,
+   "capacity": 30,
+   "page": "Nightclubs",
+   "wikiImage": "Nightclubs-GTAO-Mission Row.png",
+   "nameEn": "Mission Row"
+  },
+  {
+   "id": "la-mesa",
+   "name": "Ла-Меса",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1500000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Nightclubs",
+   "nameEn": "La Mesa"
+  },
+  {
+   "id": "strawberry",
+   "name": "Строберри",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1525000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Nightclubs",
+   "nameEn": "Strawberry"
+  },
+  {
+   "id": "del-perro",
+   "name": "Дель-Перро",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1645000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Nightclubs",
+   "nameEn": "Del Perro"
+  },
+  {
+   "id": "downtown-vinewood",
+   "name": "Центр Вайнвуда",
+   "type": "Ночной клуб",
+   "location": "",
+   "price": 1670000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Nightclubs",
+   "nameEn": "Downtown Vinewood"
   },
   {
    "id": "west-vinewood",
-   "name": "West Vinewood",
+   "name": "Западный Вайнвуд",
    "type": "Ночной клуб",
    "location": "",
    "price": 1700000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Nightclubs"
-  },
-  {
-   "id": "arcadius-business-center",
-   "name": "Arcadius Business Center",
-   "type": "Офис",
-   "location": "",
-   "price": 2250000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Offices"
-  },
-  {
-   "id": "lombank-west",
-   "name": "Lombank West",
-   "type": "Офис",
-   "location": "",
-   "price": 3100000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Offices"
-  },
-  {
-   "id": "maze-bank-tower",
-   "name": "Maze Bank Tower",
-   "type": "Офис",
-   "location": "",
-   "price": 4000000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Offices"
+   "page": "Nightclubs",
+   "nameEn": "West Vinewood"
   },
   {
    "id": "maze-bank-west",
@@ -1480,487 +1528,635 @@
    "price": 1000000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Offices"
+   "page": "Offices",
+   "nameEn": "Maze Bank West"
   },
   {
-   "id": "behind-the-grain-of-truth-red-desert-avenue-del-perro",
-   "name": "Behind The Grain of Truth, Red Desert Avenue, Del Perro",
-   "type": "Офис залога",
+   "id": "arcadius-business-center",
+   "name": "Arcadius Business Center",
+   "type": "Офис",
    "location": "",
-   "price": 2350000,
+   "price": 2250000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bail Offices"
+   "page": "Offices",
+   "nameEn": "Arcadius Business Center"
+  },
+  {
+   "id": "lombank-west",
+   "name": "Lombank West",
+   "type": "Офис",
+   "location": "",
+   "price": 3100000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Offices",
+   "nameEn": "Lombank West"
+  },
+  {
+   "id": "maze-bank-tower",
+   "name": "Maze Bank Tower",
+   "type": "Офис",
+   "location": "",
+   "price": 4000000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Offices",
+   "nameEn": "Maze Bank Tower"
   },
   {
    "id": "behind-willie-s-supermarket-paleto-boulevard-paleto-bay",
-   "name": "Behind Willie's Supermarket, Paleto Boulevard, Paleto Bay",
+   "name": "За Willie's Supermarket, Бульвар Палето, Палето-Бэй",
    "type": "Офис залога",
    "location": "",
    "price": 1650000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bail Offices"
+   "page": "Bail Offices",
+   "nameEn": "Behind Willie's Supermarket, Paleto Boulevard, Paleto Bay"
+  },
+  {
+   "id": "behind-the-grain-of-truth-red-desert-avenue-del-perro",
+   "name": "За «The Grain of Truth», Ред-Дезерт-авеню, Дель-Перро",
+   "type": "Офис залога",
+   "location": "",
+   "price": 2350000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Bail Offices",
+   "nameEn": "Behind The Grain of Truth, Red Desert Avenue, Del Perro"
   },
   {
    "id": "next-to-pop-s-pills-alta-street-downtown-vinewood",
-   "name": "Next to Pop's Pills, Alta Street, Downtown Vinewood",
+   "name": "Рядом с Pop's Pills, Альта-стрит, Центр Вайнвуда",
    "type": "Офис залога",
    "location": "",
    "price": 2620000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Bail Offices"
-  },
-  {
-   "id": "la-puerta-salvage",
-   "name": "La Puerta",
-   "type": "Свалка",
-   "location": "",
-   "price": 2690000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Salvage Yards"
-  },
-  {
-   "id": "murrieta-heights-salvage",
-   "name": "Murrieta Heights",
-   "type": "Свалка",
-   "location": "",
-   "price": 2420000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Salvage Yards"
-  },
-  {
-   "id": "paleto-bay-salvage",
-   "name": "Paleto Bay",
-   "type": "Свалка",
-   "location": "",
-   "price": 1620000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Salvage Yards"
-  },
-  {
-   "id": "sandy-shores-salvage",
-   "name": "Sandy Shores",
-   "type": "Свалка",
-   "location": "",
-   "price": 2030000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Salvage Yards"
-  },
-  {
-   "id": "strawberry-salvage",
-   "name": "Strawberry",
-   "type": "Свалка",
-   "location": "",
-   "price": 2570000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Salvage Yards"
-  },
-  {
-   "id": "bilgeco-warehouse",
-   "name": "Bilgeco Warehouse",
-   "type": "Склад",
-   "location": "",
-   "price": 2825000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "celltowa-unit",
-   "name": "Celltowa Unit",
-   "type": "Склад",
-   "location": "",
-   "price": 318000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
+   "page": "Bail Offices",
+   "nameEn": "Next to Pop's Pills, Alta Street, Downtown Vinewood"
   },
   {
    "id": "convenience-store-lockup",
-   "name": "Convenience Store Lockup",
+   "name": "Помещение при магазине",
    "type": "Склад",
    "location": "",
    "price": 250000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Convenience Store Lockup"
   },
   {
-   "id": "cypress-warehouses",
-   "name": "Cypress Warehouses",
+   "id": "celltowa-unit",
+   "name": "Юнит Celltowa",
    "type": "Склад",
    "location": "",
-   "price": 3265000,
+   "price": 318000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "darnell-bros-warehouse",
-   "name": "Darnell Bros Warehouse",
-   "type": "Склад",
-   "location": "",
-   "price": 3500000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "derriere-lingerie-backlot",
-   "name": "Derriere Lingerie Backlot",
-   "type": "Склад",
-   "location": "",
-   "price": 902000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "discount-retail-unit",
-   "name": "Discount Retail Unit",
-   "type": "Склад",
-   "location": "",
-   "price": 948000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "disused-factory-outlet",
-   "name": "Disused Factory Outlet",
-   "type": "Склад",
-   "location": "",
-   "price": 971000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "foreclosed-garage",
-   "name": "Foreclosed Garage",
-   "type": "Склад",
-   "location": "",
-   "price": 400000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "fridgit-annexe",
-   "name": "Fridgit Annexe",
-   "type": "Склад",
-   "location": "",
-   "price": 925000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "gee-warehouse",
-   "name": "GEE Warehouse",
-   "type": "Склад",
-   "location": "",
-   "price": 880000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "logistics-depot",
-   "name": "Logistics Depot",
-   "type": "Склад",
-   "location": "",
-   "price": 2600000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "ls-marine-building-3",
-   "name": "LS Marine Building 3",
-   "type": "Склад",
-   "location": "",
-   "price": 994000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "old-power-station",
-   "name": "Old Power Station",
-   "type": "Склад",
-   "location": "",
-   "price": 1000000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "pacific-bait-storage",
-   "name": "Pacific Bait Storage",
-   "type": "Склад",
-   "location": "",
-   "price": 376000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "pier-400-utility-building",
-   "name": "Pier 400 Utility Building",
-   "type": "Склад",
-   "location": "",
-   "price": 392000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "railyard-warehouse",
-   "name": "Railyard Warehouse",
-   "type": "Склад",
-   "location": "",
-   "price": 1017000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "walker-sons-warehouse",
-   "name": "Walker & Sons Warehouse",
-   "type": "Склад",
-   "location": "",
-   "price": 3040000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
-  },
-  {
-   "id": "west-vinewood-backlot",
-   "name": "West Vinewood Backlot",
-   "type": "Склад",
-   "location": "",
-   "price": 2135000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Celltowa Unit"
   },
   {
    "id": "white-widow-garage",
-   "name": "White Widow Garage",
+   "name": "Гараж White Widow",
    "type": "Склад",
    "location": "",
    "price": 360000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Warehouses"
+   "page": "Warehouses",
+   "nameEn": "White Widow Garage"
+  },
+  {
+   "id": "pacific-bait-storage",
+   "name": "Склад Pacific Bait",
+   "type": "Склад",
+   "location": "",
+   "price": 376000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Pacific Bait Storage"
+  },
+  {
+   "id": "pier-400-utility-building",
+   "name": "Техпостройка причала 400",
+   "type": "Склад",
+   "location": "",
+   "price": 392000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Pier 400 Utility Building"
+  },
+  {
+   "id": "foreclosed-garage",
+   "name": "Гараж с торгов",
+   "type": "Склад",
+   "location": "",
+   "price": 400000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Foreclosed Garage"
+  },
+  {
+   "id": "gee-warehouse",
+   "name": "Склад GEE",
+   "type": "Склад",
+   "location": "",
+   "price": 880000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "GEE Warehouse"
+  },
+  {
+   "id": "derriere-lingerie-backlot",
+   "name": "Бэклот Derriere Lingerie",
+   "type": "Склад",
+   "location": "",
+   "price": 902000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Derriere Lingerie Backlot"
+  },
+  {
+   "id": "fridgit-annexe",
+   "name": "Пристройка Fridgit",
+   "type": "Склад",
+   "location": "",
+   "price": 925000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Fridgit Annexe"
+  },
+  {
+   "id": "discount-retail-unit",
+   "name": "Юнит в дисконт-центре",
+   "type": "Склад",
+   "location": "",
+   "price": 948000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Discount Retail Unit"
+  },
+  {
+   "id": "disused-factory-outlet",
+   "name": "Бывшая фабрика",
+   "type": "Склад",
+   "location": "",
+   "price": 971000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Disused Factory Outlet"
+  },
+  {
+   "id": "ls-marine-building-3",
+   "name": "Здание LS Marine 3",
+   "type": "Склад",
+   "location": "",
+   "price": 994000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "LS Marine Building 3"
+  },
+  {
+   "id": "old-power-station",
+   "name": "Старая электростанция",
+   "type": "Склад",
+   "location": "",
+   "price": 1000000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Old Power Station"
+  },
+  {
+   "id": "railyard-warehouse",
+   "name": "Склад при сортировке",
+   "type": "Склад",
+   "location": "",
+   "price": 1017000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Railyard Warehouse"
   },
   {
    "id": "wholesale-furniture",
-   "name": "Wholesale Furniture",
+   "name": "Оптовый склад мебели",
    "type": "Склад",
    "location": "",
    "price": 1900000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Wholesale Furniture"
+  },
+  {
+   "id": "west-vinewood-backlot",
+   "name": "Бэклот Западного Вайнвуда",
+   "type": "Склад",
+   "location": "",
+   "price": 2135000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "West Vinewood Backlot"
   },
   {
    "id": "xero-gas-factory",
-   "name": "Xero Gas Factory",
+   "name": "Фабрика Xero Gas",
    "type": "Склад",
    "location": "",
    "price": 2365000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Xero Gas Factory"
   },
   {
-   "id": "cypress-flats-vehicle-warehouse",
-   "name": "Cypress Flats Vehicle Warehouse",
-   "type": "Склад транспорта",
+   "id": "logistics-depot",
+   "name": "Логистический склад",
+   "type": "Склад",
    "location": "",
-   "price": 2675000,
+   "price": 2600000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Logistics Depot"
   },
   {
-   "id": "davis-vehicle-warehouse",
-   "name": "Davis Vehicle Warehouse",
-   "type": "Склад транспорта",
+   "id": "bilgeco-warehouse",
+   "name": "Склад Bilgeco",
+   "type": "Склад",
    "location": "",
-   "price": 2495000,
+   "price": 2825000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Bilgeco Warehouse"
   },
   {
-   "id": "el-burro-heights-vehicle-warehouse",
-   "name": "El Burro Heights Vehicle Warehouse",
-   "type": "Склад транспорта",
+   "id": "walker-sons-warehouse",
+   "name": "Склад Walker & Sons",
+   "type": "Склад",
    "location": "",
-   "price": 1635000,
+   "price": 3040000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Walker & Sons Warehouse"
   },
   {
-   "id": "elysian-island-vehicle-warehouse",
-   "name": "Elysian Island Vehicle Warehouse",
-   "type": "Склад транспорта",
+   "id": "cypress-warehouses",
+   "name": "Склады Сайпресса",
+   "type": "Склад",
    "location": "",
-   "price": 1950000,
+   "price": 3265000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Warehouses",
+   "nameEn": "Cypress Warehouses"
+  },
+  {
+   "id": "darnell-bros-warehouse",
+   "name": "Склад Darnell Bros.",
+   "type": "Склад",
+   "location": "",
+   "price": 3500000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Warehouses",
+   "nameEn": "Darnell Bros Warehouse"
   },
   {
    "id": "la-mesa-vehicle-warehouse",
-   "name": "La Mesa Vehicle Warehouse",
+   "name": "Склад транспорта Ла-Месы",
    "type": "Склад транспорта",
    "location": "",
    "price": 1500000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Vehicle Warehouses",
+   "nameEn": "La Mesa Vehicle Warehouse"
   },
   {
-   "id": "la-puerta-vehicle-warehouse",
-   "name": "La Puerta Vehicle Warehouse",
+   "id": "el-burro-heights-vehicle-warehouse",
+   "name": "Склад транспорта Эль-Бурро-Хайтс",
    "type": "Склад транспорта",
    "location": "",
-   "price": 2735000,
+   "price": 1635000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Vehicle Warehouses",
+   "nameEn": "El Burro Heights Vehicle Warehouse"
+  },
+  {
+   "id": "elysian-island-vehicle-warehouse",
+   "name": "Склад транспорта Элизиан-Айленда",
+   "type": "Склад транспорта",
+   "location": "",
+   "price": 1950000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Vehicle Warehouses",
+   "nameEn": "Elysian Island Vehicle Warehouse"
   },
   {
    "id": "lsia-vehicle-warehouse",
-   "name": "LSIA Vehicle Warehouse",
+   "name": "Склад транспорта LSIA",
    "type": "Склад транспорта",
    "location": "",
    "price": 2170000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Vehicle Warehouses",
+   "nameEn": "LSIA Vehicle Warehouse"
+  },
+  {
+   "id": "davis-vehicle-warehouse",
+   "name": "Склад транспорта Дэвиса",
+   "type": "Склад транспорта",
+   "location": "",
+   "price": 2495000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Vehicle Warehouses",
+   "nameEn": "Davis Vehicle Warehouse"
+  },
+  {
+   "id": "cypress-flats-vehicle-warehouse",
+   "name": "Склад транспорта Сайпресс-Флэтс",
+   "type": "Склад транспорта",
+   "location": "",
+   "price": 2675000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Vehicle Warehouses",
+   "nameEn": "Cypress Flats Vehicle Warehouse"
+  },
+  {
+   "id": "la-puerta-vehicle-warehouse",
+   "name": "Склад транспорта Ла-Пуэрты",
+   "type": "Склад транспорта",
+   "location": "",
+   "price": 2735000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Vehicle Warehouses",
+   "nameEn": "La Puerta Vehicle Warehouse"
   },
   {
    "id": "murrieta-heights-vehicle-warehouse",
-   "name": "Murrieta Heights Vehicle Warehouse",
+   "name": "Склад транспорта Мурьета-Хайтс",
    "type": "Склад транспорта",
    "location": "",
    "price": 2850000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Vehicle Warehouses"
+   "page": "Vehicle Warehouses",
+   "nameEn": "Murrieta Heights Vehicle Warehouse"
+  },
+  {
+   "id": "paleto-bay-salvage",
+   "name": "Палето-Бэй",
+   "type": "Утилизационный цех",
+   "location": "",
+   "price": 1620000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Salvage Yards",
+   "nameEn": "Paleto Bay"
+  },
+  {
+   "id": "sandy-shores-salvage",
+   "name": "Сэнди-Шорс",
+   "type": "Утилизационный цех",
+   "location": "",
+   "price": 2030000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Salvage Yards",
+   "nameEn": "Sandy Shores"
+  },
+  {
+   "id": "murrieta-heights-salvage",
+   "name": "Мурьета-Хайтс",
+   "type": "Утилизационный цех",
+   "location": "",
+   "price": 2420000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Salvage Yards",
+   "nameEn": "Murrieta Heights"
+  },
+  {
+   "id": "strawberry-salvage",
+   "name": "Строберри",
+   "type": "Утилизационный цех",
+   "location": "",
+   "price": 2570000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Salvage Yards",
+   "nameEn": "Strawberry"
+  },
+  {
+   "id": "la-puerta-salvage",
+   "name": "Ла-Пуэрта",
+   "type": "Утилизационный цех",
+   "location": "",
+   "price": 2690000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Salvage Yards",
+   "nameEn": "La Puerta"
   },
   {
    "id": "darnell-bros-garment-factory",
-   "name": "Darnell Bros. Garment Factory",
+   "name": "Швейная фабрика Darnell Bros.",
    "type": "Фабрика",
    "location": "",
    "price": 2350000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Darnell Bros."
-  },
-  {
-   "id": "grand-senora-desert",
-   "name": "Grand Senora Desert",
-   "type": "Фасилити",
-   "location": "",
-   "price": 2525000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Facilities"
-  },
-  {
-   "id": "lago-zancudo",
-   "name": "Lago Zancudo",
-   "type": "Фасилити",
-   "location": "",
-   "price": 1670000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Facilities"
-  },
-  {
-   "id": "land-act-reservoir",
-   "name": "Land Act Reservoir",
-   "type": "Фасилити",
-   "location": "",
-   "price": 2950000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Facilities"
-  },
-  {
-   "id": "mount-gordo",
-   "name": "Mount Gordo",
-   "type": "Фасилити",
-   "location": "",
-   "price": 1465000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Facilities"
+   "page": "Darnell Bros.",
+   "nameEn": "Darnell Bros. Garment Factory"
   },
   {
    "id": "paleto-bay",
-   "name": "Paleto Bay",
+   "name": "Палето-Бэй",
    "type": "Фасилити",
    "location": "",
    "price": 1250000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Facilities"
+   "page": "Facilities",
+   "nameEn": "Paleto Bay"
+  },
+  {
+   "id": "mount-gordo",
+   "name": "Гордо",
+   "type": "Фасилити",
+   "location": "",
+   "price": 1465000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Facilities",
+   "nameEn": "Mount Gordo"
+  },
+  {
+   "id": "lago-zancudo",
+   "name": "Лаго-Занкудо",
+   "type": "Фасилити",
+   "location": "",
+   "price": 1670000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Facilities",
+   "nameEn": "Lago Zancudo"
   },
   {
    "id": "ron-alternates-wind-farm",
-   "name": "RON Alternates Wind Farm",
+   "name": "Ветряная ферма RON Alternates",
    "type": "Фасилити",
    "location": "",
    "price": 1855000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Facilities"
-  },
-  {
-   "id": "route-68",
-   "name": "Route 68",
-   "type": "Фасилити",
-   "location": "",
-   "price": 2312500,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Facilities"
-  },
-  {
-   "id": "sandy-shores",
-   "name": "Sandy Shores",
-   "type": "Фасилити",
-   "location": "",
-   "price": 2740000,
-   "priceMax": 0,
-   "capacity": 0,
-   "page": "Facilities"
+   "page": "Facilities",
+   "nameEn": "RON Alternates Wind Farm"
   },
   {
    "id": "zancudo-river",
-   "name": "Zancudo River",
+   "name": "Река Занкудо",
    "type": "Фасилити",
    "location": "",
    "price": 2100000,
    "priceMax": 0,
    "capacity": 0,
-   "page": "Facilities"
+   "page": "Facilities",
+   "nameEn": "Zancudo River"
+  },
+  {
+   "id": "route-68",
+   "name": "Шоссе 68",
+   "type": "Фасилити",
+   "location": "",
+   "price": 2312500,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Facilities",
+   "nameEn": "Route 68"
+  },
+  {
+   "id": "grand-senora-desert",
+   "name": "Пустыня Гранд-Сенора",
+   "type": "Фасилити",
+   "location": "",
+   "price": 2525000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Facilities",
+   "nameEn": "Grand Senora Desert"
+  },
+  {
+   "id": "sandy-shores",
+   "name": "Сэнди-Шорс",
+   "type": "Фасилити",
+   "location": "",
+   "price": 2740000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Facilities",
+   "nameEn": "Sandy Shores"
+  },
+  {
+   "id": "land-act-reservoir",
+   "name": "Лэнд-экт-резервуар",
+   "type": "Фасилити",
+   "location": "",
+   "price": 2950000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Facilities",
+   "nameEn": "Land Act Reservoir"
+  },
+  {
+   "id": "lsia-hangar-a17",
+   "name": "Ангар LSIA A17",
+   "type": "Ангар",
+   "location": "",
+   "price": 1200000,
+   "priceMax": 0,
+   "capacity": 20,
+   "page": "Hangars",
+   "nameEn": "LSIA Hangar A17"
+  },
+  {
+   "id": "mckenzie-field-hangar",
+   "name": "Ангар аэродрома Маккензи",
+   "type": "Ангар",
+   "location": "",
+   "price": 1475000,
+   "priceMax": 0,
+   "capacity": 20,
+   "page": "McKenzie Field Hangar (GTA Online)",
+   "nameEn": "McKenzie Field Hangar"
+  },
+  {
+   "id": "lsia-hangar-1",
+   "name": "Ангар LSIA 1",
+   "type": "Ангар",
+   "location": "",
+   "price": 1525000,
+   "priceMax": 0,
+   "capacity": 20,
+   "page": "Hangars",
+   "nameEn": "LSIA Hangar 1"
+  },
+  {
+   "id": "fort-zancudo-hangar-3497",
+   "name": "Ангар Форт-Занкудо 3497",
+   "type": "Ангар",
+   "location": "",
+   "price": 2085000,
+   "priceMax": 0,
+   "capacity": 20,
+   "page": "Hangars",
+   "nameEn": "Fort Zancudo Hangar 3497"
+  },
+  {
+   "id": "fort-zancudo-hangar-3499",
+   "name": "Ангар Форт-Занкудо 3499",
+   "type": "Ангар",
+   "location": "",
+   "price": 2650000,
+   "priceMax": 0,
+   "capacity": 20,
+   "page": "Hangars",
+   "nameEn": "Fort Zancudo Hangar 3499"
+  },
+  {
+   "id": "fort-zancudo-hangar-a2",
+   "name": "Ангар Форт-Занкудо A2",
+   "type": "Ангар",
+   "location": "",
+   "price": 3250000,
+   "priceMax": 0,
+   "capacity": 20,
+   "page": "Hangars",
+   "nameEn": "Fort Zancudo Hangar A2"
   }
  ],
  "upgrades": {
@@ -2068,13 +2264,13 @@
     "group": "Название клуба"
    },
    {
-    "name": "Gun Locker",
+    "name": "Оружейный шкаф",
     "price": 320000,
     "priceMax": 0,
     "group": "Оружейный шкаф"
    },
    {
-    "name": "Custom Bike Shop",
+    "name": "Мастерская байков",
     "price": 530000,
     "priceMax": 0,
     "group": "Мастерская"
@@ -2100,25 +2296,25 @@
     "group": "Интерьер"
    },
    {
-    "name": "Personal Quarters",
+    "name": "Личные апартаменты",
     "price": 265000,
     "priceMax": 0,
     "group": "Личные апартаменты"
    },
    {
-    "name": "Black",
+    "name": "Чёрный",
     "price": 740000,
     "priceMax": 0,
     "group": "Тир"
    },
    {
-    "name": "White",
+    "name": "Белый",
     "price": 845000,
     "priceMax": 0,
     "group": "Тир"
    },
    {
-    "name": "Gun Locker",
+    "name": "Оружейный шкаф",
     "price": 175000,
     "priceMax": 0,
     "group": "Оружейный шкаф"
@@ -2258,13 +2454,13 @@
     "group": "Спальня"
    },
    {
-    "name": "Orbital Cannon",
+    "name": "Орбитальная пушка",
     "price": 900000,
     "priceMax": 0,
     "group": "Орбитальная пушка"
    },
    {
-    "name": "Security Room",
+    "name": "Комната безопасности",
     "price": 775000,
     "priceMax": 0,
     "group": "Комната безопасности"
@@ -2344,7 +2540,7 @@
     "group": "Эмблема"
    },
    {
-    "name": "Modern",
+    "name": "Современный",
     "price": 0,
     "priceMax": 0,
     "group": "Эмблема"
@@ -2362,19 +2558,19 @@
     "group": "Эмблема"
    },
    {
-    "name": "Tint",
+    "name": "Тонировка",
     "price": 187500,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Car Lift",
+    "name": "Подъёмник",
     "price": 0,
     "priceMax": 0,
     "group": "Подъёмник"
    },
    {
-    "name": "Staff",
+    "name": "Персонал",
     "price": 0,
     "priceMax": 0,
     "group": "Персонал"
@@ -2448,25 +2644,25 @@
     "group": "Пол"
    },
    {
-    "name": "Emulator",
+    "name": "Эмулятор",
     "price": 107500,
     "priceMax": 0,
     "group": "Неон"
    },
    {
-    "name": "Personal Quarters",
+    "name": "Личные апартаменты",
     "price": 150000,
     "priceMax": 0,
     "group": "Личные апартаменты"
    },
    {
-    "name": "High Score Screens",
+    "name": "Экраны с рекордами",
     "price": 295000,
     "priceMax": 0,
     "group": "Экраны"
    },
    {
-    "name": "Garage",
+    "name": "Гараж",
     "price": 215000,
     "priceMax": 0,
     "group": "Гараж"
@@ -2558,25 +2754,25 @@
     "group": "Отделка"
    },
    {
-    "name": "Green",
+    "name": "Зелёный",
     "price": 100000,
     "priceMax": 0,
     "group": "Отделка"
    },
    {
-    "name": "Gray",
+    "name": "Серый",
     "price": 100000,
     "priceMax": 0,
     "group": "Отделка"
    },
    {
-    "name": "Purple",
+    "name": "Фиолетовый",
     "price": 100000,
     "priceMax": 0,
     "group": "Отделка"
    },
    {
-    "name": "Red",
+    "name": "Красный",
     "price": 100000,
     "priceMax": 0,
     "group": "Отделка"
@@ -2600,19 +2796,19 @@
     "group": "Отделка"
    },
    {
-    "name": "Armory",
+    "name": "Арсенал",
     "price": 720000,
     "priceMax": 0,
     "group": "Арсенал"
    },
    {
-    "name": "Accommodation",
+    "name": "Жилые помещения",
     "price": 275000,
     "priceMax": 0,
     "group": "Жилые помещения"
    },
    {
-    "name": "Vehicle Workshop",
+    "name": "Мастерская для транспорта",
     "price": 800000,
     "priceMax": 0,
     "group": "Мастерская"
@@ -2686,7 +2882,7 @@
     "group": "Танцоры"
    },
    {
-    "name": "Dry Ice",
+    "name": "Сухой лёд",
     "price": 345000,
     "priceMax": 0,
     "group": "Сухой лёд"
@@ -2704,106 +2900,100 @@
     "group": "Гараж (этажи)"
    },
    {
-    "name": "Equipment Upgrade",
+    "name": "Улучшение оборудования",
     "price": 1425000,
     "priceMax": 0,
     "group": "Улучшения"
    },
    {
-    "name": "Staff Upgrade",
+    "name": "Улучшение персонала",
     "price": 475000,
     "priceMax": 0,
     "group": "Персонал"
    },
    {
-    "name": "Security Upgrade",
+    "name": "Улучшение охраны",
     "price": 695000,
     "priceMax": 0,
     "group": "Безопасность"
    }
   ],
-  "Свалка": [
+  "Утилизационный цех": [
    {
-    "name": "Gray",
+    "name": "Серый",
     "price": 0,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Red",
+    "name": "Красный",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Blue",
+    "name": "Синий",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Orange",
+    "name": "Оранжевый",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Yellow",
+    "name": "Жёлтый",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Green",
+    "name": "Зелёный",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Pink",
+    "name": "Розовый",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Teal",
+    "name": "Бирюзовый",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Dark Gray",
+    "name": "Тёмно-серый",
     "price": 75000,
     "priceMax": 0,
     "group": "Тонировка"
    },
    {
-    "name": "Get Trade Rates",
+    "name": "Договорные тарифы",
     "price": 450000,
     "priceMax": 0,
     "group": "Тарифы"
    },
    {
-    "name": "Tow Truck",
+    "name": "Эвакуатор",
     "price": 1100000,
     "priceMax": 0,
     "group": "Эвакуатор"
    },
    {
-    "name": "Tow Truck Beater",
-    "price": 650000,
+    "name": "Настенный сейф",
+    "price": 0,
     "priceMax": 0,
     "group": "Эвакуатор"
    },
    {
-    "name": "Wall Safe",
-    "price": 750000,
-    "priceMax": 0,
-    "group": "Сейф"
-   },
-   {
-    "name": "Staff",
-    "price": 625000,
+    "name": "Персонал",
+    "price": 0,
     "priceMax": 0,
     "group": "Персонал"
    }
@@ -2876,19 +3066,19 @@
     "group": "Графика"
    },
    {
-    "name": "Office Furniture",
+    "name": "Офисная мебель",
     "price": 100000,
     "priceMax": 0,
     "group": "Мебель"
    },
    {
-    "name": "Modern",
+    "name": "Современный",
     "price": 140000,
     "priceMax": 0,
     "group": "Жилые помещения"
    },
    {
-    "name": "Workshop",
+    "name": "Мастерская",
     "price": 1150000,
     "priceMax": 0,
     "group": "Мастерская"
@@ -3022,19 +3212,19 @@
     "group": "Гараж — пол"
    },
    {
-    "name": "Money Safe",
+    "name": "Сейф для денег",
     "price": 335000,
     "priceMax": 0,
     "group": "Оснащение"
    },
    {
-    "name": "Gun Locker",
+    "name": "Оружейный шкаф",
     "price": 520000,
     "priceMax": 0,
     "group": "Оснащение"
    },
    {
-    "name": "Accommodation",
+    "name": "Жилые помещения",
     "price": 795000,
     "priceMax": 0,
     "group": "Оснащение"
@@ -3094,26 +3284,50 @@
   ],
   "Офис залога": [
    {
-    "name": "Personal Quarters",
+    "name": "Тюремный винтаж",
     "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Криминальные узоры",
+    "price": 125000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Тиковый суд",
+    "price": 145000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Личные апартаменты",
+    "price": 295000,
     "priceMax": 0,
     "group": "Личные апартаменты"
    },
    {
-    "name": "Gun Locker",
-    "price": 0,
+    "name": "Оружейный шкаф",
+    "price": 175000,
     "priceMax": 0,
     "group": "Оружейный шкаф"
    },
    {
-    "name": "Дополнительный агент",
-    "price": 0,
+    "name": "1 агент",
+    "price": 750000,
     "priceMax": 0,
     "group": "Агенты"
    },
    {
-    "name": "Armor Plating",
-    "price": 0,
+    "name": "2 агента",
+    "price": 1500000,
+    "priceMax": 0,
+    "group": "Агенты"
+   },
+   {
+    "name": "Бронирование Burrito",
+    "price": 125000,
     "priceMax": 0,
     "group": "Бронирование Burrito"
    }
