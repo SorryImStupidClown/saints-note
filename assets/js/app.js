@@ -11,6 +11,7 @@
   const DEMO = window.GTA_DEMO || null;
   const PROPS = window.GTA_PROPERTIES || [];
   const UPG = window.GTA_UPGRADES || {};
+  const CAR_UPG = window.GTA_CAR_UPGRADES || {};
   const LARGE = window.GTA_LARGE || {};
   const GROUPS = window.GTA_GROUPS || {};
   const TYPE_IMAGES = window.GTA_TYPE_IMAGES || {};
@@ -659,7 +660,7 @@
     const img = vehicleImage(v);
     const p = propertyById(v.propertyId);
     const group = groupOf(v);
-    const preset = LARGE[v.catalogId]?.upgrades || [];
+    const preset = presetForCar(v);
     const options = [`<option value="">Без гаража</option>`, ...state.properties.map((prop) =>
       `<option value="${esc(prop.id)}" ${prop.id === v.propertyId ? 'selected' : ''}>${esc(withNote(prop.name, prop.note))}</option>`)].join('');
     const floorText = floorTitleOf(p, vehicleFloor(v));
@@ -682,11 +683,12 @@
           <div><dt>Номер</dt><dd>${esc(v.plate || '—')}</dd></div>
           <div><dt>Цвет</dt><dd>${v.color ? `<i class="swatch" style="background:${esc(v.color)}"></i>${esc(v.color)}` : '—'}</dd></div>
           ${bought.length ? `<div><dt>Улучшения</dt><dd>${bought.length} · ${fmtCompact(upgradesSum(v.upgrades))}</dd></div>` : ''}
+          ${bought.length ? `<div><dt>Итого</dt><dd>${fmtCompact((Number(v.price) || 0) + upgradesSum(v.upgrades))}</dd></div>` : ''}
         </dl>
         ${v.note ? `<p class="detail-note">«${esc(v.note)}»</p>` : ''}
         <div class="detail-actions">
           <button class="btn btn-primary" data-action="detail-edit" data-id="${esc(v.id)}">Редактировать</button>
-          ${group === 'large' ? `<button class="btn btn-ghost" data-action="edit-upgrades" data-kind="vehicle" data-id="${esc(v.id)}">Улучшения${preset.length ? '' : ''}</button>` : ''}
+          ${preset.length ? `<button class="btn btn-ghost" data-action="edit-upgrades" data-kind="vehicle" data-id="${esc(v.id)}">Улучшения</button>` : ''}
           <button class="btn btn-danger-ghost" data-action="detail-delete" data-id="${esc(v.id)}">Удалить</button>
         </div>
         <label class="move-row">
@@ -713,7 +715,14 @@
     }
     const v = vehicleById(id);
     if (!v) return null;
-    return { title: v.name, type: v.class, list: v.upgrades, preset: LARGE[v.catalogId]?.upgrades || [] };
+    // у крупного транспорта свой набор, у обычных машин — дрифт-тюнинг и тюнинг Хави
+    return { title: v.name, type: v.class, list: v.upgrades, preset: presetForCar(v) };
+  }
+
+  // набор улучшений конкретной машины: дрифт-тюнинг и тюнинг Хави, если они есть
+  function presetForCar(v) {
+    if (LARGE[v?.catalogId]) return LARGE[v.catalogId].upgrades || [];
+    return CAR_UPG[v?.catalogId] || [];
   }
 
   let upgradeDraft = [];
@@ -750,7 +759,9 @@
     $('#upgrades-title').textContent = data.title;
     $('#upgrades-kicker').textContent = kind === 'property' ? 'Улучшения объекта' : 'Улучшения транспорта';
     $('#upgrades-summary').textContent = data.preset.length
-      ? `Список из каталога: ${data.preset.length} шт. Интерьер и стиль — один вариант, остальное — галочками.`
+      ? (kind === 'property'
+        ? `Список из каталога: ${data.preset.length} шт. Интерьер и стиль — один вариант, остальное — галочками.`
+        : `Доступно улучшений: ${data.preset.length}. Отметьте купленное — цена машины вырастет.`)
       : 'Готового набора нет — добавьте свои строки.';
     upgradeDraft = mergeWithPreset(data.preset, data.list);
     renderUpgradeRows();

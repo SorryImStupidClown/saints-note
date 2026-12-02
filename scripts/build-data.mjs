@@ -4,12 +4,21 @@ import { USER_PROPERTIES, USER_CARS } from './user-collection.mjs';
 const catalog = JSON.parse(await fs.readFile('data/catalog.json', 'utf8'));
 const properties = JSON.parse(await fs.readFile('data/properties.json', 'utf8'));
 const large = JSON.parse(await fs.readFile('data/large.json', 'utf8'));
+const carUpgrades = JSON.parse(await fs.readFile('data/car-upgrades.json', 'utf8').catch(() => ({})));
 
 const AIR = new Set(['Planes', 'Helicopters']);
 const WATER = new Set(['Boats']);
 
+// «(Drift Tune)» в каталоге — это не отдельная машина, а дрифт-тюнинг базовой.
+// В выборе их скрываем: вместо них у базовой машины появляется улучшение.
+const DRIFT_SUFFIX = /\s*\(Drift Tune\)\s*$/i;
+const driftIds = new Set();
 const slim = catalog
   .filter((c) => c.name)
+  .filter((c) => {
+    if (DRIFT_SUFFIX.test(c.name)) { driftIds.add(c.id); return false; }
+    return true;
+  })
   .map((c) => ({
     id: c.id,
     n: c.name,
@@ -138,10 +147,28 @@ console.log('catalog', slim.length, 'properties', properties.properties.length);
 console.log('demo', demoProperties.length, 'объектов /', demoVehicles.length, 'машин');
 console.log('user', userProperties.length, 'объектов /', userVehicles.length, 'машин /', totalUserValue.toLocaleString('ru-RU'), '$');
 
+// улучшения конкретных машин: дрифт-тюнинг и тюнинг Хави (HSW)
+const carUpg = {};
+const DRIFT_GROUP = 'Дрифт-тюнинг';
+const HSW_GROUP = 'Тюнинг Хави';
+for (const id of carUpgrades.drift || []) {
+  if (!byId.has(id)) continue;
+  carUpg[id] = carUpg[id] || [];
+  carUpg[id].push({ name: 'Дрифт-тюнинг', price: carUpgrades.driftCost || 200000, group: DRIFT_GROUP });
+}
+for (const [id, price] of Object.entries(carUpgrades.hsw || {})) {
+  if (!byId.has(id)) continue;
+  carUpg[id] = carUpg[id] || [];
+  carUpg[id].push({ name: 'Тюнинг Хави (HSW)', price: Number(price) || 0, group: HSW_GROUP });
+}
+console.log('машин с улучшениями', Object.keys(carUpg).length, '| дрифт', (carUpgrades.drift || []).length, '| HSW', Object.keys(carUpgrades.hsw || {}).length);
+
 const out = [
   '/* Сгенерировано scripts/build-data.mjs. Каталог: GTA Wiki (gta.wiki). */',
   `window.GTA_GROUPS = ${JSON.stringify(GROUPS)};`,
   `window.GTA_CATALOG = ${JSON.stringify(slim)};`,
+  `window.GTA_CAR_UPGRADES = ${JSON.stringify(carUpg)};`,
+  `window.GTA_DRIFT_TUNE_IDS = ${JSON.stringify([...driftIds])};`,
   `window.GTA_PROPERTIES = ${JSON.stringify(catalogProps)};`,
   `window.GTA_TYPE_IMAGES = ${JSON.stringify(typeImages)};`,
   `window.GTA_UPGRADES = ${JSON.stringify(properties.upgrades)};`,
