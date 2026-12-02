@@ -5,13 +5,16 @@ const wt = JSON.parse(await fs.readFile('data/wikitext-vehicles.json', 'utf8'));
 const catalog = JSON.parse(await fs.readFile('data/catalog.json', 'utf8'));
 
 const LARGE_CLASSES = new Set(['Service', 'Military']);
-// «Крупный транспорт» — только то, что докупается функционально через сайты игры
-// (Warstock, Freakshop, DockTease): оперцентры, подлодка, яхта, кислотная лаборатория.
+// «Крупный транспорт» — спецтехника из Warstock/Freakshop/DockTease: оперцентры,
+// подлодка, яхта, кислотная лаборатория и летающий боевой транспорт.
 // Автобусы, грузовики, танки и прочее с колёсами живут в «Машинах».
 const LARGE_EXTRA = [
   'Terrorbyte', 'Avenger', 'Kosatka', 'Brickade 6x6',
   'Galaxy Super Yacht', 'Mobile Operations Center',
+  'Oppressor', 'Oppressor Mk II',
 ];
+// спецтранспорт без докупаемых улучшений — всё равно остаётся в «Крупном»
+const LARGE_ONLY = new Set(['oppressor', 'oppressor-mk-ii']);
 
 const strip = (s) => String(s || '')
   .replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, '')
@@ -142,8 +145,9 @@ const groupFor = (name) => {
 for (const c of catalog) {
   if (!isLarge(c)) continue;
   const curated = CURATED[c.id] || [];
-  // в «Крупный транспорт» попадает только то, что можно докупить функционально
-  if (!curated.length) continue;
+  // в «Крупный транспорт» попадает то, что можно докупить функционально,
+  // либо спецтехника из списка LARGE_ONLY (Oppressor и подобное)
+  if (!curated.length && !LARGE_ONLY.has(c.id)) continue;
   large[c.id] = {
     upgrades: curated.map(([name, price]) => {
       const group = groupFor(name);
