@@ -1513,11 +1513,11 @@
   {
    "id": "331-supply-street",
    "name": "331 Supply Street",
-   "type": "Склад",
+   "type": "Гараж",
    "location": "",
    "price": 135000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 10,
    "page": "331 Supply Street"
   },
   {
