@@ -388,6 +388,29 @@ body.modal-open { overflow: hidden; }
 .property-meta { display: block; color: var(--dim); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
 .property-cap { margin-top: 6px; }
 .property-cap .cap-track { height: 3px; }
+.property-floors { display: flex; flex-wrap: wrap; gap: 3px 6px; margin-top: 5px; }
+.property-floor {
+  font-size: 10.5px;
+  color: var(--dim);
+  background: rgba(255, 79, 163, 0.08);
+  border: 1px solid rgba(255, 79, 163, 0.18);
+  border-radius: 5px;
+  padding: 1px 5px;
+  white-space: nowrap;
+}
+.floor-notes { display: grid; gap: 6px; margin-top: 4px; }
+.floor-note-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 8px; align-items: center; }
+.floor-note-row > span { font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.floor-note-row > input {
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--field, rgba(255, 255, 255, 0.03));
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+}
 
 .property-count {
   flex: none;
