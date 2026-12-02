@@ -87,6 +87,27 @@
   };
   const propertyIcon = (type) => `<svg viewBox="0 0 24 24" aria-hidden="true">${PROPERTY_ICONS[type] || '<path d="M4 20V8l8-4 8 4v12z"/><path d="M9 20v-6h6v6"/>'}</svg>`;
 
+  /* ---- этажи многоуровневых гаражей ----
+     По данным GTA Wiki: у офиса 3 этажа по 20 мест (до 60 машин),
+     у ночного клуба уровни B1–B4 по 10 машин, у аркады один уровень на 10.
+     Этажи нужны только для раскладки — в списке объектов по-прежнему одна строка. */
+  const FLOOR_TYPES = {
+    'Офис': { labels: ['Гараж · этаж 1', 'Гараж · этаж 2', 'Гараж · этаж 3'] },
+    'Ночной клуб': { labels: ['Гараж · уровень B1', 'Гараж · уровень B2', 'Гараж · уровень B3', 'Гараж · уровень B4'] },
+    'Аркада': { labels: ['Гараж'] },
+  };
+  const floorLabels = (p) => (p && FLOOR_TYPES[p.type] ? FLOOR_TYPES[p.type].labels : []);
+  // индекс этажа из сохранения: null — этаж не выбран
+  const vehicleFloor = (v) => {
+    if (v?.floor === undefined || v?.floor === null || v?.floor === '') return null;
+    const n = Number(v.floor);
+    return Number.isFinite(n) ? n : null;
+  };
+  const floorLabelOf = (property, floor) => {
+    const labels = floorLabels(property);
+    return floor === null || floor === undefined || !labels[floor] ? '' : labels[floor];
+  };
+
   /* ---------------- состояние ---------------- */
 
   const normalizeUpgrades = (list) => (Array.isArray(list) ? list : []).map((u) => ({
@@ -132,6 +153,7 @@
         note: String(v?.note || ''),
         addedAt: Number(v?.addedAt) || Date.now() - i * 1000,
         upgrades: normalizeUpgrades(v?.upgrades),
+        floor: vehicleFloor(v),
       };
     });
     return { properties, vehicles };
@@ -469,6 +491,7 @@
       const delay = Math.min(i, 12) * 22;
       const up = (v.upgrades || []).filter((u) => u.bought);
       const upSum = upgradesSum(v.upgrades);
+      const floorText = floorLabelOf(propertyById(v.propertyId), vehicleFloor(v));
       return `
         <article class="car-card" data-car="${esc(v.id)}" tabindex="0" role="button" aria-label="${esc(v.name)}" style="animation-delay:${delay}ms">
           <div class="car-media ${img ? '' : 'is-empty'}">
@@ -483,7 +506,7 @@
             ${up.length ? `<p class="car-upgrades">+${up.length} улучш. · ${fmtCompact(upSum)}</p>` : ''}
             <p class="car-garage">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
-              <b>${esc(propertyName(v))}</b>
+              <b>${esc(propertyName(v))}</b>${floorText ? `<span class="car-floor">${esc(floorText)}</span>` : ''}
             </p>
           </div>
         </article>`;
@@ -613,6 +636,9 @@
     const preset = LARGE[v.catalogId]?.upgrades || [];
     const options = [`<option value="">Без гаража</option>`, ...state.properties.map((prop) =>
       `<option value="${esc(prop.id)}" ${prop.id === v.propertyId ? 'selected' : ''}>${esc(prop.name)}</option>`)].join('');
+    const floorText = floorLabelOf(p, vehicleFloor(v));
+    const floorOptions = floorLabels(p).map((label, i) =>
+      `<option value="${i}" ${vehicleFloor(v) === i ? 'selected' : ''}>${esc(label)}</option>`).join('');
     const bought = (v.upgrades || []).filter((u) => u.bought);
 
     $('#detail-content').innerHTML = `
@@ -625,6 +651,7 @@
         <p class="detail-mfr">${esc(v.manufacturer || 'Неизвестный производитель')}</p>
         <dl class="specs">
           <div><dt>Объект</dt><dd>${esc(p ? p.name : 'Без гаража')}</dd></div>
+          ${floorOptions ? `<div><dt>Этаж</dt><dd>${esc(floorText || 'не указан')}</dd></div>` : ''}
           <div><dt>Стоимость</dt><dd>${fmtMoney(v.price)}</dd></div>
           <div><dt>Номер</dt><dd>${esc(v.plate || '—')}</dd></div>
           <div><dt>Цвет</dt><dd>${v.color ? `<i class="swatch" style="background:${esc(v.color)}"></i>${esc(v.color)}` : '—'}</dd></div>
@@ -640,6 +667,13 @@
           <span>Переместить</span>
           <select id="detail-move">${options}</select>
         </label>
+        ${floorOptions ? `<label class="move-row">
+          <span>Этаж</span>
+          <select id="detail-floor">
+            <option value="">Этаж не указан</option>
+            ${floorOptions}
+          </select>
+        </label>` : ''}
       </div>`;
   }
 
@@ -798,6 +832,7 @@
     $('#catalog-title').textContent = 'Каталог · ' + (g.title || 'транспорт');
     populatePropertySelect($('#catalog-property'), preferredProperty(), true);
     $('#catalog-property-row').hidden = !allowsProperty();
+    syncCatalogFloors();
     renderCatalog();
     updateCatalogSelection();
     openModal('modal-catalog');
@@ -847,14 +882,20 @@
     const c = CAT_BY_ID.get(ui.selected);
     if (!c) return;
     const propertyId = allowsProperty() ? ($('#catalog-property').value || null) : null;
+    const prop = propertyById(propertyId);
+    const floorPick = $('#catalog-floor')?.value;
+    const floor = prop && floorPick !== '' && floorPick !== undefined ? Number(floorPick) : null;
     state.vehicles.push({
       id: uid('v'), catalogId: c.id, name: c.n, manufacturer: c.m, class: c.c, group: c.g,
-      price: c.p || 0, image: c.i, propertyId, plate: '', color: '', note: '',
-      addedAt: Date.now(), upgrades: [],
+      price: c.p || 0, image: c.i, propertyId, floor: Number.isFinite(floor) ? floor : null,
+      plate: '', color: '', note: '', addedAt: Date.now(), upgrades: [],
     });
     saveState();
     renderAll();
-    const where = propertyId ? propertyName({ propertyId }) : (allowsProperty() ? 'Без гаража' : (groupMeta(ui.section).title || ''));
+    const floorText = floorLabelOf(prop, floor);
+    const where = propertyId
+      ? propertyName({ propertyId }) + (floorText ? ' · ' + floorText : '')
+      : (allowsProperty() ? 'Без гаража' : (groupMeta(ui.section).title || ''));
     toast(`${c.n} → ${where}`, { type: 'ok' });
     ui.selected = null;
     updateCatalogSelection();
@@ -1002,6 +1043,29 @@
 
   /* ---------------- форма транспорта ---------------- */
 
+  // список этажей для выпадающего списка: показываем только у многоуровневых гаражей
+  function populateFloorSelect(select, property, selectedFloor) {
+    const labels = floorLabels(property);
+    const row = select?.closest('label');
+    if (!labels.length) {
+      select.innerHTML = '';
+      if (row) row.hidden = true;
+      return false;
+    }
+    select.innerHTML = [`<option value="">Этаж не указан</option>`, ...labels.map((label, i) =>
+      `<option value="${i}" ${selectedFloor === i ? 'selected' : ''}>${esc(label)}</option>`)].join('');
+    if (row) row.hidden = false;
+    return true;
+  }
+
+  // пересчитать этажи, когда в каталоге сменили объект
+  function syncCatalogFloors() {
+    const select = $('#catalog-floor');
+    if (!select) return;
+    const prop = propertyById($('#catalog-property')?.value || '');
+    populateFloorSelect(select, prop, null);
+  }
+
   function populatePropertySelect(select, selectedId, includeNone = true) {
     const options = [];
     if (includeNone) options.push('<option value="">Без гаража</option>');
@@ -1018,6 +1082,14 @@
     const empty = $('#form-preview-empty');
     if (src) { img.src = src; img.hidden = false; empty.hidden = true; }
     else { img.removeAttribute('src'); img.hidden = true; empty.hidden = false; }
+  }
+
+  // пересчитать этажи в форме машины, когда сменили объект
+  function syncFormFloors(keep = null) {
+    const select = $('#form-floor');
+    if (!select) return;
+    const prop = propertyById($('#form-property')?.value || '');
+    populateFloorSelect(select, prop, keep);
   }
 
   function openVehicleForm(id, preset = {}) {
@@ -1043,6 +1115,7 @@
     form.elements.colorText.value = data.color || '#ff4fa3';
     populatePropertySelect($('#form-property'), data.propertyId || '');
     $('#form-property-row').hidden = !allowsProperty();
+    syncFormFloors(vehicleFloor(data));
     setFormImage(data.image || '');
     $('#form-kicker').textContent = v ? 'Редактирование' : 'Новый транспорт';
     $('#form-title').textContent = v ? 'Изменить' : 'Добавить';
@@ -1059,6 +1132,10 @@
     if (!name) { form.elements.name.focus(); toast('Укажите название', { type: 'warn' }); return; }
     const id = form.elements.id.value;
     const colorText = form.elements.colorText.value.trim();
+    const propertyId = form.elements.propertyId.value || null;
+    const floorRaw = form.elements.floor ? form.elements.floor.value : '';
+    const prop = propertyById(propertyId);
+    const floor = prop && floorRaw !== '' ? Number(floorRaw) : null;
     const data = {
       catalogId: form.elements.catalogId.value || null,
       group: form.elements.group.value || 'car',
@@ -1067,7 +1144,8 @@
       class: form.elements.class.value.trim(),
       price: money(form.elements.price),
       image: form.elements.image.value || '',
-      propertyId: form.elements.propertyId.value || null,
+      propertyId,
+      floor: Number.isFinite(floor) ? floor : null,
       plate: form.elements.plate.value.trim().toUpperCase().slice(0, 8),
       color: /^#[0-9a-f]{6}$/i.test(colorText) ? colorText : form.elements.color.value,
       note: form.elements.note.value.trim(),
@@ -1474,6 +1552,8 @@
     });
 
     document.addEventListener('change', (event) => {
+      if (event.target.id === 'catalog-property') { syncCatalogFloors(); return; }
+      if (event.target.id === 'form-property') { syncFormFloors(); return; }
       if (event.target.matches('[data-own]')) {
         const p = propertyById(event.target.dataset.own);
         if (p) { p.owned = event.target.checked; saveState(); renderAll(); toast(p.owned ? `${p.name} — куплен` : `${p.name} — не куплен`, { type: 'ok', duration: 1600 }); }
@@ -1498,8 +1578,23 @@
         const v = vehicleById(currentDetailId);
         if (!v) return;
         v.propertyId = event.target.value || null;
+        // у нового объекта может не быть такого этажа
+        const newProp = propertyById(v.propertyId);
+        const floors = floorLabels(newProp);
+        if (v.floor !== null && (!floors.length || v.floor >= floors.length)) v.floor = null;
         saveState(); renderAll(); renderDetail(v);
-        toast(`Перемещено: ${propertyName(v)}`, { type: 'ok', duration: 2000 });
+        const floorText = floorLabelOf(newProp, v.floor);
+        toast(`Перемещено: ${propertyName(v)}${floorText ? ' · ' + floorText : ''}`, { type: 'ok', duration: 2000 });
+        return;
+      }
+      if (event.target.id === 'detail-floor' && currentDetailId) {
+        const v = vehicleById(currentDetailId);
+        if (!v) return;
+        const raw = event.target.value;
+        v.floor = raw === '' ? null : Number(raw);
+        saveState(); renderAll(); renderDetail(v);
+        const label = floorLabelOf(propertyById(v.propertyId), v.floor);
+        toast(label ? `${v.name} → ${label}` : 'Этаж не указан', { type: 'ok', duration: 1800 });
         return;
       }
       if (event.target.id === 'prop-types') { pick.type = event.target.value; pick.step = 2; renderPropWizard(); return; }

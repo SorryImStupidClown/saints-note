@@ -200,6 +200,10 @@
           <span>Объект</span>
           <select name="propertyId" id="form-property"></select>
         </label>
+        <label class="field" id="form-floor-row" hidden>
+          <span>Этаж</span>
+          <select name="floor" id="form-floor"></select>
+        </label>
         <label class="field">
           <span>Номерной знак</span>
           <input name="plate" placeholder="LS 4EVER" maxlength="8" autocomplete="off">
@@ -256,6 +260,10 @@
       <label class="field field-inline" id="catalog-property-row">
         <span>В гараж</span>
         <select id="catalog-property"></select>
+      </label>
+      <label class="field field-inline" id="catalog-floor-row" hidden>
+        <span>Этаж</span>
+        <select id="catalog-floor"></select>
       </label>
       <button class="btn btn-ghost" data-action="manual-add">Своя машина</button>
       <button class="btn btn-primary" id="catalog-add" disabled>Добавить</button>

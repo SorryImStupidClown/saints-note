@@ -1415,7 +1415,7 @@
    "location": "",
    "price": 1080000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "Elysian Island"
   },
@@ -1426,7 +1426,7 @@
    "location": "",
    "price": 1135000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "LSIA"
   },
@@ -1437,7 +1437,7 @@
    "location": "",
    "price": 1320000,
    "priceMax": 0,
-   "capacity": 30,
+   "capacity": 40,
    "page": "Nightclubs",
    "wikiImage": "Nightclubs-GTAO-Vespucci Canals.png",
    "nameEn": "Vespucci Canals"
@@ -1449,7 +1449,7 @@
    "location": "",
    "price": 1370000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "Cypress Flats"
   },
@@ -1460,7 +1460,7 @@
    "location": "",
    "price": 1440000,
    "priceMax": 0,
-   "capacity": 30,
+   "capacity": 40,
    "page": "Nightclubs",
    "wikiImage": "Nightclubs-GTAO-Mission Row.png",
    "nameEn": "Mission Row"
@@ -1472,7 +1472,7 @@
    "location": "",
    "price": 1500000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "La Mesa"
   },
@@ -1483,7 +1483,7 @@
    "location": "",
    "price": 1525000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "Strawberry"
   },
@@ -1494,7 +1494,7 @@
    "location": "",
    "price": 1645000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "Del Perro"
   },
@@ -1505,7 +1505,7 @@
    "location": "",
    "price": 1670000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "Downtown Vinewood"
   },
@@ -1516,7 +1516,7 @@
    "location": "",
    "price": 1700000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 40,
    "page": "Nightclubs",
    "nameEn": "West Vinewood"
   },
@@ -1527,7 +1527,7 @@
    "location": "",
    "price": 1000000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 60,
    "page": "Offices",
    "nameEn": "Maze Bank West"
   },
@@ -1538,7 +1538,7 @@
    "location": "",
    "price": 2250000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 60,
    "page": "Offices",
    "nameEn": "Arcadius Business Center"
   },
@@ -1549,7 +1549,7 @@
    "location": "",
    "price": 3100000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 60,
    "page": "Offices",
    "nameEn": "Lombank West"
   },
@@ -1560,7 +1560,7 @@
    "location": "",
    "price": 4000000,
    "priceMax": 0,
-   "capacity": 0,
+   "capacity": 60,
    "page": "Offices",
    "nameEn": "Maze Bank Tower"
   },
