@@ -5,6 +5,8 @@ const catalog = JSON.parse(await fs.readFile('data/catalog.json', 'utf8'));
 const properties = JSON.parse(await fs.readFile('data/properties.json', 'utf8'));
 const large = JSON.parse(await fs.readFile('data/large.json', 'utf8'));
 const carUpgrades = JSON.parse(await fs.readFile('data/car-upgrades.json', 'utf8').catch(() => ({})));
+// функциональные улучшения из исследований бункера (оружие, броня, турели)
+const research = JSON.parse(await fs.readFile('data/research-upgrades.json', 'utf8').catch(() => ({})));
 
 const AIR = new Set(['Planes', 'Helicopters']);
 const WATER = new Set(['Boats']);
@@ -161,7 +163,18 @@ for (const [id, price] of Object.entries(carUpgrades.hsw || {})) {
   carUpg[id] = carUpg[id] || [];
   carUpg[id].push({ name: 'Тюнинг Хави (HSW)', price: Number(price) || 0, group: HSW_GROUP });
 }
-console.log('машин с улучшениями', Object.keys(carUpg).length, '| дрифт', (carUpgrades.drift || []).length, '| HSW', Object.keys(carUpgrades.hsw || {}).length);
+// разработки бункера: оружие, броня и турели для боевого транспорта
+const RESEARCH_GROUP = 'Разработки бункера';
+let researchRows = 0;
+for (const [id, list] of Object.entries(research)) {
+  if (!byId.has(id)) continue;
+  carUpg[id] = carUpg[id] || [];
+  for (const u of list) {
+    carUpg[id].push({ name: u.name, price: Number(u.price) || 0, group: u.group || RESEARCH_GROUP });
+    researchRows++;
+  }
+}
+console.log('машин с улучшениями', Object.keys(carUpg).length, '| дрифт', (carUpgrades.drift || []).length, '| HSW', Object.keys(carUpgrades.hsw || {}).length, '| бункер', researchRows);
 
 const out = [
   '/* Сгенерировано scripts/build-data.mjs. Каталог: GTA Wiki (gta.wiki). */',
