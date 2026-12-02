@@ -122,10 +122,17 @@
     }
     return out;
   }
-  const floorNoteOf = (property, floor) =>
-    (floor === null || floor === undefined ? '' : String(property?.floorNotes?.[floor] || ''));
+  const floorNoteOf = (property, floor) => (floor === null || floor === undefined ? '' : String(property?.floorNotes?.[floor] || ''));
   // «Мурьета-Хайтс (спортивные машины)» — скобки только если заметка есть
   const withNote = (title, note) => (note ? `${title} (${note})` : title);
+  // Куда можно поставить транспорт. Предприятия (лаборатории, фермы, склады,
+  // фабрики) и бункер в игре личным транспортом не владеют — в выборе их нет.
+  const NO_VEHICLE_TYPES = new Set([
+    'Производство документов', 'Лаборатория метамфетамина', 'Кокаиновая лаборатория',
+    'Фабрика фальшивых денег', 'Ферма марихуаны', 'Лаборатория',
+    'Фабрика', 'Магазин', 'Мойка', 'Бункер', 'Склад', 'Склад транспорта',
+  ]);
+  const holdsVehicles = (p) => Boolean(p) && !NO_VEHICLE_TYPES.has(p.type);
   // подпись этажа с заметкой: «Гараж · этаж 1 (спорткары)»
   const floorTitleOf = (property, floor) => withNote(floorLabelOf(property, floor), floorNoteOf(property, floor));
 
@@ -1106,7 +1113,8 @@
   function populatePropertySelect(select, selectedId, includeNone = true) {
     const options = [];
     if (includeNone) options.push('<option value="">Без гаража</option>');
-    for (const p of state.properties) {
+    // в выборе только те объекты, куда реально можно поставить транспорт
+    for (const p of state.properties.filter(holdsVehicles)) {
       // «Мурьета-Хайтс (спортивные машины)» — заметка объекта в скобках
       options.push(`<option value="${esc(p.id)}" ${p.id === selectedId ? 'selected' : ''}>${esc(withNote(p.name, p.note))}</option>`);
     }

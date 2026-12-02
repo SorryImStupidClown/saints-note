@@ -1376,17 +1376,6 @@
    "nameEn": "Eclipse Boulevard Garage"
   },
   {
-   "id": "methamphetamine-lab",
-   "name": "Лаборатория метамфетамина",
-   "type": "Лаборатория",
-   "location": "",
-   "price": 910000,
-   "priceMax": 1729000,
-   "capacity": 0,
-   "page": "Methamphetamine Lab",
-   "nameEn": "Methamphetamine Lab"
-  },
-  {
    "id": "vespucci-beach",
    "name": "Веспуччи-Бич",
    "type": "Магазин",
@@ -2157,6 +2146,226 @@
    "capacity": 20,
    "page": "Hangars",
    "nameEn": "Fort Zancudo Hangar A2"
+  },
+  {
+   "id": "mc-grapeseed-docs",
+   "name": "Грейпсид",
+   "nameEn": "Grapeseed",
+   "type": "Производство документов",
+   "location": "",
+   "price": 650000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Document Forgery Office"
+  },
+  {
+   "id": "mc-paleto-bay-docs",
+   "name": "Палето-Бэй",
+   "nameEn": "Paleto Bay",
+   "type": "Производство документов",
+   "location": "",
+   "price": 732000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Document Forgery Office"
+  },
+  {
+   "id": "mc-elysian-island-docs",
+   "name": "Элизиан-Айленд",
+   "nameEn": "Elysian Island",
+   "type": "Производство документов",
+   "location": "",
+   "price": 975000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Document Forgery Office"
+  },
+  {
+   "id": "mc-textile-city-docs",
+   "name": "Текстайл-Сити",
+   "nameEn": "Textile City",
+   "type": "Производство документов",
+   "location": "",
+   "price": 1235000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Document Forgery Office"
+  },
+  {
+   "id": "mc-grand-senora-desert-meth",
+   "name": "Пустыня Гранд-Сенора",
+   "nameEn": "Grand Senora Desert",
+   "type": "Лаборатория метамфетамина",
+   "location": "",
+   "price": 910000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Methamphetamine Lab"
+  },
+  {
+   "id": "mc-paleto-bay-meth",
+   "name": "Палето-Бэй",
+   "nameEn": "Paleto Bay",
+   "type": "Лаборатория метамфетамина",
+   "location": "",
+   "price": 1024800,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Methamphetamine Lab"
+  },
+  {
+   "id": "mc-terminal-meth",
+   "name": "Терминал",
+   "nameEn": "Terminal",
+   "type": "Лаборатория метамфетамина",
+   "location": "",
+   "price": 1365000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Methamphetamine Lab"
+  },
+  {
+   "id": "mc-el-burro-heights-meth",
+   "name": "Эль-Бурро-Хайтс",
+   "nameEn": "El Burro Heights",
+   "type": "Лаборатория метамфетамина",
+   "location": "",
+   "price": 1729000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Methamphetamine Lab"
+  },
+  {
+   "id": "mc-alamo-sea-coke",
+   "name": "Аламо-Си",
+   "nameEn": "Alamo Sea",
+   "type": "Кокаиновая лаборатория",
+   "location": "",
+   "price": 975000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Cocaine Lockup"
+  },
+  {
+   "id": "mc-paleto-bay-coke",
+   "name": "Палето-Бэй",
+   "nameEn": "Paleto Bay",
+   "type": "Кокаиновая лаборатория",
+   "location": "",
+   "price": 1098000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Cocaine Lockup"
+  },
+  {
+   "id": "mc-elysian-island-coke",
+   "name": "Элизиан-Айленд",
+   "nameEn": "Elysian Island",
+   "type": "Кокаиновая лаборатория",
+   "location": "",
+   "price": 1462500,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Cocaine Lockup"
+  },
+  {
+   "id": "mc-morningwood-coke",
+   "name": "Морнингвуд",
+   "nameEn": "Morningwood",
+   "type": "Кокаиновая лаборатория",
+   "location": "",
+   "price": 1852500,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Cocaine Lockup"
+  },
+  {
+   "id": "mc-grand-senora-desert-cash",
+   "name": "Пустыня Гранд-Сенора",
+   "nameEn": "Grand Senora Desert",
+   "type": "Фабрика фальшивых денег",
+   "location": "",
+   "price": 845000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Counterfeit Cash Factory"
+  },
+  {
+   "id": "mc-paleto-bay-cash",
+   "name": "Палето-Бэй",
+   "nameEn": "Paleto Bay",
+   "type": "Фабрика фальшивых денег",
+   "location": "",
+   "price": 951600,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Counterfeit Cash Factory"
+  },
+  {
+   "id": "mc-cypress-flats-cash",
+   "name": "Сайпресс-Флэтс",
+   "nameEn": "Cypress Flats",
+   "type": "Фабрика фальшивых денег",
+   "location": "",
+   "price": 1267500,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Counterfeit Cash Factory"
+  },
+  {
+   "id": "mc-vespucci-canals-cash",
+   "name": "Каналы Веспуччи",
+   "nameEn": "Vespucci Canals",
+   "type": "Фабрика фальшивых денег",
+   "location": "",
+   "price": 1605000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Counterfeit Cash Factory"
+  },
+  {
+   "id": "mc-san-chianski-mountain-range-weed",
+   "name": "Горы Сан-Чиански",
+   "nameEn": "San Chianski Mountain Range",
+   "type": "Ферма марихуаны",
+   "location": "",
+   "price": 715000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Weed Farm"
+  },
+  {
+   "id": "mc-mount-chiliad-weed",
+   "name": "Гора Чилиад",
+   "nameEn": "Mount Chiliad",
+   "type": "Ферма марихуаны",
+   "location": "",
+   "price": 805200,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Weed Farm"
+  },
+  {
+   "id": "mc-elysian-island-weed",
+   "name": "Элизиан-Айленд",
+   "nameEn": "Elysian Island",
+   "type": "Ферма марихуаны",
+   "location": "",
+   "price": 1072500,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Weed Farm"
+  },
+  {
+   "id": "mc-downtown-vinewood-weed",
+   "name": "Центр Вайнвуда",
+   "nameEn": "Downtown Vinewood",
+   "type": "Ферма марихуаны",
+   "location": "",
+   "price": 1358500,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Weed Farm"
   }
  ],
  "upgrades": {
@@ -3344,6 +3553,106 @@
     "price": 0,
     "priceMax": 0,
     "group": "Интерьер"
+   }
+  ],
+  "Производство документов": [
+   {
+    "name": "Оборудование",
+    "price": 550000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Персонал",
+    "price": 195000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Охрана",
+    "price": 285000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   }
+  ],
+  "Ферма марихуаны": [
+   {
+    "name": "Оборудование",
+    "price": 990000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Персонал",
+    "price": 273000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Охрана",
+    "price": 313500,
+    "priceMax": 0,
+    "group": "Улучшения"
+   }
+  ],
+  "Фабрика фальшивых денег": [
+   {
+    "name": "Оборудование",
+    "price": 880000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Персонал",
+    "price": 273000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Охрана",
+    "price": 456000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   }
+  ],
+  "Лаборатория метамфетамина": [
+   {
+    "name": "Оборудование",
+    "price": 1100000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Персонал",
+    "price": 331500,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Охрана",
+    "price": 513000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   }
+  ],
+  "Кокаиновая лаборатория": [
+   {
+    "name": "Оборудование",
+    "price": 935000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Персонал",
+    "price": 390000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Охрана",
+    "price": 570000,
+    "priceMax": 0,
+    "group": "Улучшения"
    }
   ]
  }
