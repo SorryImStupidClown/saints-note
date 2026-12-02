@@ -1,0 +1,170 @@
+{{DISPLAYTITLE:Safehouses in ''Grand Theft Auto Online''}}
+'''Safehouses''' are purchasable properties in {{O}} in which the player is kept safe.
+
+In Safehouses, the player is immune to damage from other players and police. They cannot draw weapons, cannot [[sprint]], and cannot ragdoll.
+
+Safehouses typically provide some form of interaction, such as watching [[Television in GTA V|television]], playing the [[Radio Stations in GTA Online|radio]] (or the Jukebox inside [[Clubhouses]]), as well as changing [[Clothing in GTA Online|clothes]] and managing outfits, showering and sleeping. Some safehouses may also offer [[Drinking|drinks]], such as wine, beer, tequila, and juice to drink, or a bong to take a hit on.
+
+Unlike in {{V}}, sleeping in a safehouse bed in ''GTA Online'' will not advance [[time]], as time in ''GTA Online'' is streamed live, and will not serve as a save point, as the game saves automatically.
+
+==Daily Costs==
+The other main difference in ''GTA Online'' is that owning a property incurs daily fees that are paid automatically from the player's bank account each in-game day that they spend playing the game. These will be listed as 'property and utilities' transactions. These range from [[Money|$]]25 for a low-end [[Dynasty 8]] apartment to several thousand for certain businesses or upgraded properties. Naturally, the more expensive a property is, the higher the fees.
+
+Generally, properties with employees need to be paid a salary on top of the other fees. The most common one is that any property with a garage incurs a $50 daily fee for its [[Garage Mechanic]]. [[Offices]], for example, come with an [[Assistant]], at $300 per day.
+
+Should there be insufficient funds to cover fees, utilities like water and power will be turned off, preventing activities like watching TV or taking showers. Once the fees are paid, services will resume when the next in-game day starts. Paid employees will naturally not work for the player until they can provide the employees' salaries.
+
+==List of Safehouses==
+There are several purchasable properties which serve as safehouses in ''GTA Online'':
+
+===Apartments===
+{{Main|Apartments}}
+Apartments are the most basic type of safehouse which have existed since the game's launch. They are purchasable on Dynasty 8 Real Estate. Apartments appear in several forms, ranging from nondescript low-end rural houses to Penthouse Suites and Stilt Houses.
+
+Apartments feature interactive TV, radio, drinking and drug-taking, sleeping, wardrobes and showering. 
+
+All apartments come with a [[Garages in GTA Online|garage]] which can be used to store personal vehicles. Depending on the tier of apartment, the garage can store two, six or ten [[Personal Vehicles|personal vehicles]], plus up to three bicycles. Apartments (and their Garages) can serve as an optional spawn point for the player when they join ''GTA Online'' sessions.
+
+===Garages===
+{{Main|Garages in GTA Online}}
+Standalone garages are the first purchasable properties available to the ''GTA Online'' player and will act as a safehouse with limited functionality. There is no sleeping, eating, wardrobe or shower, but there will be [[Internet in GTA Online|internet]] access and a radio, and some will have a TV. The player can select them as spawn points when loading into an online session. Garages store two, six or ten personal vehicles, and up to three bicycles. Following the [[GTA Online: Los Santos Drug Wars|Los Santos Drug Wars]] update, a new garage property, the [[Eclipse Boulevard Garage]], can be bought, allowing the player to store 50 personal vehicles, while the property doesn't count towards the limit of Garages and Apartments that the player can own at once.
+
+===Yachts===
+{{Main|Galaxy Super Yacht}}
+The Galaxy Super Yacht was added with the [[GTA Online: Executives and Other Criminals|Executives and Other Criminals]] update, purchasable from [[DockTease]]. It appears as a large static super yacht located off-shore. There are 3 different Yacht models, varying in size, with different vehicles on-board available for usage to the player for free. The yacht features numerous rooms, including a bedroom where the player can sleep and change clothes, as well as several shower rooms. The upper deck features a control room where the player can change the location of the yacht via the yacht's captain, [[Brendan Darcy]]. Beneath the control room deck is the bar, where a [[Yacht Bartender|bar attendant]] greets the player. Drinks are available, as well as a TV and radio.
+
+The player cannot physically pilot the yacht, although the captain can be ordered to moor it at twelve different locations at a cost of $25,000 each time.
+
+===Offices===
+{{Main|Offices}}
+'''Offices''' were added in the [[GTA Online: Further Adventures in Finance and Felony|Further Adventures in Finance and Felony]] update and serve as a headquarters for the player's [[Organizations|Organization]]. They are purchasable on [[Dynasty 8 Executive]]. The player will become a CEO of their organization when purchasing an Office and have full-time access to [[SecuroServ]]'s abilities as an Executive. 
+
+An Office does not act as a safehouse unless the player purchases the optional Accommodation upgrade for an additional $795,000, which allows access to a closed room. Here, the player can sleep, shower and change clothes as with regular Apartments, and set the Office as their spawn point.
+
+===Vehicle Warehouses===
+{{Main|Vehicle Warehouses}}
+'''Vehicle Warehouses''' were added in [[GTA Online: Import/Export|Import/Export]] update and automatically include rudimentary living quarters, including a bed and wardrobe and are available as a safe spawn location. They include an [[Underground Garage]] for storage of owned [[Special Vehicles (Import/Export)|Special Vehicles]].
+
+===Clubhouses===
+{{Main|Clubhouses}}
+'''Clubhouses''' were introduced in the ''[[GTA Online: Bikers]]'' update, purchasable from [[Maze Bank Foreclosures]]. Much like Offices, they are primarily a base to run illicit operations from [[The Open Road]]. They include more recreational functionality, including a [[Sindy|tended]] bar, a [[Darts|playable dartboard]], [[Arm Wrestling]] and the Jukebox.
+
+Unlike the Office, a Clubhouse will include sleeping quarters by default, so it can be used as a safehouse and spawn location with no additional cost. 
+
+===Bunkers===
+{{Main|Bunkers}}
+'''Bunkers''' were added in the ''[[GTA Online: Gunrunning]]'' update, purchasable from Maze Bank Foreclosures, primarily to store the [[Mobile Operations Center]] and research [[Weaponized Vehicles]] and [[:Category:Mk II Weapons|Mk II Weapons]] and run illegal arms trafficking operations via [[Disruption Logistics]].
+
+A $265,000 Personal Quarters upgrade is required to enable the Bunker to act as a safehouse and allow the player to select it as a spawn location. A bed and a wardrobe to change clothes are provided. 
+
+===Hangars===
+{{Main|Hangars}}
+'''Hangars''' were added in the ''[[GTA Online: Smuggler's Run]]'' update, purchasable from Maze Bank Foreclosures. Hangars serve as a location to store and modify personal aircraft and run smuggling operations through [[Free Trade Shipping Co]].
+<!--Cannot remember if there is a default living quarters that is upgraded or starts with none-->
+Living Quarters can be upgraded in two styles: Traditional for $235,000 and Modern for $375,000.
+
+===Facilities===
+{{Main|Facilities}}
+'''Facilities''' were added in the ''[[GTA Online: The Doomsday Heist]]'' update, purchasable from Maze Bank Foreclosures and serve as headquarters for a new [[The Doomsday Heist|series]] of [[Heists in GTA Online|heists]].
+
+By default, a Facility does not act as a safehouse, but the player can spend between $150,000 and $290,000 on three levels of [[Facilities#Sleeping_Quarters|Sleeping Quarters]] upgrades to allow this.
+
+===Nightclubs===
+{{Main|Nightclubs}}
+'''Nightclubs''' were added in the [[GTA Online: After Hours|After Hours]] update, purchasable from Maze Bank Foreclosures. Here, income will generate once per in-game day, depending on the popularity of the establishment. Technicians will also accrue goods from the player's illicit businesses to be stored in the warehouse, which can then be sold. Nightclubs also serve as storage for the [[Terrorbyte]].
+
+Sleeping quarters are included by default, so nightclubs can be used as a safehouse and spawn location with no additional cost.
+
+===Arena Workshop===
+{{Main|Arena Workshop}}
+The '''Arena Workshop''' was added in the [[GTA Online: Arena War|Arena War]] update, purchasable from [[Arenawar]]. It can be used to store personal vehicles {{nd}} either Arena contenders or others in the Workshop and two extra garage floors can optionally be purchased. These vehicles can also be modified by [[Sacha Yetarian]]; if the [[Benny's OMW Mechanic|mechanic]] at [[Benny's Original Motor Works|Benny's]] is hired, lowriders will be able to be modified with lowrider-only options. A weapon expert can also be hired, and Mk II weapons can then be upgraded here as well.
+
+Sleeping Quarters do not come by default, but the players can choose to purchase them for an additional cost of $220,000. The Arena Workshop can then function as a safehouse and a spawn location.
+
+===Master Penthouse===
+{{Main|Master Penthouse}}
+The '''Master Penthouse''' was added as part of [[GTA Online: The Diamond Casino & Resort|The Diamond Casino & Resort]] update, purchasable from [[The Diamond Casino & Resort]]. The Penthouse can be customized with a variety of decorations and room expansions, including a spa, a bar, and a ten-slot garage.
+
+===Arcades===
+{{Main|Arcades}}
+'''Arcades''' were added as part of [[GTA Online: The Diamond Casino Heist|The Diamond Casino Heist]] update, purchasable from Maze Bank Foreclosures. The property's main function is its underground area, which is where [[The Diamond Casino Heist]] can be set up and launched.
+
+Living quarters are a $150,000 optional upgrade to make the property a safehouse.
+
+===Auto Shops===
+{{Main|Auto Shops}}
+'''Auto Shops''' were added as part of the [[GTA Online: Los Santos Tuners|Los Santos Tuners]] update, purchasable from Maze Bank Foreclosures. Players can undertake legitimate [[Auto Shop Service]] work and [[Contracts (mission series)|Contracts]].
+
+Personal Quarters are a $340,000 optional extra to make the property a safehouse.
+
+===Agencies===
+{{Main|Agencies}}
+A '''Celebrity Solution Agency''' is a property added as part of [[GTA Online: The Contract|The Contract]] update, purchasable from Dynasty 8 Executive. Once purchased, it will serve the player as the in-game location of the [[F. Clinton and Partner]] business.
+
+Personal Accomodation is an optional extra for $275,000 to use the property as a safehouse.
+
+===Salvage Yards===
+{{Main|Salvage Yards}}
+'''Salvage Yards''' were added as part of [[GTA Online: The Chop Shop|The Chop Shop]] update, purchasable from Maze Bank Foreclosures. Players can undertake [[Tow Truck Service|Tow Truck Services]] and steal cars from [[Salvage Yard Robberies]].
+
+A Personal Quarters comes with the purchase of the property.
+
+===Bail Offices===
+{{Main|Bail Offices}}
+'''Bail Offices''' were added as part of the [[GTA Online: Bottom Dollar Bounties|Bottom Dollar Bounties]] update, purchasable from Maze Bank Foreclosures. Players can undertake Standard and Most Wanted [[Bounties (Bail Office)|Bounties]].
+
+Personal Quarters are a $295,000 optional extra to make the property a safehouse.
+
+===Garment Factory===
+{{Main|Garment Factory}}
+The '''Garment Factory''' was added as part of the [[GTA Online: Agents of Sabotage|Agents of Sabotage]] update, purchasable from Maze Bank Foreclosures. Players can undertake shadow operations led by [[Pavel]] and former [[Federal Investigation Bureau|FIB]] agent [[Jodi Marshall]].
+
+A Personal Quarters comes with the purchase of the property.
+
+===McKenzie Field Hangar===
+{{Main|McKenzie Field Hangar (GTA Online)}}
+The '''McKenzie Field Hangar''' was added as part of the [[GTA Online: Agents of Sabotage|Agents of Sabotage]] update, purchasable from Maze Bank Foreclosures. Players can undertake [[Oscar Guzman Flies Again]] and [[Arms Trafficking]] missions led by [[Oscar Guzman]].
+
+A Personal Quarters comes with the purchase of the property.
+
+===Hands On Car Wash===
+{{Main|Hands On Car Wash (GTA Online)}}
+The '''Hands On Car Wash''' was added as part of the [[GTA Online: Money Fronts|Money Fronts]] update, purchasable from Maze Bank Foreclosures. Players can undertake [[Mr. Faber Work]], [[Money Laundering]] and [[Car Wash]] services missions led by [[Raf De Angelis]].
+
+A Personal Quarters comes with the purchase of the property.
+
+===Mansions===
+{{Main|Mansions}}
+The '''Mansions''' were added as part of the [[GTA Online: A Safehouse in the Hills|A Safehouse in the Hills]] update, purchasable from [[Prix Luxury Real Estate]]. Players can own up to three Mansions and they come with a 20-slot garage which can be used to store personal vehicles.
+
+A Personal bedroom comes with the purchase of the property.
+
+==Communal Safe Areas==
+===LS Car Meet===
+{{Main|Los Santos Car Meet}}
+The '''LS Car Meet''' is a communal space added in the [[GTA Online: Los Santos Tuners|Los Santos Tuners]] update, which is accessible to all players immediately for free. After a [[Money|$]]50,000 membership is purchased, it can serve as a shared safe spawn location. Unlike most safe spawn locations, there is no personal accommodation inside.
+
+===The Freakshop===
+{{Main|The Freakshop}}
+'''The Freakshop''' is a non-owned space added in the [[GTA Online: Los Santos Drug Wars|Los Santos Drug Wars]] update, which is unlocked by playing [[First Dose 1 - Welcome to the Troupe]]. It can then serve as an individual safe spawn location.
+
+==Unsafe Safehouses==
+===''Kosatka'' Submarine===
+{{Main|Kosatka}}
+Like the Galaxy Superyacht, the '''Kosatka''' (added in [[GTA Online: The Cayo Perico Heist|The Cayo Perico Heist]] update, purchasable from [[Warstock Cache & Carry]]) is a movable maritime vessel that operates as a safehouse of sorts and automatically includes the Captain's quarters as a spawn location. 
+
+However, it should be noted that unlike all other safehouses, the player is not entirely safe inside their ''Kosatka'' as it is destroyable by other players. 
+
+==Trivia==
+*The player was originally able to buy safehouses in the [[Beta Content in GTA V|beta]] version of {{V}}, as seen in a gameplay video. This feature was later made exclusive to {{O}}.
+
+==See Also==
+*[[Properties in GTA Online]] {{nd}} Full list of purchasable properties in {{O}}.
+
+[[pl:Kryjówki w GTA Online]]
+[[ru:Убежища в GTA Online]]
+
+[[Category:Safehouses in GTA Online| ]]
+[[Category:Properties in GTA Online]]
+[[Category:Safehouses]]
+[[Category:Properties]]

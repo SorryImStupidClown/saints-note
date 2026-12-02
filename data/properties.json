@@ -141,44 +141,64 @@
    "page": "Hangars"
   },
   {
-   "id": "0069-cougar-avenue",
-   "name": "0069 Cougar Avenue",
+   "id": "mckenzie-field-hangar",
+   "name": "McKenzie Field Hangar",
+   "type": "Ангар",
+   "location": "",
+   "price": 1475000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "McKenzie Field Hangar (GTA Online)"
+  },
+  {
+   "id": "0069-cougar-avenue-apt-19",
+   "name": "0069 Cougar Avenue, Apt 19",
    "type": "Апартаменты",
    "location": "",
    "price": 112000,
    "priceMax": 0,
-   "capacity": 2,
-   "page": "0069 Cougar Avenue"
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
-   "id": "0112-south-rockford-drive",
-   "name": "0112 South Rockford Drive",
+   "id": "0112-south-rockford-drive-apt-13",
+   "name": "0112 South Rockford Drive, Apt 13",
    "type": "Апартаменты",
    "location": "",
    "price": 80000,
    "priceMax": 0,
-   "capacity": 2,
-   "page": "0112 South Rockford Drive"
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
-   "id": "0115-bay-city-avenue",
-   "name": "0115 Bay City Avenue",
+   "id": "0115-bay-city-avenue-apt-45",
+   "name": "0115 Bay City Avenue, Apt 45",
    "type": "Апартаменты",
    "location": "",
    "price": 150000,
    "priceMax": 0,
-   "capacity": 6,
-   "page": "0115 Bay City Avenue"
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
-   "id": "0184-milton-road",
-   "name": "0184 Milton Road",
+   "id": "0184-milton-road-apt-13",
+   "name": "0184 Milton Road, Apt 13",
    "type": "Апартаменты",
    "location": "",
    "price": 146000,
    "priceMax": 0,
-   "capacity": 6,
-   "page": "0184 Milton Road"
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "0232-paleto-boulevard",
+   "name": "0232 Paleto Boulevard",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 121000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
    "id": "0325-south-rockford-drive",
@@ -187,8 +207,8 @@
    "location": "",
    "price": 137000,
    "priceMax": 0,
-   "capacity": 6,
-   "page": "0325 South Rockford Drive"
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
    "id": "0504-south-mo-milton-drive",
@@ -197,28 +217,98 @@
    "location": "",
    "price": 141000,
    "priceMax": 0,
-   "capacity": 6,
-   "page": "0504 South Mo Milton Drive"
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
-   "id": "0605-spanish-avenue",
-   "name": "0605 Spanish Avenue",
+   "id": "0604-las-lagunas-boulevard-apt-4",
+   "name": "0604 Las Lagunas Boulevard, Apt 4",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 126000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "0605-spanish-avenue-apt-1",
+   "name": "0605 Spanish Avenue, Apt 1",
    "type": "Апартаменты",
    "location": "",
    "price": 128000,
    "priceMax": 0,
-   "capacity": 6,
-   "page": "0605 Spanish Avenue"
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
-   "id": "1237-prosperity-street",
-   "name": "1237 Prosperity Street",
+   "id": "1115-boulevard-del-perro-apt-18",
+   "name": "1115 Boulevard Del Perro, Apt 18",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 93000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "1162-power-street-apt-3",
+   "name": "1162 Power Street, Apt 3",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 130000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "12-sustancia-road",
+   "name": "12 Sustancia Road",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 143000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "1237-prosperity-street-apt-21",
+   "name": "1237 Prosperity Street, Apt 21",
    "type": "Апартаменты",
    "location": "",
    "price": 105000,
    "priceMax": 0,
-   "capacity": 2,
-   "page": "1237 Prosperity Street"
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "140-zancudo-avenue",
+   "name": "140 Zancudo Avenue",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 120000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "1561-san-vitas-street-apt-2",
+   "name": "1561 San Vitas Street, Apt 2",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 99000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "1893-grapeseed-avenue",
+   "name": "1893 Grapeseed Avenue",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 118000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
    "id": "2044-north-conker-avenue",
@@ -228,7 +318,7 @@
    "price": 762000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2044 North Conker Avenue"
+   "page": "Apartments"
   },
   {
    "id": "2045-north-conker-avenue",
@@ -238,17 +328,17 @@
    "price": 727000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2045 North Conker Avenue"
+   "page": "Apartments"
   },
   {
-   "id": "2057-vespucci-boulevard",
-   "name": "2057 Vespucci Boulevard",
+   "id": "2057-vespucci-boulevard-apt-1",
+   "name": "2057 Vespucci Boulevard, Apt 1",
    "type": "Апартаменты",
    "location": "",
    "price": 87000,
    "priceMax": 0,
-   "capacity": 2,
-   "page": "2057 Vespucci Boulevard"
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
    "id": "2113-mad-wayne-thunder-drive",
@@ -258,7 +348,7 @@
    "price": 449000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2113 Mad Wayne Thunder Drive"
+   "page": "Apartments"
   },
   {
    "id": "2117-milton-road",
@@ -268,7 +358,17 @@
    "price": 608000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2117 Milton Road"
+   "page": "Apartments"
+  },
+  {
+   "id": "2143-las-lagunas-boulevard-apt-9",
+   "name": "2143 Las Lagunas Boulevard, Apt 9",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 115000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
   },
   {
    "id": "2862-hillcrest-avenue",
@@ -278,7 +378,7 @@
    "price": 705000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2862 Hillcrest Avenue"
+   "page": "Apartments"
   },
   {
    "id": "2866-hillcrest-avenue",
@@ -288,7 +388,7 @@
    "price": 525000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2866 Hillcrest Avenue"
+   "page": "Apartments"
   },
   {
    "id": "2868-hillcrest-avenue",
@@ -298,7 +398,7 @@
    "price": 672000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2868 Hillcrest Avenue"
+   "page": "Apartments"
   },
   {
    "id": "2874-hillcrest-avenue",
@@ -308,7 +408,37 @@
    "price": 571000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "2874 Hillcrest Avenue"
+   "page": "Apartments"
+  },
+  {
+   "id": "3-alta-street-tower-apt-10",
+   "name": "3 Alta Street Tower, Apt 10",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 217000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "3-alta-street-tower-apt-57",
+   "name": "3 Alta Street Tower, Apt 57",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 223000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "331-supply-street",
+   "name": "331 Supply Street",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 135000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "331 Supply Street"
   },
   {
    "id": "3655-wild-oats-drive",
@@ -318,7 +448,7 @@
    "price": 800000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "3655 Wild Oats Drive"
+   "page": "Apartments"
   },
   {
    "id": "3677-whispymound-drive",
@@ -328,37 +458,297 @@
    "price": 478000,
    "priceMax": 0,
    "capacity": 10,
-   "page": "3677 Whispymound Drive"
+   "page": "Apartments"
   },
   {
-   "id": "eclipse-towers",
-   "name": "Eclipse Towers",
+   "id": "4-hangman-avenue",
+   "name": "4 Hangman Avenue",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 175000,
+   "priceMax": 0,
+   "capacity": 6,
+   "page": "4 Hangman Avenue"
+  },
+  {
+   "id": "4-integrity-way-apt-28",
+   "name": "4 Integrity Way, Apt. 28",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 476000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "4-integrity-way-apt-30",
+   "name": "4 Integrity Way, Apt. 30",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 235000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "4-integrity-way-apt-35",
+   "name": "4 Integrity Way, Apt. 35",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 247000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "4401-procopio-drive",
+   "name": "4401 Procopio Drive",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 165000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "4584-procopio-drive",
+   "name": "4584 Procopio Drive",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 155000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "del-perro-heights-apt-20",
+   "name": "Del Perro Heights, Apt 20",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 205000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "del-perro-heights-apt-7",
+   "name": "Del Perro Heights, Apt 7",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 200000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "del-perro-heights-apt-4",
+   "name": "Del Perro Heights, Apt. 4",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 468000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "dream-tower-apt-15",
+   "name": "Dream Tower, Apt 15",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 134000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "eclipse-towers-apt-31",
+   "name": "Eclipse Towers, Apt 31",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 400000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "eclipse-towers-apt-40",
+   "name": "Eclipse Towers, Apt 40",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 391000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "eclipse-towers-apt-5",
+   "name": "Eclipse Towers, Apt 5",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 382000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "eclipse-towers-apt-9",
+   "name": "Eclipse Towers, Apt 9",
    "type": "Апартаменты",
    "location": "",
    "price": 373000,
-   "priceMax": 1100000,
+   "priceMax": 0,
    "capacity": 10,
-   "page": "Eclipse Towers"
+   "page": "Apartments"
   },
   {
-   "id": "richards-majestic",
-   "name": "Richards Majestic",
+   "id": "eclipse-towers-apt-3",
+   "name": "Eclipse Towers, Apt. 3",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 500000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "eclipse-towers-penthouse-suite-1",
+   "name": "Eclipse Towers, Penthouse Suite 1",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 985000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "eclipse-towers-penthouse-suite-2",
+   "name": "Eclipse Towers, Penthouse Suite 2",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 905000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "eclipse-towers-penthouse-suite-3",
+   "name": "Eclipse Towers, Penthouse Suite 3",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 1100000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "richards-majestic-apt-4",
+   "name": "Richards Majestic Apt. 4",
    "type": "Апартаменты",
    "location": "",
    "price": 241000,
-   "priceMax": 484000,
+   "priceMax": 0,
    "capacity": 10,
-   "page": "Richards Majestic"
+   "page": "Apartments"
   },
   {
-   "id": "weazel-plaza",
-   "name": "Weazel Plaza",
+   "id": "richards-majestic-apt-51",
+   "name": "Richards Majestic, Apt 51",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 253000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "richards-majestic-apt-2",
+   "name": "Richards Majestic, Apt. 2",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 484000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "the-royale-apt-19",
+   "name": "The Royale, Apt 19",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 125000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "tinsel-towers-apt-29",
+   "name": "Tinsel Towers, Apt 29",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 286000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "tinsel-towers-apt-45",
+   "name": "Tinsel Towers, Apt 45",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 270000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "tinsel-towers-apt-42",
+   "name": "Tinsel Towers, Apt. 42",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 492000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "weazel-plaza-apt-101",
+   "name": "Weazel Plaza, Apt 101",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 335000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "weazel-plaza-apt-26",
+   "name": "Weazel Plaza, Apt 26",
    "type": "Апартаменты",
    "location": "",
    "price": 304000,
-   "priceMax": 335000,
+   "priceMax": 0,
    "capacity": 10,
-   "page": "Weazel Plaza"
+   "page": "Apartments"
+  },
+  {
+   "id": "weazel-plaza-apt-70",
+   "name": "Weazel Plaza, Apt 70",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 319000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "arena-workshop",
+   "name": "Arena Workshop",
+   "type": "Арена",
+   "location": "",
+   "price": 995000,
+   "priceMax": 4365000,
+   "capacity": 10,
+   "page": "Arena Workshop"
   },
   {
    "id": "eight-bit-vinewood",
@@ -921,126 +1311,6 @@
    "page": "Unit 76 Greenwich Parkway"
   },
   {
-   "id": "0232-paleto-boulevard",
-   "name": "0232 Paleto Boulevard",
-   "type": "Дом",
-   "location": "",
-   "price": 121000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "0232 Paleto Boulevard"
-  },
-  {
-   "id": "12-sustancia-road",
-   "name": "12 Sustancia Road",
-   "type": "Дом",
-   "location": "",
-   "price": 143000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "12 Sustancia Road"
-  },
-  {
-   "id": "140-zancudo-avenue",
-   "name": "140 Zancudo Avenue",
-   "type": "Дом",
-   "location": "",
-   "price": 121000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "140 Zancudo Avenue"
-  },
-  {
-   "id": "1893-grapeseed-avenue",
-   "name": "1893 Grapeseed Avenue",
-   "type": "Дом",
-   "location": "",
-   "price": 118000,
-   "priceMax": 0,
-   "capacity": 2,
-   "page": "1893 Grapeseed Avenue"
-  },
-  {
-   "id": "331-supply-street",
-   "name": "331 Supply Street",
-   "type": "Дом",
-   "location": "",
-   "price": 135000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "331 Supply Street"
-  },
-  {
-   "id": "4-hangman-avenue",
-   "name": "4 Hangman Avenue",
-   "type": "Дом",
-   "location": "",
-   "price": 175000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "4 Hangman Avenue"
-  },
-  {
-   "id": "4401-procopio-drive",
-   "name": "4401 Procopio Drive",
-   "type": "Дом",
-   "location": "",
-   "price": 165000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "4401 Procopio Drive"
-  },
-  {
-   "id": "4584-procopio-drive",
-   "name": "4584 Procopio Drive",
-   "type": "Дом",
-   "location": "",
-   "price": 155000,
-   "priceMax": 0,
-   "capacity": 6,
-   "page": "4584 Procopio Drive"
-  },
-  {
-   "id": "arena-workshop",
-   "name": "Arena Workshop",
-   "type": "Дом",
-   "location": "",
-   "price": 995000,
-   "priceMax": 4365000,
-   "capacity": 10,
-   "page": "Arena Workshop"
-  },
-  {
-   "id": "darnell-bros-garment-factory",
-   "name": "Darnell Bros. Garment Factory",
-   "type": "Дом",
-   "location": "",
-   "price": 2350000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Darnell Bros."
-  },
-  {
-   "id": "garment-factory",
-   "name": "Garment Factory",
-   "type": "Дом",
-   "location": "",
-   "price": 2350000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "Garment Factory"
-  },
-  {
-   "id": "mckenzie-field-hangar",
-   "name": "McKenzie Field Hangar",
-   "type": "Дом",
-   "location": "",
-   "price": 1475000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "McKenzie Field Hangar (GTA Online)"
-  },
-  {
    "id": "methamphetamine-lab",
    "name": "Methamphetamine Lab",
    "type": "Лаборатория",
@@ -1541,6 +1811,16 @@
    "page": "Vehicle Warehouses"
   },
   {
+   "id": "darnell-bros-garment-factory",
+   "name": "Darnell Bros. Garment Factory",
+   "type": "Фабрика",
+   "location": "",
+   "price": 2350000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Darnell Bros."
+  },
+  {
    "id": "grand-senora-desert",
    "name": "Grand Senora Desert",
    "type": "Фасилити",
@@ -1632,212 +1912,310 @@
   }
  ],
  "upgrades": {
-  "Агентство": [
+  "Байк-клуб": [
    {
-    "name": "Art",
-    "price": 195000,
+    "name": "Wall Style A",
+    "price": 74000,
     "priceMax": 0,
-    "group": "Искусство"
+    "group": "Интерьер"
    },
    {
-    "name": "Wallpaper",
-    "price": 187500,
+    "name": "Wall Style B",
+    "price": 138000,
     "priceMax": 0,
-    "group": "Обои"
+    "group": "Интерьер"
    },
    {
-    "name": "Vehicle Workshop",
-    "price": 800000,
+    "name": "Wall Hanging A",
+    "price": 45000,
+    "priceMax": 0,
+    "group": "Стена"
+   },
+   {
+    "name": "Wall Hanging B",
+    "price": 98000,
+    "priceMax": 0,
+    "group": "Стена"
+   },
+   {
+    "name": "Furniture Option A",
+    "price": 81000,
+    "priceMax": 0,
+    "group": "Мебель"
+   },
+   {
+    "name": "Furniture Option B",
+    "price": 164000,
+    "priceMax": 0,
+    "group": "Мебель"
+   },
+   {
+    "name": "Mural 1",
+    "price": 80000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 2",
+    "price": 86500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 3",
+    "price": 93000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 4",
+    "price": 99500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 5",
+    "price": 106000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 6",
+    "price": 112500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 7",
+    "price": 119000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 8",
+    "price": 132000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 9",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Эмблема",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Название и шрифт",
+    "price": 33500,
+    "priceMax": 0,
+    "group": "Название клуба"
+   },
+   {
+    "name": "Gun Locker",
+    "price": 320000,
+    "priceMax": 0,
+    "group": "Оружейный шкаф"
+   },
+   {
+    "name": "Custom Bike Shop",
+    "price": 530000,
     "priceMax": 0,
     "group": "Мастерская"
    }
   ],
-  "Аркада": [
+  "Бункер": [
    {
-    "name": "Total Focus",
+    "name": "Option 1",
     "price": 175000,
     "priceMax": 0,
     "group": "Интерьер"
    },
    {
-    "name": "Take a Shine",
+    "name": "Option 2",
+    "price": 215000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Option 3",
     "price": 290000,
     "priceMax": 0,
     "group": "Интерьер"
    },
    {
-    "name": "Exposed Hipster",
-    "price": 470000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Naked",
-    "price": 25000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Pixelated Thought",
-    "price": 50500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Racing Stripes",
-    "price": 56000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Spray Forever",
-    "price": 61500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "So Kawaii",
-    "price": 68000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Another Realm",
-    "price": 76000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Wireframed",
-    "price": 86000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "All The Colors",
-    "price": 96000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "O Edgy",
-    "price": 107500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "The Lab",
-    "price": 78000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Scale Up",
-    "price": 86000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Intergalactic",
-    "price": 94500,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Yay Rainbow",
-    "price": 104500,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Thunderclap",
-    "price": 117000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Understated Stars",
-    "price": 132000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Super Fun Playthings",
-    "price": 148000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Prim and Proper",
-    "price": 165000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Emulator",
-    "price": 107500,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "Crotch Rocket",
-    "price": 128000,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "Game Over",
-    "price": 149000,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "BFFL",
-    "price": 171000,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "Mighty Sword",
-    "price": 201000,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "LS Nights",
-    "price": 240500,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "Penetrator",
-    "price": 280000,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "Adult Content",
-    "price": 320000,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
     "name": "Personal Quarters",
-    "price": 150000,
+    "price": 265000,
     "priceMax": 0,
     "group": "Личные апартаменты"
    },
    {
-    "name": "High Score Screens",
-    "price": 295000,
+    "name": "Black",
+    "price": 740000,
     "priceMax": 0,
-    "group": "Экраны"
+    "group": "Тир"
    },
    {
-    "name": "Garage",
-    "price": 215000,
+    "name": "White",
+    "price": 845000,
     "priceMax": 0,
-    "group": "Гараж"
+    "group": "Тир"
+   },
+   {
+    "name": "Gun Locker",
+    "price": 175000,
+    "priceMax": 0,
+    "group": "Оружейный шкаф"
+   },
+   {
+    "name": "Caddy 1",
+    "price": 85000,
+    "priceMax": 0,
+    "group": "Транспорт"
+   },
+   {
+    "name": "Caddy 2",
+    "price": 120000,
+    "priceMax": 0,
+    "group": "Транспорт"
+   }
+  ],
+  "Фасилити": [
+   {
+    "name": "Utility",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Expertise",
+    "price": 187500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Altitude",
+    "price": 225000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Power",
+    "price": 262500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Authority",
+    "price": 300000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Influence",
+    "price": 337500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Order",
+    "price": 375000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Empire",
+    "price": 412500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Supremacy",
+    "price": 450000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Вариант 1",
+    "price": 65000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 2",
+    "price": 77000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 3",
+    "price": 90500,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 4",
+    "price": 106500,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 5",
+    "price": 124000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Utility",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Лаунж"
+   },
+   {
+    "name": "Prestige",
+    "price": 186500,
+    "priceMax": 0,
+    "group": "Лаунж"
+   },
+   {
+    "name": "Premier",
+    "price": 245000,
+    "priceMax": 0,
+    "group": "Лаунж"
+   },
+   {
+    "name": "Utility",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Спальня"
+   },
+   {
+    "name": "Prestige",
+    "price": 235000,
+    "priceMax": 0,
+    "group": "Спальня"
+   },
+   {
+    "name": "Premier",
+    "price": 290000,
+    "priceMax": 0,
+    "group": "Спальня"
+   },
+   {
+    "name": "Orbital Cannon",
+    "price": 900000,
+    "priceMax": 0,
+    "group": "Орбитальная пушка"
+   },
+   {
+    "name": "Security Room",
+    "price": 775000,
+    "priceMax": 0,
+    "group": "Комната безопасности"
    }
   ],
   "Автомастерская": [
@@ -1897,137 +2275,351 @@
    },
    {
     "name": "Hot Rod",
-    "price": 25000,
+    "price": 0,
     "priceMax": 0,
-    "group": "Emblem"
+    "group": "Эмблема"
    },
    {
     "name": "Americana",
-    "price": 62000,
+    "price": 0,
     "priceMax": 0,
-    "group": "Emblem"
+    "group": "Эмблема"
    },
    {
     "name": "Euro",
-    "price": 68500,
+    "price": 0,
     "priceMax": 0,
-    "group": "Emblem"
+    "group": "Эмблема"
    },
    {
     "name": "Modern",
-    "price": 75500,
+    "price": 0,
     "priceMax": 0,
-    "group": "Emblem"
+    "group": "Эмблема"
    },
    {
     "name": "JPN",
-    "price": 85000,
+    "price": 0,
     "priceMax": 0,
-    "group": "Emblem"
+    "group": "Эмблема"
    },
    {
     "name": "Joystick",
-    "price": 104500,
+    "price": 0,
     "priceMax": 0,
-    "group": "Emblem"
+    "group": "Эмблема"
+   },
+   {
+    "name": "Tint",
+    "price": 187500,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Car Lift",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Подъёмник"
    },
    {
     "name": "Staff",
-    "price": 385000,
+    "price": 0,
     "priceMax": 0,
     "group": "Персонал"
-   },
-   {
-    "name": "Extras",
-    "price": 340000,
-    "priceMax": 0,
-    "group": "Оснащение"
-   },
-   {
-    "name": "Membership (if not bought in the LS Car Meet)",
-    "price": 50000,
-    "priceMax": 0,
-    "group": "Car Lift"
    }
   ],
-  "Бункер": [
+  "Аркада": [
    {
-    "name": "Bunker Style",
+    "name": "Total Focus",
     "price": 175000,
-    "priceMax": 290000,
+    "priceMax": 0,
     "group": "Интерьер"
    },
    {
+    "name": "Take a Shine",
+    "price": 290000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Exposed Hipster",
+    "price": 470000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Naked",
+    "price": 25000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Pixelated Thought",
+    "price": 50500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Racing Stripes",
+    "price": 56000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Spray Forever",
+    "price": 61500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "So Kawaii",
+    "price": 68000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Another Realm",
+    "price": 76000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "The Lab",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Scale Up",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Emulator",
+    "price": 107500,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
     "name": "Personal Quarters",
-    "price": 265000,
+    "price": 150000,
     "priceMax": 0,
     "group": "Личные апартаменты"
    },
    {
-    "name": "Shooting Range",
-    "price": 50000,
-    "priceMax": 845000,
-    "group": "Тир"
-   },
-   {
-    "name": "Gun Locker",
-    "price": 175000,
+    "name": "High Score Screens",
+    "price": 295000,
     "priceMax": 0,
-    "group": "Оружейный шкаф"
+    "group": "Экраны"
    },
    {
-    "name": "Transportation",
-    "price": 85000,
-    "priceMax": 120000,
-    "group": "Транспорт"
+    "name": "Garage",
+    "price": 215000,
+    "priceMax": 0,
+    "group": "Гараж"
    }
   ],
-  "Байк-клуб": [
+  "Агентство": [
    {
-    "name": "Mural",
-    "price": 86500,
-    "priceMax": 150000,
-    "group": "Мурал"
+    "name": "Power & Money",
+    "price": 195000,
+    "priceMax": 0,
+    "group": "Искусство"
    },
    {
-    "name": "Style",
-    "price": 45000,
-    "priceMax": 164000,
-    "group": "Интерьер"
+    "name": "Pop & Hype",
+    "price": 265000,
+    "priceMax": 0,
+    "group": "Искусство"
    },
    {
-    "name": "Gun Locker",
-    "price": 320000,
+    "name": "Loyalty & Respect",
+    "price": 340000,
     "priceMax": 0,
-    "group": "Оружейный шкаф"
-   }
-  ],
-  "Фасилити": [
+    "group": "Искусство"
+   },
    {
-    "name": "Facility Style",
-    "price": 150000,
+    "name": "Floral",
+    "price": 187500,
     "priceMax": 0,
-    "group": "Интерьер"
+    "group": "Обои"
+   },
+   {
+    "name": "Marble",
+    "price": 208500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Geometric",
+    "price": 232500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Designer",
+    "price": 259500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Presidential",
+    "price": 286500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Exotic",
+    "price": 322500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Tiled",
+    "price": 360000,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Organic",
+    "price": 400500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Royal",
+    "price": 442500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Charcoal",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Sage",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Green",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Gray",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Purple",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Red",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Brown",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Ash",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Moss",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Armory",
+    "price": 720000,
+    "priceMax": 0,
+    "group": "Арсенал"
+   },
+   {
+    "name": "Accommodation",
+    "price": 275000,
+    "priceMax": 0,
+    "group": "Жилые помещения"
+   },
+   {
+    "name": "Vehicle Workshop",
+    "price": 800000,
+    "priceMax": 0,
+    "group": "Мастерская"
    }
   ],
   "Ночной клуб": [
    {
-    "name": "Nightclub Style",
+    "name": "Concrete",
     "price": 175000,
     "priceMax": 0,
     "group": "Интерьер"
    },
    {
-    "name": "Light Rig",
-    "price": 88000,
+    "name": "Possibilities",
+    "price": 225000,
     "priceMax": 0,
-    "group": "Световое оборудование"
+    "group": "Интерьер"
    },
    {
-    "name": "Nightclub Name",
+    "name": "Opulence",
+    "price": 300000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Cathedral",
+    "price": 88000,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Lightning Storm",
+    "price": 140000,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Surge",
+    "price": 217500,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Dazzle",
+    "price": 295000,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Название и шрифт",
     "price": 33500,
     "priceMax": 0,
     "group": "Название клуба"
+   },
+   {
+    "name": "2 Girls",
+    "price": 213500,
+    "priceMax": 0,
+    "group": "Танцоры"
    },
    {
     "name": "2 Boys",
@@ -2048,6 +2640,18 @@
     "group": "Сухой лёд"
    },
    {
+    "name": "B2–B5",
+    "price": 1702550,
+    "priceMax": 0,
+    "group": "Склад (этажи)"
+   },
+   {
+    "name": "B2–B4",
+    "price": 441350,
+    "priceMax": 0,
+    "group": "Гараж (этажи)"
+   },
+   {
     "name": "Equipment Upgrade",
     "price": 1425000,
     "priceMax": 0,
@@ -2057,13 +2661,179 @@
     "name": "Staff Upgrade",
     "price": 475000,
     "priceMax": 0,
-    "group": "Улучшения"
+    "group": "Персонал"
    },
    {
     "name": "Security Upgrade",
     "price": 695000,
     "priceMax": 0,
-    "group": "Улучшения"
+    "group": "Безопасность"
+   }
+  ],
+  "Свалка": [
+   {
+    "name": "Gray",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Red",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Blue",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Orange",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Yellow",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Green",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Pink",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Teal",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Dark Gray",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Get Trade Rates",
+    "price": 450000,
+    "priceMax": 0,
+    "group": "Тарифы"
+   },
+   {
+    "name": "Tow Truck",
+    "price": 1100000,
+    "priceMax": 0,
+    "group": "Эвакуатор"
+   },
+   {
+    "name": "Wall Safe",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Эвакуатор"
+   },
+   {
+    "name": "Staff",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Персонал"
+   }
+  ],
+  "Ангар": [
+   {
+    "name": "Style 1",
+    "price": 90000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 2",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 3",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 4",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 5",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 6",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 1",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Освещение"
+   },
+   {
+    "name": "Style 2",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Освещение"
+   },
+   {
+    "name": "Style 1",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Style 2",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Style 3",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Office Furniture",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Мебель"
+   },
+   {
+    "name": "Modern",
+    "price": 140000,
+    "priceMax": 0,
+    "group": "Жилые помещения"
+   },
+   {
+    "name": "Workshop",
+    "price": 1150000,
+    "priceMax": 0,
+    "group": "Мастерская"
    }
   ],
   "Офис": [
@@ -2116,10 +2886,82 @@
     "group": "Интерьер"
    },
    {
-    "name": "Organization name",
+    "name": "Interior 1",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Гараж — интерьер"
+   },
+   {
+    "name": "Interior 2",
+    "price": 285000,
+    "priceMax": 0,
+    "group": "Гараж — интерьер"
+   },
+   {
+    "name": "Interior 3",
+    "price": 415000,
+    "priceMax": 0,
+    "group": "Гараж — интерьер"
+   },
+   {
+    "name": "Interior 4",
+    "price": 500000,
+    "priceMax": 0,
+    "group": "Гараж — интерьер"
+   },
+   {
+    "name": "Lighting 1",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Гараж — свет"
+   },
+   {
+    "name": "Lighting 2",
+    "price": 81500,
+    "priceMax": 0,
+    "group": "Гараж — свет"
+   },
+   {
+    "name": "Lighting 3",
+    "price": 85000,
+    "priceMax": 0,
+    "group": "Гараж — свет"
+   },
+   {
+    "name": "Signage 1",
     "price": 50000,
     "priceMax": 0,
-    "group": "Оснащение"
+    "group": "Гараж — вывески"
+   },
+   {
+    "name": "Signage 2",
+    "price": 62500,
+    "priceMax": 0,
+    "group": "Гараж — вывески"
+   },
+   {
+    "name": "Signage 3",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Гараж — вывески"
+   },
+   {
+    "name": "Floor 1",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Гараж — пол"
+   },
+   {
+    "name": "Floor 2",
+    "price": 120000,
+    "priceMax": 0,
+    "group": "Гараж — пол"
+   },
+   {
+    "name": "Floor 3",
+    "price": 132500,
+    "priceMax": 0,
+    "group": "Гараж — пол"
    },
    {
     "name": "Money Safe",
@@ -2134,314 +2976,42 @@
     "group": "Оснащение"
    },
    {
-    "name": "Accomodation",
+    "name": "Accommodation",
     "price": 795000,
     "priceMax": 0,
     "group": "Оснащение"
    },
    {
-    "name": "Interior 1",
-    "price": 150000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Interior 2",
-    "price": 285000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Interior 3",
-    "price": 415000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Interior 4",
-    "price": 500000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Lighting 1",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 2",
-    "price": 81500,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 3",
-    "price": 85000,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 4",
-    "price": 87500,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 5",
-    "price": 92500,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 6",
-    "price": 99500,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 7",
-    "price": 105000,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 8",
-    "price": 127500,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Lighting 9",
-    "price": 150000,
-    "priceMax": 0,
-    "group": "Освещение"
-   },
-   {
-    "name": "Signage 1",
+    "name": "Название",
     "price": 50000,
     "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 2",
-    "price": 62500,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 3",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 4",
-    "price": 87500,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 5",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 6",
-    "price": 132500,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 7",
-    "price": 165000,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 8",
-    "price": 197500,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Signage 9",
-    "price": 250000,
-    "priceMax": 0,
-    "group": "Вывески"
-   },
-   {
-    "name": "Floor 1",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 2",
-    "price": 120000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 3",
-    "price": 132500,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 4",
-    "price": 145000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 5",
-    "price": 157500,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 6",
-    "price": 170000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 7",
-    "price": 182500,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 8",
-    "price": 195000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 9",
-    "price": 207500,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 10",
-    "price": 220000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 11",
-    "price": 245000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 12",
-    "price": 270000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 13",
-    "price": 295000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 14",
-    "price": 320000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 15",
-    "price": 345000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 16",
-    "price": 370000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 17",
-    "price": 395000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 18",
-    "price": 420000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 19",
-    "price": 465000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   },
-   {
-    "name": "Floor 20",
-    "price": 500000,
-    "priceMax": 0,
-    "group": "Автомастерская"
-   }
-  ],
-  "Свалка": [
-   {
-    "name": "Red",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Опции"
-   },
-   {
-    "name": "Tow Truck Beater",
-    "price": 650000,
-    "priceMax": 0,
-    "group": "Tow Truck"
-   },
-   {
-    "name": "Wall Safe",
-    "price": 250000,
-    "priceMax": 0,
-    "group": "Tow Truck"
-   },
-   {
-    "name": "Staff",
-    "price": 625000,
-    "priceMax": 0,
-    "group": "Персонал"
+    "group": "Название организации"
    }
   ],
   "Склад": [
    {
     "name": "Armor Upgrade",
-    "price": 230000,
+    "price": 0,
     "priceMax": 0,
-    "group": "Delivery Vehicle Upgrades"
+    "group": "Транспорт"
    },
    {
     "name": "Bulletproof Tires",
-    "price": 95000,
+    "price": 0,
     "priceMax": 0,
-    "group": "Delivery Vehicle Upgrades"
+    "group": "Транспорт"
    },
    {
     "name": "Jammer Upgrade",
-    "price": 300000,
+    "price": 0,
     "priceMax": 0,
-    "group": "Delivery Vehicle Upgrades"
+    "group": "Транспорт"
    },
    {
     "name": "Speed Upgrade",
-    "price": 170000,
+    "price": 0,
     "priceMax": 0,
-    "group": "Delivery Vehicle Upgrades"
+    "group": "Транспорт"
    }
   ],
   "Склад транспорта": [
@@ -2464,54 +3034,44 @@
     "group": "Интерьер"
    }
   ],
-  "Ангар": [
+  "Офис залога": [
    {
-    "name": "Hangar Style",
-    "price": 90000,
-    "priceMax": 320000,
+    "name": "Personal Quarters",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Личные апартаменты"
+   },
+   {
+    "name": "Gun Locker",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Оружейный шкаф"
+   },
+   {
+    "name": "Дополнительный агент",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Агенты"
+   },
+   {
+    "name": "Armor Plating",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Бронирование Burrito"
+   }
+  ],
+  "Апартаменты": [
+   {
+    "name": "Стандартный интерьер",
+    "price": 0,
+    "priceMax": 0,
     "group": "Интерьер"
    },
    {
-    "name": "Hangar Style 7 (4 styles)",
-    "price": 50000,
-    "priceMax": 95000,
-    "group": "Освещение"
-   },
-   {
-    "name": "Hangar Style 8 (4 styles)",
-    "price": 50000,
-    "priceMax": 95000,
-    "group": "Освещение"
-   },
-   {
-    "name": "Hangar Style 9 (4 styles)",
-    "price": 50000,
-    "priceMax": 95000,
-    "group": "Освещение"
-   },
-   {
-    "name": "Floor Graphics",
-    "price": 50000,
-    "priceMax": 200000,
-    "group": "Графика"
-   },
-   {
-    "name": "Office Furniture",
-    "price": 100000,
-    "priceMax": 280000,
-    "group": "Мебель"
-   },
-   {
-    "name": "Modern",
-    "price": 140000,
-    "priceMax": 375000,
-    "group": "Жилые помещения"
-   },
-   {
-    "name": "Workshop",
-    "price": 1150000,
+    "name": "Обновлённый интерьер",
+    "price": 0,
     "priceMax": 0,
-    "group": "Мастерская"
+    "group": "Интерьер"
    }
   ]
  }

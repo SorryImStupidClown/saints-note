@@ -1,0 +1,1690 @@
+{
+ "Байк-клуб": {
+  "Мурал": {
+   "single": true,
+   "variants": [
+    {
+     "name": "#",
+     "price": 86500
+    }
+   ]
+  },
+  "Интерьер": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Wall Hanging A: *",
+     "price": 45000
+    },
+    {
+     "name": "Wall Style A: *",
+     "price": 74000
+    },
+    {
+     "name": "Furniture Option A: *",
+     "price": 81000
+    },
+    {
+     "name": "Wall Hanging B",
+     "price": 98000
+    },
+    {
+     "name": "Wall Style B",
+     "price": 138000
+    },
+    {
+     "name": "Furniture Option B",
+     "price": 164000
+    }
+   ]
+  },
+  "Эмблема": {
+   "single": false,
+   "variants": [
+    {
+     "name": "#MC Eagle: *",
+     "price": 50000
+    },
+    {
+     "name": "#Lighting Skull",
+     "price": 51500
+    },
+    {
+     "name": "#Clover with Skull",
+     "price": 53000
+    },
+    {
+     "name": "#Flaming Brass Knuckles",
+     "price": 54500
+    },
+    {
+     "name": "#Uptown Riders emblem",
+     "price": 56000
+    },
+    {
+     "name": "#Fox and Baseball Bats",
+     "price": 57500
+    },
+    {
+     "name": "#City Sunset and Thunder Ray",
+     "price": 59000
+    },
+    {
+     "name": "#Pair of Dice",
+     "price": 60500
+    },
+    {
+     "name": "#Mod Emblem",
+     "price": 62000
+    }
+   ]
+  },
+  "Название клуба": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Font: *",
+     "price": 50000
+    },
+    {
+     "name": "Club name : * ?",
+     "price": 125000
+    }
+   ]
+  },
+  "Оружейный шкаф": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Gun Locker",
+     "price": 320000
+    }
+   ]
+  },
+  "Мастерская": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Custom Bike Shop",
+     "price": 530000
+    }
+   ]
+  }
+ },
+ "Бункер": {
+  "Интерьер": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Option 1: *",
+     "price": 175000
+    },
+    {
+     "name": "Option 2",
+     "price": 215000
+    },
+    {
+     "name": "Option 3",
+     "price": 290000
+    }
+   ]
+  },
+  "Личные апартаменты": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Personal Quarters",
+     "price": 265000
+    }
+   ]
+  },
+  "Тир": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Black",
+     "price": 740000
+    },
+    {
+     "name": "White",
+     "price": 845000
+    }
+   ]
+  },
+  "Оружейный шкаф": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Gun Locker",
+     "price": 175000
+    }
+   ]
+  },
+  "Транспорт": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Caddy 1",
+     "price": 85000
+    },
+    {
+     "name": "Caddy 2",
+     "price": 120000
+    }
+   ]
+  }
+ },
+ "Фасилити": {
+  "Интерьер": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Facility Style",
+     "price": 150000
+    }
+   ]
+  },
+  "Графика": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Facility Graphics",
+     "price": 65000
+    }
+   ]
+  },
+  "Орбитальная пушка": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Orbital Cannon",
+     "price": 900000
+    }
+   ]
+  },
+  "Комната безопасности": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Security Room",
+     "price": 775000
+    }
+   ]
+  },
+  "Лаунж": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Lounge",
+     "price": 50000
+    }
+   ]
+  },
+  "Спальня": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Sleeping Quarters",
+     "price": 150000
+    }
+   ]
+  }
+ },
+ "Автомастерская": {
+  "Интерьер": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Style",
+     "price": 250000
+    }
+   ]
+  },
+  "Undressed*": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 250000
+    }
+   ]
+  },
+  "Flawless": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 265000
+    }
+   ]
+  },
+  "Polished": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 275000
+    }
+   ]
+  },
+  "Concrete Chic": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 285000
+    }
+   ]
+  },
+  "Nostalgia Trip": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 325000
+    }
+   ]
+  },
+  "Route 68": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 340000
+    }
+   ]
+  },
+  "Super Chibi": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 360000
+    }
+   ]
+  },
+  "Wildstyle": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 425000
+    }
+   ]
+  },
+  "Race and Chase": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 450000
+    }
+   ]
+  },
+  "Тонировка": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Tint",
+     "price": 187500
+    }
+   ]
+  },
+  "Yellow*": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "White": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Black": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Green": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Orange": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Red": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Pink": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Blue": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Purple": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Emblem": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 25000
+    }
+   ]
+  },
+  "Crew Emblem* (crew members only)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Crew Emblem*",
+     "price": 0
+    }
+   ]
+  },
+  "Hot Rod*": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 25000
+    }
+   ]
+  },
+  "Americana": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 62000
+    }
+   ]
+  },
+  "Euro": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 68500
+    }
+   ]
+  },
+  "Modern": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 75500
+    }
+   ]
+  },
+  "JPN": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 85000
+    }
+   ]
+  },
+  "Joystick": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 104500
+    }
+   ]
+  },
+  "Staff": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 385000
+    }
+   ]
+  },
+  "Staff Member 1 (male)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Staff Member 2 (female)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Extras": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 340000
+    }
+   ]
+  },
+  "Car Lift": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 650000
+    }
+   ]
+  },
+  "Membership (if not bought in the LS Car Meet)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 50000
+    }
+   ]
+  }
+ },
+ "Аркада": {
+  "Интерьер": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Style",
+     "price": 470000
+    }
+   ]
+  },
+  "Total Focus": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 175000
+    }
+   ]
+  },
+  "Take a Shine": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 290000
+    }
+   ]
+  },
+  "Exposed Hipster": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 470000
+    }
+   ]
+  },
+  "Мурал": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Mural",
+     "price": 107500
+    }
+   ]
+  },
+  "Naked": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 25000
+    }
+   ]
+  },
+  "Pixelated Thought": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 50500
+    }
+   ]
+  },
+  "Racing Stripes": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 56000
+    }
+   ]
+  },
+  "Spray Forever": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 61500
+    }
+   ]
+  },
+  "So Kawaii": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 68000
+    }
+   ]
+  },
+  "Another Realm": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 76000
+    }
+   ]
+  },
+  "Wireframed": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 86000
+    }
+   ]
+  },
+  "All The Colors": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 96000
+    }
+   ]
+  },
+  "O Edgy": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 107500
+    }
+   ]
+  },
+  "Floor": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 165000
+    }
+   ]
+  },
+  "The Lab": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 78000
+    }
+   ]
+  },
+  "Scale Up": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 86000
+    }
+   ]
+  },
+  "Intergalactic": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 94500
+    }
+   ]
+  },
+  "Yay Rainbow": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 104500
+    }
+   ]
+  },
+  "Thunderclap": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 117000
+    }
+   ]
+  },
+  "Understated Stars": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 132000
+    }
+   ]
+  },
+  "Super Fun Playthings": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 148000
+    }
+   ]
+  },
+  "Prim and Proper": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 165000
+    }
+   ]
+  },
+  "Neon Art": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 320000
+    }
+   ]
+  },
+  "Emulator": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 107500
+    }
+   ]
+  },
+  "Crotch Rocket": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 128000
+    }
+   ]
+  },
+  "Game Over": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 149000
+    }
+   ]
+  },
+  "BFFL": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 171000
+    }
+   ]
+  },
+  "Mighty Sword": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 201000
+    }
+   ]
+  },
+  "LS Nights": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 240500
+    }
+   ]
+  },
+  "Penetrator": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 280000
+    }
+   ]
+  },
+  "Adult Content": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 320000
+    }
+   ]
+  },
+  "Личные апартаменты": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Personal Quarters",
+     "price": 150000
+    }
+   ]
+  },
+  "High Score Screens": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 295000
+    }
+   ]
+  },
+  "Garage": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 215000
+    }
+   ]
+  }
+ },
+ "Агентство": {
+  "Art": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 195000
+    }
+   ]
+  },
+  "Wallpaper": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 187500
+    }
+   ]
+  },
+  "Highlight": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 100000
+    }
+   ]
+  },
+  "Armory": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 720000
+    }
+   ]
+  },
+  "Accommodation": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 275000
+    }
+   ]
+  },
+  "Vehicle Workshop": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 800000
+    }
+   ]
+  }
+ },
+ "Ночной клуб": {
+  "Nightclub Style": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 175000300000
+    }
+   ]
+  },
+  "Light Rig": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 88000295000
+    }
+   ]
+  },
+  "Nightclub Name": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 33500
+    }
+   ]
+  },
+  "Storage": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Dancers": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 213500255000
+    }
+   ]
+  },
+  "2 Girls": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 213500
+    }
+   ]
+  },
+  "2 Boys": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 213500
+    }
+   ]
+  },
+  "1 Boy 1 Girl": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 233500
+    }
+   ]
+  },
+  "Dry Ice": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 345000
+    }
+   ]
+  }
+ },
+ "Свалка": {
+  "Тонировка": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Tint",
+     "price": 0
+    }
+   ]
+  },
+  "Red": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 75000
+    }
+   ]
+  },
+  "Blue": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Orange": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Yellow": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Green": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Pink": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Teal": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Dark Gray": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Тарифы": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Get Trade Rates",
+     "price": 450000
+    }
+   ]
+  },
+  "Эвакуатор": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Tow Truck",
+     "price": 1100000
+    }
+   ]
+  },
+  "Tow Truck Beater": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 650000
+    }
+   ]
+  },
+  "Wall Safe": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 250000
+    }
+   ]
+  },
+  "Staff": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 625000
+    }
+   ]
+  }
+ },
+ "Ангар": {
+  "Интерьер": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Вариант 1",
+     "price": 90000
+    },
+    {
+     "name": "Вариант 2",
+     "price": 100000
+    },
+    {
+     "name": "Вариант 3",
+     "price": 133500
+    },
+    {
+     "name": "Вариант 4",
+     "price": 167000
+    },
+    {
+     "name": "Вариант 5",
+     "price": 200500
+    },
+    {
+     "name": "Вариант 6",
+     "price": 234000
+    },
+    {
+     "name": "Вариант 7",
+     "price": 267500
+    },
+    {
+     "name": "Вариант 8",
+     "price": 301000
+    },
+    {
+     "name": "Вариант 9",
+     "price": 320000
+    }
+   ]
+  },
+  "Освещение": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Style 1: *",
+     "price": 50000
+    },
+    {
+     "name": "Style 2",
+     "price": 50000
+    }
+   ]
+  },
+  "Hangar Style 2 (2 styles)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Hangar Style 3 (2 styles)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Hangar Style 4 (2 styles)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Hangar Style 5 (2 styles)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Hangar Style 6 (2 styles)": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Hangar Style 7 (4 styles)": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Вариант 1",
+     "price": 50000
+    },
+    {
+     "name": "Вариант 2",
+     "price": 60000
+    },
+    {
+     "name": "Вариант 3",
+     "price": 80000
+    },
+    {
+     "name": "Вариант 4",
+     "price": 95000
+    }
+   ]
+  },
+  "Hangar Style 8 (4 styles)": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Вариант 1",
+     "price": 50000
+    },
+    {
+     "name": "Вариант 2",
+     "price": 60000
+    },
+    {
+     "name": "Вариант 3",
+     "price": 80000
+    },
+    {
+     "name": "Вариант 4",
+     "price": 95000
+    }
+   ]
+  },
+  "Hangar Style 9 (4 styles)": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Вариант 1",
+     "price": 50000
+    },
+    {
+     "name": "Вариант 2",
+     "price": 60000
+    },
+    {
+     "name": "Вариант 3",
+     "price": 80000
+    },
+    {
+     "name": "Вариант 4",
+     "price": 95000
+    }
+   ]
+  },
+  "Графика": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Hangars-GTAO-FloorStyle1.jpg|Style 1 - *",
+     "price": 50000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle2.jpg|Style 2",
+     "price": 95000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle3.jpg|Style 3",
+     "price": 110000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle4.jpg|Style 4",
+     "price": 125000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle5.jpg|Style 5",
+     "price": 140000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle6.jpg|Style 6",
+     "price": 155000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle7.jpg|Style 7",
+     "price": 170000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle8.jpg|Style 8",
+     "price": 185000
+    },
+    {
+     "name": "Hangars-GTAO-FloorStyle9.jpg|Style 9",
+     "price": 200000
+    }
+   ]
+  },
+  "Мебель": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Вариант 1",
+     "price": 100000
+    },
+    {
+     "name": "Вариант 2",
+     "price": 195000
+    },
+    {
+     "name": "Hangars-GTAO-OfficeStyle3.jpg|Modern",
+     "price": 280000
+    }
+   ]
+  },
+  "Жилые помещения": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Living Quarters",
+     "price": 235000
+    }
+   ]
+  },
+  "Modern": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 375000
+    }
+   ]
+  },
+  "Мастерская": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Workshop",
+     "price": 1150000
+    }
+   ]
+  }
+ },
+ "Офис": {
+  "Organization name": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 50000
+    }
+   ]
+  },
+  "Money Safe": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 335000
+    }
+   ]
+  },
+  "Оружейный шкаф": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Gun Locker",
+     "price": 520000
+    }
+   ]
+  },
+  "Accomodation": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 795000
+    }
+   ]
+  }
+ },
+ "Магазин": {
+  "Тонировка": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Tint",
+     "price": 0
+    }
+   ]
+  }
+ },
+ "Мойка": {
+  "Тонировка": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Tint",
+     "price": 0
+    }
+   ]
+  }
+ },
+ "Вертодром": {
+  "Тонировка": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Tint",
+     "price": 0
+    }
+   ]
+  }
+ },
+ "Арена": {
+  "Office Style": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Modern": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 180000
+    }
+   ]
+  },
+  "Urban": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 260000
+    }
+   ]
+  },
+  "Workshop Graphics": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Geometry 1: Urban Camo": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 120000
+    }
+   ]
+  },
+  "Geometry 2: Chevron": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 150000
+    }
+   ]
+  },
+  "Utopia 1: Le Chien": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 185000
+    }
+   ]
+  },
+  "Utopia 2: Sebastian Dix": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 210000
+    }
+   ]
+  },
+  "Utopia 3: Medici": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 245000
+    }
+   ]
+  },
+  "Dystopia 1: Toxic Safari": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 320000
+    }
+   ]
+  },
+  "Dystopia 2: Fallen Idols": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 350000
+    }
+   ]
+  },
+  "Dystopia 3: Wastebrand": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 395000
+    }
+   ]
+  },
+  "Workshop Color": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Bright Pink/Pink w/ White": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 265000
+    }
+   ]
+  },
+  "Yellow/Black w/ White": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "White/Orange w/ Pink": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Green/Dark Grey w/ Pink": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Violet/Green w/ Pink": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "White/Blue w/ Yellow": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Violet/Black w/ Dark Grey": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Cyan/Red w/Yellow": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Garage Floor B1": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 195000
+    }
+   ]
+  },
+  "Garage Floor B2": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 265000
+    }
+   ]
+  },
+  "Mechanic": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 0
+    }
+   ]
+  },
+  "Benny's O.M.W. Mechanic": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 247500
+    }
+   ]
+  },
+  "Weapons Expert": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Стандарт",
+     "price": 727500
+    }
+   ]
+  },
+  "Личные апартаменты": {
+   "single": true,
+   "variants": [
+    {
+     "name": "Personal Quarters",
+     "price": 220000
+    }
+   ]
+  }
+ }
+}

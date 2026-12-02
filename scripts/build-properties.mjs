@@ -141,6 +141,66 @@ const properties = [];
 const upgrades = {};
 const images = {};
 const report = [];
+const linked = {}; // имя каталога -> имя личной записи (дома с адресом)
+const twinIndex = new Map();
+
+/* ---- апартаменты: отдельная страница Apartments со списком адресов ---- */
+const APARTMENTS_PAGE = 'Apartments';
+const APT_ALIAS = { '4 Hangman Avenue': '4 Hangman Ave' };
+if (!texts[APARTMENTS_PAGE]) texts[APARTMENTS_PAGE] = await fs.readFile('data/apartments-wikitext.txt', 'utf8').catch(() => '');
+if (texts[APARTMENTS_PAGE]) {
+  // отдельные страницы адресов уже разобраны — пригодится для цен и фото
+  const pageByName = new Map(properties.map((p) => [p.name.toLowerCase(), p]));
+  const aptText = texts[APARTMENTS_PAGE];
+  let aptCount = 0;
+  for (const table of tables(aptText)) {
+    const head = headOf(table);
+    if (!/address/i.test(head) || !/price/i.test(head)) continue;
+    for (const cells of rowsOf(table)) {
+      const priceCell = cells.find((c) => /\$\s*[\d,]{3,}/.test(c));
+      if (!priceCell) continue;
+      const name = (cells[0] || '').replace(/^\d+$/, '').trim();
+      if (!name || name.length < 4 || name.length > 70) continue;
+      if (/^(price|address)$/i.test(name)) continue;
+      const price = money(priceCell);
+      const src = pageByName.get(name.toLowerCase()) || pageByName.get((APT_ALIAS[name] || '').toLowerCase());
+      const id = slug(name);
+      if (properties.some((x) => x.id === id && x.inPage)) {
+        // запись уже создана из отдельной страницы адреса — просто уточняем цену
+        const ex = properties.find((x) => x.id === id);
+        ex.price = price?.min || ex.price;
+        ex.type = 'Апартаменты';
+        aptCount++;
+        continue;
+      }
+      if (src) {
+        const ex = properties.find((x) => x.id === src.id);
+        if (ex) {
+          properties = properties.filter((x) => x !== ex);
+          properties.push({ ...ex, id, name, type: 'Апартаменты', price: price?.min || ex.price, inPage: true });
+          if (images[ex.id] && !images[id]) images[id] = images[ex.id];
+          aptCount++;
+          continue;
+        }
+      }
+      if (add(name, 'Апартаменты', price, { page: APARTMENTS_PAGE, image: cells.image, capacity: 10 })) aptCount++;
+    }
+  }
+  report.push(`${APARTMENTS_PAGE} → Апартаменты: ${aptCount}`);
+}
+
+// ручные наборы улучшений (группы + варианты с ценами)
+const manualUpgrades = JSON.parse(await fs.readFile('data/upgrades-final.json', 'utf8').catch(() => '{}'));
+for (const [type, groups] of Object.entries(manualUpgrades)) {
+  delete upgrades[type];
+  const flat = [];
+  for (const [group, data] of Object.entries(groups)) {
+    for (const v of data.variants || []) {
+      flat.push({ name: v.name, price: Math.max(0, Number(v.price) || 0), priceMax: 0, group });
+    }
+  }
+  upgrades[type] = flat;
+}
 const perPageCount = {};
 
 function add(name, type, price, extra = {}) {
@@ -161,8 +221,19 @@ function add(name, type, price, extra = {}) {
   if (properties.some((x) => x.id === p.id)) return false;
   properties.push(p);
   if (extra.image) images[p.id] = extra.image;
+  const norm = (s) => String(s).toLowerCase().replace(/[^a-zа-яё0-9]+/gi, '');
+  const twin = properties[twinIndex.get(norm(p.name))];
+  if (twin) {
+    twin.price = Math.max(twin.price || 0, p.price || 0);
+    twin.priceMax = Math.max(twin.priceMax || 0, p.priceMax || 0);
+    if (!images[twin.id] && images[p.id]) images[twin.id] = images[p.id];
+    linked[p.id] = twin.name;
+    return false;
+  }
+  twinIndex.set(norm(p.name), properties.length);
   return true;
 }
+
 
 /* ---- aggregate pages: one row per purchasable location ---- */
 // страницы, где есть только улучшения (гаражи офиса дополняют набор «Офиса»)
@@ -226,11 +297,10 @@ for (const [page, type] of [...Object.entries(TYPE_BY_PAGE), ...Object.entries(U
       const aliases = HEADER_ALIAS[u.group] || [];
       return !(counts[u.group] > 1 && aliases.includes(u.name.toLowerCase()));
     });
-    const existing = upgrades[type] || [];
+    const existing = manualUpgrades[type] ? [] : (upgrades[type] || []);
     const merged = [...existing];
     for (const it of cleaned) if (!merged.some((x) => x.name === it.name)) merged.push(it);
-    upgrades[type] = merged;
-    report.push(`   улучшения: ${merged.length}`);
+    if (!manualUpgrades[type]) { upgrades[type] = merged; report.push(`   улучшения: ${merged.length}`); }
   }
 }
 
