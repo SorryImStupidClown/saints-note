@@ -147,7 +147,7 @@
    "location": "",
    "price": 1475000,
    "priceMax": 0,
-   "capacity": 10,
+   "capacity": 20,
    "page": "McKenzie Field Hangar (GTA Online)"
   },
   {
@@ -431,16 +431,6 @@
    "page": "Apartments"
   },
   {
-   "id": "331-supply-street",
-   "name": "331 Supply Street",
-   "type": "Апартаменты",
-   "location": "",
-   "price": 135000,
-   "priceMax": 0,
-   "capacity": 10,
-   "page": "331 Supply Street"
-  },
-  {
    "id": "3655-wild-oats-drive",
    "name": "3655 Wild Oats Drive",
    "type": "Апартаменты",
@@ -456,6 +446,16 @@
    "type": "Апартаменты",
    "location": "",
    "price": 478000,
+   "priceMax": 0,
+   "capacity": 10,
+   "page": "Apartments"
+  },
+  {
+   "id": "4-hangman-ave",
+   "name": "4 Hangman Ave",
+   "type": "Апартаменты",
+   "location": "",
+   "price": 175000,
    "priceMax": 0,
    "capacity": 10,
    "page": "Apartments"
@@ -1135,7 +1135,7 @@
    "name": "142 Paleto Boulevard",
    "type": "Гараж",
    "location": "",
-   "price": 26500,
+   "price": 26000,
    "priceMax": 0,
    "capacity": 2,
    "page": "142 Paleto Boulevard"
@@ -1295,7 +1295,7 @@
    "name": "Unit 2 Popular Street",
    "type": "Гараж",
    "location": "",
-   "price": 142500,
+   "price": 142000,
    "priceMax": 0,
    "capacity": 10,
    "page": "Unit 2 Popular Street"
@@ -1509,6 +1509,16 @@
    "priceMax": 0,
    "capacity": 10,
    "page": "Salvage Yards"
+  },
+  {
+   "id": "331-supply-street",
+   "name": "331 Supply Street",
+   "type": "Склад",
+   "location": "",
+   "price": 135000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "331 Supply Street"
   },
   {
    "id": "bilgeco-warehouse",
@@ -1817,7 +1827,7 @@
    "location": "",
    "price": 2350000,
    "priceMax": 0,
-   "capacity": 10,
+   "capacity": 0,
    "page": "Darnell Bros."
   },
   {

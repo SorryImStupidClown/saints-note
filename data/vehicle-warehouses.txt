@@ -1,0 +1,204 @@
+{{Infobox safehouse
+|image          = VehicleWarehouse-GTAO.png
+|style          = {{HUDIcons|game=O|warehousevehicle|animated=y}} Warehouse
+|occupants      = *{{GTAOP}}
+*[[Organizations]] {{Small|(determinant)}}
+|price          = [[Money|$]]1,500,000 - $2,850,000
+|game           = O
+}}
+'''Vehicle Warehouses''' are purchasable [[Properties in GTA Online|properties]] featured in {{O}} as part of the [[GTA Online: Import/Export|Import/Export]] update. They are available to buy once the player registers as a CEO and buys an [[Offices|Office]]. They are the vehicle counterparts to [[Warehouses]].
+
+==Description==
+{{Help Text|Go to your Office to access the Vehicle Cargo update on your computer. You can also go to dynasty8realestate.com to purchase the garage expansion for your Office.}}
+{{Quote|Boss, your executive assistant here.<br>These are exciting times for the company, if you wanna expand.<br>SecuroServ's updated with an opportunity to source and resell high value vehicles, and some [[Office Garages|garage space]] in the building's become available on Dynasty8.<br>Stop by the office soon and I'll show you.|Assistant's phone call}}
+{{Quote|Boss, there's an update on SecuroServ; this is big. They moved into vehicle cargo. Log into the terminal and I'll talk you through it.|Approaching assistant's desk}}
+Vehicle Warehouses are used to safely store up to 40 standard to high-end vehicles. Only one warehouse can be owned per player, in contrast to cargo warehouses. The Vehicle Warehouse also serves as a storage facility, featuring an [[Underground Garage]] which can be used to store [[Special Vehicles (Import/Export)|Special Vehicles]] purchased from [[Warstock Cache & Carry]]. These vehicles were added in the same update and are used in [[Special Vehicle Work]] missions.
+
+Unlike [[Warehouses]], the Vehicle Warehouse cannot be raided by NPCs nor by players.
+
+==Interior==
+The interior layout is the same for all of the warehouses, the only difference being the interior decorations that can be added during purchase or later redecorated.
+
+The interiors of the vehicle warehouse have an office with a laptop computer, sleeping arrangements, a vending machine and a closet for changing clothes. On the other side of the office is a mod shop that is used for repairs and to mod vehicles for special sales (the only time the player interacts with the mod shop is when preparing a vehicle for sale; it cannot be used outside of sell missions). There is also an [[Underground Garage|underground storage]] for special vehicles that were released in the update.
+
+Scattered around the interior are various tools and machinery, some reused from other garages such as [[Los Santos Customs]] and [[Benny's Original Motor Works]], while others are entirely new. Various tool companies are used, including [[Device]], [[Power Metal]], [[Hard Stand]], [[Strokemaster]], and [[Flint]]. The color of various equipment, particularly storage facilities, change depending on the interior theme.
+
+The three interior options do not change the layout nor props used inside the warehouse, but completely redo the walls, floors and paint scheme used in the warehouse. For example, the "Basic" option (standard) uses a relatively rundown appearance, sharing textures from [[Hayes Autos]]. the "Urban" option is slightly more worn and faded than the default scheme, but has decorative graffiti on the walls. The "Branded" option is the most clean out of all options, having a blue floor and white/purple walls. As well as the cleaned appearance, various posters are hung from walls, including vehicle company [[Vehicle Brands|brand]] names such as [[Mammoth]], [[Declasse]], [[Albany]], and [[Willard]], as well as various auto-related companies such as [[Atomic]], [[Fukaru]], [[Chepalle]], and [[Sumo]].
+
+Over time, prop versions of cars covered with a cloak will spawn in the garage. The vehicles underneath don't resemble the car it replaces, however. There are 7 prop models which resemble covered versions of the [[Turismo R]], [[Coquette Classic]], [[Tampa]], [[Roosevelt]], [[Baller (first generation)|Baller]] (first generation), [[Omnis]], and [[Z-Type]].
+
+{|class="wikitable" align="center"
+!Name
+!Images
+!Price
+|-
+|Basic
+|[[File:BasicInterior-GTAO-VehicleWarehouse.png|center|400px]]
+|$125,000*
+|-
+|Urban
+|[[File:UrbanInterior-GTAO-VehicleWarehouse.png|center|400px]]
+|$230,000
+|-
+|Branded
+|[[File:BrandedInterior-GTAO-VehicleWarehouse.png|center|400px]]
+|$295,000
+|}
+<nowiki>*</nowiki>''Comes with vehicle warehouse purchase''
+
+==Usage==
+{{Main|Vehicle Cargo|Ad-Hawk Autos}}
+Vehicle Warehouses are required for the storage of sourced vehicles across [[Los Santos (HD Universe)|Los Santos]] and [[Blaine County]]. Cars are stored here until the CEO decides to sell them (subject to cool-down times as applicable). The warehouse contains a small office where a laptop computer is found, allowing the player to access the [[Ad-Hawk Autos]] site which they use to sell the vehicles they have collected through [[Vehicle Cargo]] missions.
+
+The value difference between the available warehouses reflect their locations and the impact this has on the ease of import and export delivery. All nine warehouses are located in the South and East of [[Los Santos (HD Universe)|Los Santos]] though, which ensures all require some degree of cross-town traffic navigation and risk of NPC traffic collision damage.
+
+==Daily Fees==
+The only fee this property incurs is a $50 [[Garage Mechanic]] fee. Note that this does not mean that players can store their personal vehicles here: this property is for inventory only.
+
+==Locations==
+There are a total of nine vehicle warehouses available to purchase. All Vehicle Warehouses are available to purchase through the [[SecuroServ|SecuroServ Network]] on the main computer portal at the player's [[Office]]. The price of the warehouse reflects the convenience of the warehouse's location, the cheapest being in rather narrow, restricted areas or areas with high gang activity, while the more expensive locations are open space, allowing the [[Cargobob]] to become more useful. All Vehicle Warehouses are located in the [[Los Santos County]] area, more specifically the southern and eastern areas.
+
+{|class="wikitable sortable"
+!Name
+!Images
+!Description
+!Price
+!Location
+|-
+|Cypress Flats Vehicle Warehouse
+|[[File:CypressFlats-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:CypressFlats-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''There's no more discreet place to locate a gigantic storage unit than in a neighborhood full of other gigantic storage units. And compared to them, whatever you're planning will almost look legal.''"
+|$2,675,000
+|[[Cypress Flats]]
+|-
+|Davis Vehicle Warehouse
+|[[File:Davis-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:Davis-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''Does it qualify as a bonded warehouse if the government just doesn't know it exists? We think so, and we've got another warehouse full of lawyers who'll say the same. On the market for a limited time only.''"
+|$2,495,000
+|[[Davis]]
+|-
+|El Burro Heights Vehicle Warehouse
+|[[File:ElBurro-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:ElBurroHeights-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''Who would locate an off-the-books vehicle depot in the middle of a suburban wasteland where the white picket fences got burned for fuel a decade ago? A visionary venture capitalist with an eye on privacy, that's who.''"
+|$1,635,000
+|[[El Burro Heights]]
+|-
+|Elysian Island Vehicle Warehouse
+|[[File:ElysianIsland-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:ElysianIsland-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''In a recent survey of warehouse owners in the port area of Los Santos, 94% self-identity as radical entrepreneurs while only 2% could spell the word 'tax'. Welcome home.''"
+|$1,950,000
+|[[Elysian Island]]
+|-
+|La Mesa Vehicle Warehouse
+|[[File:LaMesa-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:LaMesa-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''Sure, this part of La Mesa won the LSPD's "Most Gang-Related Stabbings" award three years running. But the previous owner of this spacious depot had the largest collection of authentic Customs and Border Protection agency badges in the state, and his widow is throwing them in as a sweetener. You can't say fairer than that.''"
+|$1,500,000
+|[[La Mesa]]
+|-
+|La Puerta Vehicle Warehouse
+|[[File:LaPuerta-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:LaPuerta-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''If buying a red brick warehouse in a blue collar neighborhood and filling it with unregistered supercars doesn't count as gentrification, then nothing does. Throw in a flat white served in a chemistry beaker and consider this community regenerated.''"
+|$2,735,000
+|[[La Puerta]]
+|-
+|LSIA Vehicle Warehouse
+|[[File:LSIA-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:LSIA-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''If you want your business to inspire the masses, this is the location for you. Because when they're queuing for another cavity search at LSIA, the sight of you stepping off your private jet to take delivery of a million dollar hypercar will be just the motivation they need to get off their asses and start being incredibly rich.''"
+|$2,170,000
+|[[Los Santos International Airport (HD Universe)|LSIA]]
+|-
+|LSIA Vehicle Warehouse
+|[[File:LosSantosInternationalAirport-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:LosSantosInternationalAirport-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''It's a sad day for democracy when political correctness, liberal media elites and nineteen counts of human trafficking conspire to bring down one of the oldest storage companies in the state. Lesson learned: don't deal in goods that can testify against you in court, and this place could serve you for decades to come.''"
+|$2,300,000
+|[[Los Santos International Airport (HD Universe)|LSIA]]
+|-
+|Murrieta Heights Vehicle Warehouse
+|[[File:MurrietaHeights-GTAO-VehicleWarehouse.png|thumb|center|200px]][[File:MurrietaHeights-GTAO-VehicleWarehouseExterior.png|thumb|center|200px]]
+|"''Here at SecuroServ, we have a dream that one day everyone living in Murrieta Heights will be a billionaire crimelord with an enormous portfolio of nearly-new luxury cars. But we also know that every journey of a thousand miles begins with a single warehouse full of stolen goods. Step up, be the hope, pocket the change.''"
+|$2,850,000
+|[[Murrieta Heights]]
+|}
+
+==Gallery==
+{{Gallery
+|VehicleWarehouse-GTAO-InteriorMap.png|Vehicle Warehouse layout.
+|Vehicle Warehouse GTAO Partially Stocked Interior.png|Interior of a partially stocked and "Branded" redecorated '''Vehicle Warehouse'''.
+}}
+<!--galleries are separated to avoid the square-fit posters from spacing out images-->
+{{Gallery
+|Mamba-GTAO-Poster.png|[[Mamba]] poster.
+|SprunkBuffalo-GTAO-Poster.png|[[Sprunk Buffalo]] poster.
+|StirlingGT-GTAO-Poster.png|[[Stirling GT]] poster.
+|Zentorno-GTAO-Poster.png|[[Zentorno]] poster.
+}}
+{{Gallery
+|Albany-GTAO-Poster.png|[[Albany]] poster.
+|Hinterland-GTAO-Poster.png|[[Hinterland]] poster.
+|Schyster-GTAO-Poster.png|[[Schyster]] poster.
+|Fukaru-GTAO-Poster.png|[[Fukaru]] poster.
+|Lubrination-GTAO-Poster.png|[[Lubri-Nation|Lubrination]] poster.
+|Meinmacht-GTAO-Poster.png|[[Meinmacht]] poster.
+|PowerMetal-GTAO-Poster.png|[[Power Metal]] poster.
+|Declasse-GTAO-Poster.png|[[Declasse]] poster.
+}}
+{{Gallery
+|Atomic-GTAO-Poster.png|[[Atomic]] poster.
+|Chepalle-GTAO-Poster.png|[[Chepalle]] poster.
+|CoverUp-GTAO-Poster.png|[[Coverup]] poster.
+|Lube-GTAO-Poster.png|[[Coolhand Lube]] poster.
+|Mammoth-GTAO-Poster.png|[[Mammoth]] poster.
+|Sumo-GTAO-Poster.png|[[Sumo]] poster.
+}}
+{{Gallery
+|Albany-GTAO-Poster-Square.png|[[Albany]] poster.
+|BravadoBanshee-GTAO-Poster-Square.png|[[Banshee]] poster.
+|DeclasseMamba-GTAO-Poster-Square.png|[[Mamba]] poster.
+|Willard-GTAO-Poster-Square.png|[[Willard]] poster.
+}}
+{{Gallery
+|Device-GTAO-AxleStand.PNG|[[Device]] axle stand.
+|Device-GTAO-BenchClamp.PNG|Device bench clamp vice.
+|Device-GTAO-TigWelder.PNG|Device tig welder.
+|Device-GTAO-Toolbox.PNG|Device toolbox.
+|Device-GTAO-TransmissionHoist.PNG|Device transmission hoist.
+|Device-GTAO-TrolleyJack.PNG|Device trolley jack.
+|Device-GTAO-TwinBenchGrinder.PNG|Device bench grinder.
+|Device-GTAO-WheelBalancer.PNG|Device wheel balancer.
+|FixUp-GTAO-Chest.PNG|[[Fixup]] chest.
+|FixUp-GTAO-Compressor.PNG|Fix Up compressor.
+|Flint-GTAO-Chest.PNG|[[Flint]] chest.
+|Flint-GTAO-ToolBench.PNG|Flint tool benches.
+|Flint-GTAO-Tools.PNG|Various flint tools.
+|HardStand-GTAO-CarRampRed.PNG|[[Hardstand]] car ramp.
+|HardStand-GTAO-HydraulicLift.PNG|Hard Stand hydraulic lift.
+|Pharte-GTAO-Compressor.PNG|[[Pharte Gas|Pharte]] compressor.
+|Pharte-GTAO-VerticalCompressor.PNG|
+|PowerMetal-GTAO-AngleGrinder.PNG|[[Power Metal]] angle grinder.
+|PowerMetal-GTAO-Blade.PNG|Power Metal blade.
+|PowerMetal-GTAO-Cabinet.PNG|Power Metal cabinet.
+|PowerMetal-GTAO-Chest.PNG|Power Metal chest.
+|PowerMetal-GTAO-ChestSmall.PNG|Power Metal chest.
+|PowerMetal-GTAO-CordlessDrill.PNG|Power Metal cordless drill.
+|PowerMetal-GTAO-ImpactDriver.PNG|Power Metal impact driver.
+|PowerMetal-GTAO-CordlessDrill3.PNG|Power Metal cordless drill.
+|PowerMetal-GTAO-SpringCompressor.PNG|Power Metal spring/strut compressor.
+|PowerMetal-GTAO-Toolcase.PNG|Power Metal tool case.
+|StrokeMaster-GTAO-Battery.PNG|[[Strokemaster Incorporated|Strokemaster]] battery.
+}}
+
+===Video===
+{{Video Gallery
+|{{YouTube|vHn_2Tzy1ZI|caption='''All Office Garages & Vehicle Warehouse Interiors'''}}
+}}
+
+==Navigation==
+{{Navboxes
+|title = Navigation
+|list1 = 
+{{SecuroServ|state=collapsed}}
+}}
+[[Category:Properties]]
+[[Category:Properties in GTA Online]]
+[[Category:Warehouses]]
+[[ru:Склады транспортных средств]]

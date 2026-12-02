@@ -319,12 +319,18 @@ for (const [page, text] of Object.entries(texts)) {
   const price = money(rawPrice);
   if (!price) continue;
   const style = field('style');
+  const ibType = field('type').toLowerCase();
   const garageField = field('garage') || field('garagecap');
   const capacity = Number((garageField.match(/(\d+)\s*(?:vehicle|car)/i) || [])[1] || 0);
-  const type = /garage/i.test(style) ? 'Гараж'
+  const type = /garage/i.test(ibType) || (/garage/i.test(style) && !/apartment|penthouse/i.test(style)) ? 'Гараж'
+    : /warehouse|storage/i.test(ibType) ? 'Склад'
+    : /apartment|penthouse/i.test(ibType) ? 'Апартаменты'
+    : /hangar/i.test(ibType) ? 'Ангар'
+    : /factory/i.test(ibType) ? 'Фабрика'
     : /apartment|penthouse/i.test(style) ? 'Апартаменты'
-    : /house|mansion|villa/i.test(style) ? 'Дом'
-    : TYPE_BY_PAGE[page] || 'Дом';
+    : /house|mansion|villa/i.test(style) ? 'Апартаменты'
+    : TYPE_BY_PAGE[page] || 'Апартаменты';
+  // «дом» отдельным типом больше не нужен — это те же апартаменты
   const title = field('name').replace(/^\d+px\s*/i, '') || page;
   add(title || page, type, price, { page, capacity, image: field('image') });
   report.push(`${page} (infobox) → ${type}`);

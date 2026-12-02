@@ -1,0 +1,263 @@
+{{DISPLAYTITLE:Garages in ''GTA Online''}}
+{{Infobox location
+|style          = O
+|name           = {{HUDIcons|game=V|garageforsale}} Garages {{HUDIcons|game=V|garage}}
+|image          = Garages-GTAOe-PurchaseSign.png
+|caption        = A Garage for sale.
+|type           = safehouse
+|accessible     = Yes
+|floors         = 
+|garagecap      = 2-10 [[Personal Vehicles]]<br/><small>(plus 1-3 [[Bicycles]])</small>
+|canplayerstore = Yes
+|unlockedby     = [[Rank]] 5 <small>(Tutorial mode only)</small>
+|owner          = {{GTAOP}} <small>(Player's choice)</small>
+|games          = {{Games|O=y}}
+|location       = [[State of San Andreas (HD Universe)|Southern San Andreas]]
+}}
+'''Garages''' are purchasable [[Safehouses]] in {{O}}.
+
+==Description==
+{{Help Text|You can store vehicles in your Garage. They will be safe from other players while stored.}}
+Garages can be purchased by the player via the [[Dynasty 8]] website, or by interacting with property sale signs outside their respective buildings. Previously, garages could only be purchased after the player has reached [[Rank]] 5<ref>[[File:Apartments-GTAOe-Rank5.png|thumb|275px|left|A failed website purchase at Rank 4]]{{clr}}</ref>. However, as of the [[GTA Online: Bottom Dollar Bounties|Bottom Dollar Bounties]] update, this requirement has been removed. If configured to show in the [[Interaction Menu]] "Hide" options, a Garage available for purchase will show on the map with {{HUDIcons|game=V|garageforsale}}.
+
+Unlike [[Apartments]], these properties are for exclusive purpose of vehicle storage, with limited player activities available inside. Garage locations of all tiers (low-end, medium, and high-end) are largely equally spread between [[Los Santos (HD Universe)|Los Santos]] and [[Blaine County]].
+
+{{Help Text|When you store a vehicle in your Garage a tracker will be fitted to it. If you then drive it out of the Garage, it becomes your Personal Vehicle and will be tagged on the map so you can see it.}}
+
+Garages can store [[Personal Vehicles]] either purchased from in game websites or dealerships, or low end vehicles and bicycles stolen directly off the street. Purchased vehicles are automatically fitted with a tracker and [[Mors Mutual Insurance|insurance]], but stolen vehicles will need these manually purchased from [[Los Santos Customs]]. Driving an un-tracked vehicle into an owned garage will automatically fit the tracker for free.
+{{Help Text|Each Garage has a mechanic who will maintain your vehicles and deliver them to you. Give him a call to use his services. The mechanic costs $50 a day.}}
+After purchasing a Garage, the [[Garage Mechanic]] is added to the [[Mobile Phone]] contacts. He charges his daily fee of $10 ($50 prior to [[GTA Online: The Contract|The Contract update]]) per owned garage. Any damage to a vehicle driven into an owned Garage will be fixed by the mechanic instantly and free of any cost to the player.
+
+Originally, the player was only able to own one property in total. This limit was gradually expanded upon in various updates to a grand total of 10 properties as of [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update. This amount is shared between Apartments and Garages, and special properties like Businesses and the [[Eclipse Boulevard Garage]] do not contribute to this total. 
+
+*After the [[High Life Update]], a 2nd property could be purchased.
+*After [[Festive Surprise]], a 3rd could be purchased.
+*After the [[GTA Online: Lowriders|Lowriders]] update, enhanced version players can own a 4th.
+*After the [[GTA Online: Executives and Other Criminals|Executives and Other Criminals]] update, enhanced version players can own a 5th.
+*After the [[GTA Online: Bikers|Bikers]] update, enhanced version players can own a 6th.
+*After the [[GTA Online: Los Santos Summer Special|Los Santos Summer Special]] update, enhanced version players can own up to 8.
+*After [[GTA Online: The Criminal Enterprises|The Criminal Enterprises]] update, enhanced version players can own up to 10.
+
+When purchasing any additional garage, the player is given the option to trade-in an existing property or use an empty slot if they still have less than ten. Trading in refunds 50% of the original purchase price. If the previous garage contained vehicles, they will be moved to the new garage. If the new garage has fewer spaces than the number of vehicles stored in the previous garage, the excess vehicles will only be available by calling the Mechanic when they can then be moved to an available storage slot in another garage.
+
+Every garage features a blue [[Corona]] marking the Vehicle Management option, allowing vehicles to be moved around inside the garage.
+{{Help Text|To leave the Garage, walk to the exit or get in a vehicle and drive out.}}
+
+Player-owned Garages will appear as {{HUDIcons|game=V|garage}}, while friend-owned Garages will appear as {{HUDIcons|game=V|garage|blue}}.
+
+==Garage Tiers==
+The [[Dynasty 8/Dynasty 8 Listings|Dynasty 8 listings]] are divided into three tiers of purchasable properties; low-end, medium and high-end.
+
+===Low-end===
+Low-end garages have a basic, dingy interior with poor lighting and various tools and machine parts scattered around. A laptop and radio are located on the rear workbench for the player to interact with. These garages can store a maximum of two [[Personal Vehicles]] and one [[Pedal and Metal Cycles|Bicycle]].
+
+{| class="wikitable"
+!colspan="3"|List of Low End Garages
+|-
+!Address
+!Price
+!Notes
+|-
+|[[0897 Mirror Park Boulevard]]
+| style="text-align:right;"|$35,000
+|
+|-
+|[[Garage Innocence Boulevard]]
+| style="text-align:right;"|$34,000
+|
+|-
+|[[634 Boulevard Del Perro]]
+| style="text-align:right;"|$33,500
+|
+|-
+|[[1920 Senora Way]]
+| style="text-align:right;"|$32,000
+|
+|-
+|[[12 Little Bighorn Avenue]]
+| style="text-align:right;"|$32,000
+|
+|-
+|[[2000 Great Ocean Highway]]
+| style="text-align:right;"|$31,500
+|
+|-
+|[[0754 Roy Lowenstein Boulevard]]
+| style="text-align:right;"|$29,500
+|
+|-
+|[[197 Route 68]]
+| style="text-align:right;"|$29,000
+|
+|-
+|[[1200 Route 68]]
+| style="text-align:right;"|$28,000
+|
+|-
+|[[1932 Grapeseed Avenue]]
+| style="text-align:right;"|$27,500
+|
+|-
+|[[142 Paleto Boulevard]]
+| style="text-align:right;"|$26,000
+|
+|-
+|[[1 Strawberry Avenue]]
+| style="text-align:right;"|$26,000
+|Actually located on [[Duluoz Avenue]], [[Paleto Bay]]
+|-
+|[[Unit 124 Popular Street]]
+| style="text-align:right;"|$25,000
+|FREE with [[Grand Theft Auto V/Editions|Collector's Edition]]
+|-
+|}
+
+===Medium===
+Medium garages feature better quality lighting and a cleaner atmosphere, with more organized work areas. The larger rear work bench features a laptop and radio. These garages can store a maximum of 6 Personal Vehicles and two Bicycles, which now have dedicated wall racks.
+{| class="wikitable"
+!colspan="3"|List of medium Garages
+|-
+!Address
+!Price
+!Notes
+|-
+|[[0552 Roy Lowenstein Boulevard]]
+| style="text-align:right;"|$80,000
+|
+|-
+|[[Unit 14 Popular Street]]
+| style="text-align:right;"|$77,500
+|
+|-
+|[[1905 Davis Avenue]]
+| style="text-align:right;"|$75,000
+|
+|-
+|[[0432 Davis Avenue]]
+| style="text-align:right;"|$72,500
+|
+|-
+|[[Unit 1 Olympic Freeway]]
+| style="text-align:right;"|$70,000
+|
+|-
+|[[4531 Dry Dock Street]]
+| style="text-align:right;"|$67,500
+|
+|-
+|[[8754 Route 68]]
+| style="text-align:right;"|$65,000
+|
+|-
+|[[870 Route 68 Approach]]
+| style="text-align:right;"|$62,500
+|Actually located on [[Joshua Road]]
+|-
+|}
+
+===High-end===
+High-end garages feature premium quality lighting and an all-white interior, with a more pristine work area. Most of the [[Garage Mechanic]]'s vehicle maintenance and mechanical equipment are inaccessible and separated behind a glass wall at the rear of the garage. Like the other tier garages, the rear workbench features a laptop and radio, but a wall-mounted TV has also been added to the left of the workbench, allowing the player to watch TV and CCTV, and spectate other players. These garages can store a maximum of 10 Personal Vehicles and three Bicycles, which are stored on dedicated wall racks. Note that though there are six total bike racks, only three may be stored.
+{| class="wikitable"
+!colspan="3"|List of High End Garages
+|-
+!Address
+!Price
+!Notes
+|-
+|[[120 Murrieta Heights]]
+| style="text-align:right;"|$150,000
+|
+|-
+|[[Unit 2 Popular Street]]
+| style="text-align:right;"|$142,000
+|
+|-
+|[[331 Supply Street]]
+| style="text-align:right;"|$135,000
+|Actually located on [[Popular Street]]
+|-
+|[[Unit 76 Greenwich Parkway]]
+| style="text-align:right;"|$120,000
+|
+|-
+|[[1337 Exceptionalists Way]]
+| style="text-align:right;"|$112,500
+|FREE with [[Criminal Enterprise Starter Pack]]
+|-
+|[[1623 South Shambles Street]]
+| style="text-align:right;"|$105,000
+|
+|-
+|}
+
+====Eclipse Boulevard Garage====
+{{Main|Eclipse Boulevard Garage}}
+Added with the [[GTA Online: Los Santos Drug Wars|Los Santos Drug Wars]] update, the Eclipse Boulevard Garage is listed as a high-end garage, but features significant differences to other high-end garages. The property can hold up to a total of 50 Personal Vehicles, features customizable interiors similar to [[Office Garages]], access to a roof patio, and a kitchenette area on each floor that offer [[Snacks]] and other amenities.
+
+==Interactions==
+{{Help Text|You will spawn in your Garage when joining GTA Online. This can be changed in the Pause Menu.}}
+Garage interiors feature very limited interactions compared to Apartments, but do contain the ability to:
+*Browse the [[Internet in GTA Online|Internet]]
+*Use the [[Radio Stations in GTA Online|radio]]
+*Watch [[Television|TV]] (High End garages only - including option to spectate other players in the lobby)
+*Manipulate the stored vehicles into different storage spots
+*Eat and collect [[Snacks]] (Eclipse Boulevard Garage only)
+
+==Gallery==
+{{Gallery
+|header = Low-end
+|Garages-GTAOe-LowEnd-Interior-Map.png|Interior map.
+|Garages-GTAOe-LowEnd-Interior1.png|Interior.
+|Garages-GTAOe-LowEnd-Interior2.png|Interior from the opposite direction.
+|Garages-GTAOe-LowEnd-WorkbenchInteractive.png|Workbench.
+|Garages-GTAOe-LowEnd-Internet.png|Internet access.
+|Garages-GTAOe-LowEnd-Radio.png|Basic transistor radio.
+|Garages-GTAOe-LowEnd-VehicleManagement.png|Vehicle Management corona.
+|Garages-GTAOe-LowEnd-VehicleManagementInUse.png|Vehicle management in use.
+}}
+{{Gallery
+|header = Medium
+|Garages-GTAOe-Medium-Interior-Map.png|Interior map.
+|Garages-GTAOe-Medium-Interior1.png|Interior.
+|Garages-GTAOe-Medium-Interior2.png|Interior from the opposite direction.
+|Garages-GTAOe-Medium-Shelving.png|Shelving detail.
+|Garages-GTAOe-Medium-WorkbenchInteractive.png|Workbench.
+|Garages-GTAOe-Medium-Internet.png|Internet access.
+|Garages-GTAOe-Medium-Radio.png|Radio (media player in a docking station).
+|Garages-GTAOe-Medium-VehicleManagement.png|Vehicle Management corona.
+|Garages-GTAOe-Medium-VehicleManagementInUse.png|Vehicle management in use.
+|Garages-GTAOe-Medium-Exit.png|Exit hallway (not always accessible/functional).
+}}
+{{Gallery
+|header = High-end
+|Garages-GTAOe-HighEnd-Interior-Map.png|Interior map.
+|Garages-GTAOe-HighEnd-Interior1.png|Interior.
+|Garages-GTAOe-HighEnd-MechanicWorkshop.png|Workshop (inaccessible).
+|Garages-GTAOe-HighEnd-BikeRacks.png|Bike rack.
+|Garages-GTAOe-HighEnd-WorkbenchInteractive.png|Workbench.
+|Garages-GTAOe-HighEnd-Internet.png|Internet access.
+|Garages-GTAOe-HighEnd-Radio.png|Radio.
+|Garages-GTAOe-HighEnd-TV.png|TV.
+|Garages-GTAOe-HighEnd-VehicleManagement.png|Vehicle Management corona.
+|Garages-GTAOe-HighEnd-VehicleManagementInUse.png|Vehicle management in use.
+|Garages-GTAOe-HighEnd-ExitToApartment.png|Exit elevator (not always accessible/functional).
+}}
+
+==Oversights==
+===''Grand Theft Auto Online''===
+*If a vehicle has the missile lock-on jammer or [[Hao's Special Works|HSW]] upgrades, it will lack those features when driven out of the garage unless it is requested from the Interaction menu.
+
+==References==
+{{Ref List}}
+
+==See Also==
+*[[Master Penthouse]]
+*[[Apartments]]
+*[[:Category:Safehouses in GTA Online|List of safehouses in ''GTA Online'']]
+
+[[es:Garajes]]
+
+[[Category:Safehouses]]
+[[Category:Safehouses in GTA Online]]
+[[Category:Features]]
+[[Category:Features in GTA Online]]
