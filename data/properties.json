@@ -2366,6 +2366,18 @@
    "priceMax": 0,
    "capacity": 0,
    "page": "Weed Farm"
+  },
+  {
+   "id": "higgins-helitours",
+   "name": "Higgins Helitours",
+   "nameEn": "Higgins Helitours",
+   "type": "Вертолётное бюро",
+   "location": "Shank Street, Пуэрто-Дель-Сол",
+   "price": 900000,
+   "priceMax": 0,
+   "capacity": 0,
+   "page": "Higgins Helitours (GTA Online)",
+   "wikiImage": "HigginsHelitoursProperty-GTAO-Exterior.png"
   }
  ],
  "upgrades": {
@@ -3653,6 +3665,62 @@
     "price": 570000,
     "priceMax": 0,
     "group": "Улучшения"
+   }
+  ],
+  "Вертолётное бюро": [
+   {
+    "name": "Тонировка 1",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 2",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 3",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 4",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 5",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 6",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 7",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 8",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 9",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
    }
   ]
  }
