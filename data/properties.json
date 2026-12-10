@@ -2381,844 +2381,6 @@
   }
  ],
  "upgrades": {
-  "Байк-клуб": [
-   {
-    "name": "Wall Style A",
-    "price": 74000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Wall Style B",
-    "price": 138000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Wall Hanging A",
-    "price": 45000,
-    "priceMax": 0,
-    "group": "Стена"
-   },
-   {
-    "name": "Wall Hanging B",
-    "price": 98000,
-    "priceMax": 0,
-    "group": "Стена"
-   },
-   {
-    "name": "Furniture Option A",
-    "price": 81000,
-    "priceMax": 0,
-    "group": "Мебель"
-   },
-   {
-    "name": "Furniture Option B",
-    "price": 164000,
-    "priceMax": 0,
-    "group": "Мебель"
-   },
-   {
-    "name": "Mural 1",
-    "price": 80000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 2",
-    "price": 86500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 3",
-    "price": 93000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 4",
-    "price": 99500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 5",
-    "price": 106000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 6",
-    "price": 112500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 7",
-    "price": 119000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 8",
-    "price": 132000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Mural 9",
-    "price": 150000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Эмблема",
-    "price": 50000,
-    "priceMax": 0,
-    "group": "Эмблема"
-   },
-   {
-    "name": "Название и шрифт",
-    "price": 33500,
-    "priceMax": 0,
-    "group": "Название клуба"
-   },
-   {
-    "name": "Оружейный шкаф",
-    "price": 320000,
-    "priceMax": 0,
-    "group": "Оружейный шкаф"
-   },
-   {
-    "name": "Мастерская байков",
-    "price": 530000,
-    "priceMax": 0,
-    "group": "Мастерская"
-   }
-  ],
-  "Бункер": [
-   {
-    "name": "Option 1",
-    "price": 175000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Option 2",
-    "price": 215000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Option 3",
-    "price": 290000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Личные апартаменты",
-    "price": 265000,
-    "priceMax": 0,
-    "group": "Личные апартаменты"
-   },
-   {
-    "name": "Чёрный",
-    "price": 740000,
-    "priceMax": 0,
-    "group": "Тир"
-   },
-   {
-    "name": "Белый",
-    "price": 845000,
-    "priceMax": 0,
-    "group": "Тир"
-   },
-   {
-    "name": "Оружейный шкаф",
-    "price": 175000,
-    "priceMax": 0,
-    "group": "Оружейный шкаф"
-   },
-   {
-    "name": "Caddy 1",
-    "price": 85000,
-    "priceMax": 0,
-    "group": "Транспорт"
-   },
-   {
-    "name": "Caddy 2",
-    "price": 120000,
-    "priceMax": 0,
-    "group": "Транспорт"
-   }
-  ],
-  "Фасилити": [
-   {
-    "name": "Utility",
-    "price": 150000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Expertise",
-    "price": 187500,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Altitude",
-    "price": 225000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Power",
-    "price": 262500,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Authority",
-    "price": 300000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Influence",
-    "price": 337500,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Order",
-    "price": 375000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Empire",
-    "price": 412500,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Supremacy",
-    "price": 450000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Вариант 1",
-    "price": 65000,
-    "priceMax": 0,
-    "group": "Графика"
-   },
-   {
-    "name": "Вариант 2",
-    "price": 77000,
-    "priceMax": 0,
-    "group": "Графика"
-   },
-   {
-    "name": "Вариант 3",
-    "price": 90500,
-    "priceMax": 0,
-    "group": "Графика"
-   },
-   {
-    "name": "Вариант 4",
-    "price": 106500,
-    "priceMax": 0,
-    "group": "Графика"
-   },
-   {
-    "name": "Вариант 5",
-    "price": 124000,
-    "priceMax": 0,
-    "group": "Графика"
-   },
-   {
-    "name": "Utility",
-    "price": 50000,
-    "priceMax": 0,
-    "group": "Лаунж"
-   },
-   {
-    "name": "Prestige",
-    "price": 186500,
-    "priceMax": 0,
-    "group": "Лаунж"
-   },
-   {
-    "name": "Premier",
-    "price": 245000,
-    "priceMax": 0,
-    "group": "Лаунж"
-   },
-   {
-    "name": "Utility",
-    "price": 150000,
-    "priceMax": 0,
-    "group": "Спальня"
-   },
-   {
-    "name": "Prestige",
-    "price": 235000,
-    "priceMax": 0,
-    "group": "Спальня"
-   },
-   {
-    "name": "Premier",
-    "price": 290000,
-    "priceMax": 0,
-    "group": "Спальня"
-   },
-   {
-    "name": "Орбитальная пушка",
-    "price": 900000,
-    "priceMax": 0,
-    "group": "Орбитальная пушка"
-   },
-   {
-    "name": "Комната безопасности",
-    "price": 775000,
-    "priceMax": 0,
-    "group": "Комната безопасности"
-   }
-  ],
-  "Автомастерская": [
-   {
-    "name": "Undressed",
-    "price": 250000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Flawless",
-    "price": 265000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Polished",
-    "price": 275000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Concrete Chic",
-    "price": 285000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Nostalgia Trip",
-    "price": 325000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Route 68",
-    "price": 340000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Super Chibi",
-    "price": 360000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Wildstyle",
-    "price": 425000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Race and Chase",
-    "price": 450000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Hot Rod",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Эмблема"
-   },
-   {
-    "name": "Americana",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Эмблема"
-   },
-   {
-    "name": "Euro",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Эмблема"
-   },
-   {
-    "name": "Современный",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Эмблема"
-   },
-   {
-    "name": "JPN",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Эмблема"
-   },
-   {
-    "name": "Joystick",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Эмблема"
-   },
-   {
-    "name": "Тонировка",
-    "price": 187500,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Подъёмник",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Подъёмник"
-   },
-   {
-    "name": "Персонал",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Персонал"
-   }
-  ],
-  "Аркада": [
-   {
-    "name": "Total Focus",
-    "price": 175000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Take a Shine",
-    "price": 290000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Exposed Hipster",
-    "price": 470000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Naked",
-    "price": 25000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Pixelated Thought",
-    "price": 50500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Racing Stripes",
-    "price": 56000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Spray Forever",
-    "price": 61500,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "So Kawaii",
-    "price": 68000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "Another Realm",
-    "price": 76000,
-    "priceMax": 0,
-    "group": "Мурал"
-   },
-   {
-    "name": "The Lab",
-    "price": 50000,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Scale Up",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Пол"
-   },
-   {
-    "name": "Эмулятор",
-    "price": 107500,
-    "priceMax": 0,
-    "group": "Неон"
-   },
-   {
-    "name": "Личные апартаменты",
-    "price": 150000,
-    "priceMax": 0,
-    "group": "Личные апартаменты"
-   },
-   {
-    "name": "Экраны с рекордами",
-    "price": 295000,
-    "priceMax": 0,
-    "group": "Экраны"
-   },
-   {
-    "name": "Гараж",
-    "price": 215000,
-    "priceMax": 0,
-    "group": "Гараж"
-   }
-  ],
-  "Агентство": [
-   {
-    "name": "Power & Money",
-    "price": 195000,
-    "priceMax": 0,
-    "group": "Искусство"
-   },
-   {
-    "name": "Pop & Hype",
-    "price": 265000,
-    "priceMax": 0,
-    "group": "Искусство"
-   },
-   {
-    "name": "Loyalty & Respect",
-    "price": 340000,
-    "priceMax": 0,
-    "group": "Искусство"
-   },
-   {
-    "name": "Floral",
-    "price": 187500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Marble",
-    "price": 208500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Geometric",
-    "price": 232500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Designer",
-    "price": 259500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Presidential",
-    "price": 286500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Exotic",
-    "price": 322500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Tiled",
-    "price": 360000,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Organic",
-    "price": 400500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Royal",
-    "price": 442500,
-    "priceMax": 0,
-    "group": "Обои"
-   },
-   {
-    "name": "Charcoal",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Sage",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Зелёный",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Серый",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Фиолетовый",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Красный",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Brown",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Ash",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Moss",
-    "price": 100000,
-    "priceMax": 0,
-    "group": "Отделка"
-   },
-   {
-    "name": "Арсенал",
-    "price": 720000,
-    "priceMax": 0,
-    "group": "Арсенал"
-   },
-   {
-    "name": "Жилые помещения",
-    "price": 275000,
-    "priceMax": 0,
-    "group": "Жилые помещения"
-   },
-   {
-    "name": "Мастерская для транспорта",
-    "price": 800000,
-    "priceMax": 0,
-    "group": "Мастерская"
-   }
-  ],
-  "Ночной клуб": [
-   {
-    "name": "Concrete",
-    "price": 175000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Possibilities",
-    "price": 225000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Opulence",
-    "price": 300000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Cathedral",
-    "price": 88000,
-    "priceMax": 0,
-    "group": "Свет"
-   },
-   {
-    "name": "Lightning Storm",
-    "price": 140000,
-    "priceMax": 0,
-    "group": "Свет"
-   },
-   {
-    "name": "Surge",
-    "price": 217500,
-    "priceMax": 0,
-    "group": "Свет"
-   },
-   {
-    "name": "Dazzle",
-    "price": 295000,
-    "priceMax": 0,
-    "group": "Свет"
-   },
-   {
-    "name": "Название и шрифт",
-    "price": 33500,
-    "priceMax": 0,
-    "group": "Название клуба"
-   },
-   {
-    "name": "2 Girls",
-    "price": 213500,
-    "priceMax": 0,
-    "group": "Танцоры"
-   },
-   {
-    "name": "2 Boys",
-    "price": 213500,
-    "priceMax": 0,
-    "group": "Танцоры"
-   },
-   {
-    "name": "1 Boy 1 Girl",
-    "price": 233500,
-    "priceMax": 0,
-    "group": "Танцоры"
-   },
-   {
-    "name": "Сухой лёд",
-    "price": 345000,
-    "priceMax": 0,
-    "group": "Сухой лёд"
-   },
-   {
-    "name": "B2–B5",
-    "price": 1702550,
-    "priceMax": 0,
-    "group": "Склад (этажи)"
-   },
-   {
-    "name": "B2–B4",
-    "price": 441350,
-    "priceMax": 0,
-    "group": "Гараж (этажи)"
-   },
-   {
-    "name": "Улучшение оборудования",
-    "price": 1425000,
-    "priceMax": 0,
-    "group": "Улучшения"
-   },
-   {
-    "name": "Улучшение персонала",
-    "price": 475000,
-    "priceMax": 0,
-    "group": "Персонал"
-   },
-   {
-    "name": "Улучшение охраны",
-    "price": 695000,
-    "priceMax": 0,
-    "group": "Безопасность"
-   }
-  ],
-  "Утилизационный цех": [
-   {
-    "name": "Серый",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Красный",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Синий",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Оранжевый",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Жёлтый",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Зелёный",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Розовый",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Бирюзовый",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тёмно-серый",
-    "price": 75000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Договорные тарифы",
-    "price": 450000,
-    "priceMax": 0,
-    "group": "Тарифы"
-   },
-   {
-    "name": "Эвакуатор",
-    "price": 1100000,
-    "priceMax": 0,
-    "group": "Эвакуатор"
-   },
-   {
-    "name": "Настенный сейф",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Эвакуатор"
-   },
-   {
-    "name": "Персонал",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Персонал"
-   }
-  ],
   "Ангар": [
    {
     "name": "Style 1",
@@ -3228,31 +2390,49 @@
    },
    {
     "name": "Style 2",
-    "price": 0,
+    "price": 100000,
     "priceMax": 0,
     "group": "Интерьер"
    },
    {
     "name": "Style 3",
-    "price": 0,
+    "price": 133500,
     "priceMax": 0,
     "group": "Интерьер"
    },
    {
     "name": "Style 4",
-    "price": 0,
+    "price": 167000,
     "priceMax": 0,
     "group": "Интерьер"
    },
    {
     "name": "Style 5",
-    "price": 0,
+    "price": 200500,
     "priceMax": 0,
     "group": "Интерьер"
    },
    {
     "name": "Style 6",
-    "price": 0,
+    "price": 234000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 7",
+    "price": 267500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 8",
+    "price": 301000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Style 9",
+    "price": 320000,
     "priceMax": 0,
     "group": "Интерьер"
    },
@@ -3272,40 +2452,100 @@
     "name": "Style 1",
     "price": 50000,
     "priceMax": 0,
-    "group": "Графика"
+    "group": "Графика пола"
    },
    {
     "name": "Style 2",
-    "price": 0,
+    "price": 95000,
     "priceMax": 0,
-    "group": "Графика"
+    "group": "Графика пола"
    },
    {
     "name": "Style 3",
-    "price": 0,
+    "price": 110000,
     "priceMax": 0,
-    "group": "Графика"
+    "group": "Графика пола"
    },
    {
-    "name": "Офисная мебель",
+    "name": "Style 4",
+    "price": 125000,
+    "priceMax": 0,
+    "group": "Графика пола"
+   },
+   {
+    "name": "Style 5",
+    "price": 140000,
+    "priceMax": 0,
+    "group": "Графика пола"
+   },
+   {
+    "name": "Style 6",
+    "price": 155000,
+    "priceMax": 0,
+    "group": "Графика пола"
+   },
+   {
+    "name": "Style 7",
+    "price": 170000,
+    "priceMax": 0,
+    "group": "Графика пола"
+   },
+   {
+    "name": "Style 8",
+    "price": 185000,
+    "priceMax": 0,
+    "group": "Графика пола"
+   },
+   {
+    "name": "Style 9",
+    "price": 200000,
+    "priceMax": 0,
+    "group": "Графика пола"
+   },
+   {
+    "name": "Standard",
     "price": 100000,
     "priceMax": 0,
     "group": "Мебель"
    },
    {
-    "name": "Современный",
-    "price": 140000,
+    "name": "Traditional",
+    "price": 195000,
+    "priceMax": 0,
+    "group": "Мебель"
+   },
+   {
+    "name": "Modern",
+    "price": 280000,
+    "priceMax": 0,
+    "group": "Мебель"
+   },
+   {
+    "name": "Traditional",
+    "price": 235000,
     "priceMax": 0,
     "group": "Жилые помещения"
    },
    {
-    "name": "Мастерская",
+    "name": "Modern",
+    "price": 375000,
+    "priceMax": 0,
+    "group": "Жилые помещения"
+   },
+   {
+    "name": "Workshop",
     "price": 1150000,
     "priceMax": 0,
     "group": "Мастерская"
    }
   ],
   "Офис": [
+   {
+    "name": "Executive Rich",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
    {
     "name": "Executive Cool",
     "price": 415000,
@@ -3457,6 +2697,1232 @@
     "group": "Название организации"
    }
   ],
+  "Автомастерская": [
+   {
+    "name": "Undressed",
+    "price": 250000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Flawless",
+    "price": 265000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Polished",
+    "price": 275000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Concrete Chic",
+    "price": 285000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Nostalgia Trip",
+    "price": 325000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Route 68",
+    "price": 340000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Super Chibi",
+    "price": 360000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Wildstyle",
+    "price": 425000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Race and Chase",
+    "price": 450000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Hot Rod",
+    "price": 25000,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Americana",
+    "price": 62000,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Euro",
+    "price": 68500,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Modern",
+    "price": 75500,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "JPN",
+    "price": 85000,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Wildstyle",
+    "price": 94500,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Joystick",
+    "price": 104500,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Тонировка",
+    "price": 187500,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Персонал",
+    "price": 385000,
+    "priceMax": 0,
+    "group": "Персонал"
+   },
+   {
+    "name": "Подъёмник",
+    "price": 650000,
+    "priceMax": 0,
+    "group": "Подъёмник"
+   },
+   {
+    "name": "Личные апартаменты",
+    "price": 340000,
+    "priceMax": 0,
+    "group": "Жилые помещения"
+   },
+   {
+    "name": "Членство",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Членство в Car Meet"
+   }
+  ],
+  "Аркада": [
+   {
+    "name": "Total Focus",
+    "price": 175000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Take a Shine",
+    "price": 290000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Exposed Hipster",
+    "price": 470000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Naked",
+    "price": 25000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Pixelated Thought",
+    "price": 50500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Racing Stripes",
+    "price": 56000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Spray Forever",
+    "price": 61500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "So Kawaii",
+    "price": 68000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Another Realm",
+    "price": 76000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Wireframed",
+    "price": 86000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "All The Colors",
+    "price": 96000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "O Edgy",
+    "price": 107500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Naked",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "The Lab",
+    "price": 78000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Scale Up",
+    "price": 86000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Intergalactic",
+    "price": 94500,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Yay Rainbow",
+    "price": 104500,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Thunderclap",
+    "price": 117000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Understated Stars",
+    "price": 132000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Super Fun Playthings",
+    "price": 148000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Prim and Proper",
+    "price": 165000,
+    "priceMax": 0,
+    "group": "Пол"
+   },
+   {
+    "name": "Naked",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "Emulator",
+    "price": 107500,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "Crotch Rocket",
+    "price": 128000,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "Game Over",
+    "price": 149000,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "BFFL",
+    "price": 171000,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "Mighty Sword",
+    "price": 201000,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "LS Nights",
+    "price": 240500,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "Penetrator",
+    "price": 280000,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "Adult Content",
+    "price": 320000,
+    "priceMax": 0,
+    "group": "Неон"
+   },
+   {
+    "name": "Personal Quarters",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Личные апартаменты"
+   },
+   {
+    "name": "High Score Screens",
+    "price": 295000,
+    "priceMax": 0,
+    "group": "Экраны"
+   },
+   {
+    "name": "Garage",
+    "price": 215000,
+    "priceMax": 0,
+    "group": "Гараж"
+   },
+   {
+    "name": "Door Security",
+    "price": 425000,
+    "priceMax": 0,
+    "group": "Дверь хранилища"
+   },
+   {
+    "name": "Vault Door",
+    "price": 900000,
+    "priceMax": 0,
+    "group": "Дверь хранилища"
+   },
+   {
+    "name": "Casino Model",
+    "price": 130000,
+    "priceMax": 0,
+    "group": "Макет казино"
+   }
+  ],
+  "Агентство": [
+   {
+    "name": "Power & Money",
+    "price": 195000,
+    "priceMax": 0,
+    "group": "Искусство"
+   },
+   {
+    "name": "Pop & Hype",
+    "price": 265000,
+    "priceMax": 0,
+    "group": "Искусство"
+   },
+   {
+    "name": "Loyalty & Respect",
+    "price": 340000,
+    "priceMax": 0,
+    "group": "Искусство"
+   },
+   {
+    "name": "Floral",
+    "price": 187500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Marble",
+    "price": 208500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Geometric",
+    "price": 232500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Designer",
+    "price": 259500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Presidential",
+    "price": 286500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Exotic",
+    "price": 322500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Tiled",
+    "price": 360000,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Organic",
+    "price": 400500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Royal",
+    "price": 442500,
+    "priceMax": 0,
+    "group": "Обои"
+   },
+   {
+    "name": "Charcoal",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Sage",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Green",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Gray",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Purple",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Red",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Brown",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Ash",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Moss",
+    "price": 100000,
+    "priceMax": 0,
+    "group": "Отделка"
+   },
+   {
+    "name": "Armory",
+    "price": 720000,
+    "priceMax": 0,
+    "group": "Арсенал"
+   },
+   {
+    "name": "Accommodation",
+    "price": 275000,
+    "priceMax": 0,
+    "group": "Жилые помещения"
+   },
+   {
+    "name": "Vehicle Workshop",
+    "price": 800000,
+    "priceMax": 0,
+    "group": "Мастерская"
+   }
+  ],
+  "Бункер": [
+   {
+    "name": "Option 1",
+    "price": 175000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Option 2",
+    "price": 215000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Option 3",
+    "price": 290000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Personal Quarters",
+    "price": 265000,
+    "priceMax": 0,
+    "group": "Личные апартаменты"
+   },
+   {
+    "name": "Black",
+    "price": 740000,
+    "priceMax": 0,
+    "group": "Тир"
+   },
+   {
+    "name": "White",
+    "price": 845000,
+    "priceMax": 0,
+    "group": "Тир"
+   },
+   {
+    "name": "Gun Locker",
+    "price": 175000,
+    "priceMax": 0,
+    "group": "Оружейный шкаф"
+   },
+   {
+    "name": "Caddy 1",
+    "price": 85000,
+    "priceMax": 0,
+    "group": "Транспорт"
+   },
+   {
+    "name": "Caddy 2",
+    "price": 120000,
+    "priceMax": 0,
+    "group": "Транспорт"
+   }
+  ],
+  "Фасилити": [
+   {
+    "name": "Utility",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Expertise",
+    "price": 187500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Altitude",
+    "price": 225000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Power",
+    "price": 262500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Authority",
+    "price": 300000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Influence",
+    "price": 337500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Order",
+    "price": 375000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Empire",
+    "price": 412500,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Supremacy",
+    "price": 450000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Вариант 1",
+    "price": 65000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 2",
+    "price": 77000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 3",
+    "price": 90500,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 4",
+    "price": 106500,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Вариант 5",
+    "price": 124000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Utility",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Лаунж"
+   },
+   {
+    "name": "Prestige",
+    "price": 186500,
+    "priceMax": 0,
+    "group": "Лаунж"
+   },
+   {
+    "name": "Premier",
+    "price": 245000,
+    "priceMax": 0,
+    "group": "Лаунж"
+   },
+   {
+    "name": "Utility",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Спальня"
+   },
+   {
+    "name": "Prestige",
+    "price": 235000,
+    "priceMax": 0,
+    "group": "Спальня"
+   },
+   {
+    "name": "Premier",
+    "price": 290000,
+    "priceMax": 0,
+    "group": "Спальня"
+   },
+   {
+    "name": "Orbital Cannon",
+    "price": 900000,
+    "priceMax": 0,
+    "group": "Орбитальная пушка"
+   },
+   {
+    "name": "Security Room",
+    "price": 775000,
+    "priceMax": 0,
+    "group": "Комната безопасности"
+   }
+  ],
+  "Ночной клуб": [
+   {
+    "name": "Concrete",
+    "price": 175000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Possibilities",
+    "price": 225000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Opulence",
+    "price": 300000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Cathedral",
+    "price": 88000,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Lightning Storm",
+    "price": 140000,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Surge",
+    "price": 217500,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Dazzle",
+    "price": 295000,
+    "priceMax": 0,
+    "group": "Свет"
+   },
+   {
+    "name": "Название и шрифт",
+    "price": 33500,
+    "priceMax": 0,
+    "group": "Название клуба"
+   },
+   {
+    "name": "2 Girls",
+    "price": 213500,
+    "priceMax": 0,
+    "group": "Танцоры"
+   },
+   {
+    "name": "2 Boys",
+    "price": 213500,
+    "priceMax": 0,
+    "group": "Танцоры"
+   },
+   {
+    "name": "1 Boy 1 Girl",
+    "price": 233500,
+    "priceMax": 0,
+    "group": "Танцоры"
+   },
+   {
+    "name": "Dry Ice",
+    "price": 345000,
+    "priceMax": 0,
+    "group": "Сухой лёд"
+   },
+   {
+    "name": "B2–B5",
+    "price": 1702550,
+    "priceMax": 0,
+    "group": "Склад (этажи)"
+   },
+   {
+    "name": "B2–B4",
+    "price": 441350,
+    "priceMax": 0,
+    "group": "Гараж (этажи)"
+   },
+   {
+    "name": "Equipment Upgrade",
+    "price": 1425000,
+    "priceMax": 0,
+    "group": "Улучшения"
+   },
+   {
+    "name": "Staff Upgrade",
+    "price": 475000,
+    "priceMax": 0,
+    "group": "Персонал"
+   },
+   {
+    "name": "Security Upgrade",
+    "price": 695000,
+    "priceMax": 0,
+    "group": "Безопасность"
+   }
+  ],
+  "Утилизационный цех": [
+   {
+    "name": "Серый",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Красный",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Синий",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Оранжевый",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Жёлтый",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Зелёный",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Розовый",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Бирюзовый",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тёмно-серый",
+    "price": 75000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Договорные тарифы",
+    "price": 450000,
+    "priceMax": 0,
+    "group": "Тарифы"
+   },
+   {
+    "name": "Эвакуатор",
+    "price": 1100000,
+    "priceMax": 0,
+    "group": "Эвакуатор"
+   },
+   {
+    "name": "Эвакуатор Beater",
+    "price": 650000,
+    "priceMax": 0,
+    "group": "Эвакуатор"
+   },
+   {
+    "name": "Настенный сейф",
+    "price": 250000,
+    "priceMax": 0,
+    "group": "Сейф"
+   },
+   {
+    "name": "Персонал",
+    "price": 625000,
+    "priceMax": 0,
+    "group": "Персонал"
+   }
+  ],
+  "Склад транспорта": [
+   {
+    "name": "Basic",
+    "price": 125000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Urban",
+    "price": 230000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Branded",
+    "price": 295000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   }
+  ],
+  "Арена": [
+   {
+    "name": "Modern",
+    "price": 180000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Urban",
+    "price": 260000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Geometry 1: Urban Camo",
+    "price": 120000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Geometry 2: Chevron",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Utopia 1: Le Chien",
+    "price": 185000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Utopia 2: Sebastian Dix",
+    "price": 210000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Utopia 3: Medici",
+    "price": 245000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Dystopia 1: Toxic Safari",
+    "price": 320000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Dystopia 2: Fallen Idols",
+    "price": 350000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Dystopia 3: Wastebrand",
+    "price": 395000,
+    "priceMax": 0,
+    "group": "Графика"
+   },
+   {
+    "name": "Bright Pink/Pink w/ White",
+    "price": 265000,
+    "priceMax": 0,
+    "group": "Цвет пола"
+   },
+   {
+    "name": "Garage Floor B1",
+    "price": 195000,
+    "priceMax": 0,
+    "group": "Гараж (этажи)"
+   },
+   {
+    "name": "Garage Floor B2",
+    "price": 265000,
+    "priceMax": 0,
+    "group": "Гараж (этажи)"
+   },
+   {
+    "name": "Benny's O.M.W. Mechanic",
+    "price": 247500,
+    "priceMax": 0,
+    "group": "Механик"
+   },
+   {
+    "name": "Weapons Expert",
+    "price": 727500,
+    "priceMax": 0,
+    "group": "Оружейник"
+   },
+   {
+    "name": "Personal Quarters",
+    "price": 220000,
+    "priceMax": 0,
+    "group": "Личные апартаменты"
+   }
+  ],
+  "Байк-клуб": [
+   {
+    "name": "Wall Style A",
+    "price": 74000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Wall Style B",
+    "price": 138000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Wall Hanging A",
+    "price": 45000,
+    "priceMax": 0,
+    "group": "Стена"
+   },
+   {
+    "name": "Wall Hanging B",
+    "price": 98000,
+    "priceMax": 0,
+    "group": "Стена"
+   },
+   {
+    "name": "Furniture Option A",
+    "price": 81000,
+    "priceMax": 0,
+    "group": "Мебель"
+   },
+   {
+    "name": "Furniture Option B",
+    "price": 164000,
+    "priceMax": 0,
+    "group": "Мебель"
+   },
+   {
+    "name": "Mural 1",
+    "price": 80000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 2",
+    "price": 86500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 3",
+    "price": 93000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 4",
+    "price": 99500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 5",
+    "price": 106000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 6",
+    "price": 112500,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 7",
+    "price": 119000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 8",
+    "price": 132000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Mural 9",
+    "price": 150000,
+    "priceMax": 0,
+    "group": "Мурал"
+   },
+   {
+    "name": "Эмблема",
+    "price": 50000,
+    "priceMax": 0,
+    "group": "Эмблема"
+   },
+   {
+    "name": "Название и шрифт",
+    "price": 33500,
+    "priceMax": 0,
+    "group": "Название клуба"
+   },
+   {
+    "name": "Gun Locker",
+    "price": 320000,
+    "priceMax": 0,
+    "group": "Оружейный шкаф"
+   },
+   {
+    "name": "Custom Bike Shop",
+    "price": 530000,
+    "priceMax": 0,
+    "group": "Мастерская"
+   }
+  ],
+  "Офис залога": [
+   {
+    "name": "Penal Vintage",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Criminal Patterns",
+    "price": 125000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Courtroom Teak",
+    "price": 145000,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Personal Quarters",
+    "price": 295000,
+    "priceMax": 0,
+    "group": "Личные апартаменты"
+   },
+   {
+    "name": "Gun Locker",
+    "price": 175000,
+    "priceMax": 0,
+    "group": "Оружейный шкаф"
+   },
+   {
+    "name": "1 агент",
+    "price": 750000,
+    "priceMax": 0,
+    "group": "Агенты"
+   },
+   {
+    "name": "2 агента",
+    "price": 1500000,
+    "priceMax": 0,
+    "group": "Агенты"
+   },
+   {
+    "name": "Armor Plating",
+    "price": 125000,
+    "priceMax": 0,
+    "group": "Бронирование Burrito"
+   }
+  ],
+  "Апартаменты": [
+   {
+    "name": "Стандартный интерьер",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   },
+   {
+    "name": "Обновлённый интерьер",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Интерьер"
+   }
+  ],
+  "Вертолётное бюро": [
+   {
+    "name": "Тонировка 1",
+    "price": 0,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 2",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 3",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 4",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 5",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 6",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 7",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 8",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   },
+   {
+    "name": "Тонировка 9",
+    "price": 10000,
+    "priceMax": 0,
+    "group": "Тонировка"
+   }
+  ],
   "Склад": [
    {
     "name": "Armor Upgrade",
@@ -3481,90 +3947,6 @@
     "price": 0,
     "priceMax": 0,
     "group": "Транспорт"
-   }
-  ],
-  "Склад транспорта": [
-   {
-    "name": "Basic",
-    "price": 125000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Urban",
-    "price": 230000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Branded",
-    "price": 295000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   }
-  ],
-  "Офис залога": [
-   {
-    "name": "Тюремный винтаж",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Криминальные узоры",
-    "price": 125000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Тиковый суд",
-    "price": 145000,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Личные апартаменты",
-    "price": 295000,
-    "priceMax": 0,
-    "group": "Личные апартаменты"
-   },
-   {
-    "name": "Оружейный шкаф",
-    "price": 175000,
-    "priceMax": 0,
-    "group": "Оружейный шкаф"
-   },
-   {
-    "name": "1 агент",
-    "price": 750000,
-    "priceMax": 0,
-    "group": "Агенты"
-   },
-   {
-    "name": "2 агента",
-    "price": 1500000,
-    "priceMax": 0,
-    "group": "Агенты"
-   },
-   {
-    "name": "Бронирование Burrito",
-    "price": 125000,
-    "priceMax": 0,
-    "group": "Бронирование Burrito"
-   }
-  ],
-  "Апартаменты": [
-   {
-    "name": "Стандартный интерьер",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Интерьер"
-   },
-   {
-    "name": "Обновлённый интерьер",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Интерьер"
    }
   ],
   "Производство документов": [
@@ -3665,62 +4047,6 @@
     "price": 570000,
     "priceMax": 0,
     "group": "Улучшения"
-   }
-  ],
-  "Вертолётное бюро": [
-   {
-    "name": "Тонировка 1",
-    "price": 0,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 2",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 3",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 4",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 5",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 6",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 7",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 8",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
-   },
-   {
-    "name": "Тонировка 9",
-    "price": 10000,
-    "priceMax": 0,
-    "group": "Тонировка"
    }
   ]
  }
