@@ -7,20 +7,26 @@ const data = JSON.parse(await fs.readFile('data/properties.json', 'utf8'));
 
 // улучшения конкретного объекта (по id) — перекрывают набор своего типа
 const perObject = JSON.parse(await fs.readFile('data/upgrades-objects.json', 'utf8').catch(() => '{}'));
+// условия показа: какие группы открываются после покупки чего-то другого
+const requires = JSON.parse(await fs.readFile('data/upgrade-requires.json', 'utf8').catch(() => ({})));
 const objects = new Map(data.properties.map((p) => [p.id, p]));
 
-function flatten(groups) {
+function flatten(groups, conds = {}) {
   const flat = [];
   for (const [group, g] of Object.entries(groups)) {
+    const cond = conds[group] || {};
     for (const v of g.variants || []) {
-      flat.push({ name: v.name, price: Math.max(0, Number(v.price) || 0), priceMax: 0, group });
+      const row = { name: v.name, price: Math.max(0, Number(v.price) || 0), priceMax: 0, group };
+      if (cond.requires) row.requires = cond.requires;
+      if (cond.requiresGroup) row.requiresGroup = cond.requiresGroup;
+      flat.push(row);
     }
   }
   return flat;
 }
 
 const upgrades = {};
-for (const [type, groups] of Object.entries(final)) upgrades[type] = flatten(groups);
+for (const [type, groups] of Object.entries(final)) upgrades[type] = flatten(groups, requires[type] || {});
 
 for (const [id, groups] of Object.entries(perObject)) {
   const prop = objects.get(id);
@@ -29,7 +35,7 @@ for (const [id, groups] of Object.entries(perObject)) {
     process.exitCode = 1;
     continue;
   }
-  prop.upgrades = flatten(groups);
+  prop.upgrades = flatten(groups, requires[id] || {});
 }
 
 // типы, которых нет в ручном наборе, оставляем как были

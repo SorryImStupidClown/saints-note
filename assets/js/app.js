@@ -747,6 +747,8 @@
 
   // группы «только один вариант»: интерьер, мурал, пол, неон, свет, вывески
   const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Графика пола', 'Автомастерская', 'Emblem', 'Car Lift', 'Tow Truck', 'Танцоры', 'Жилые помещения', 'Личные апартаменты', 'Световое оборудование', 'Стена', 'Мебель', 'Эмблема', 'Свет', 'Тонировка', 'Искусство', 'Обои', 'Отделка', 'Тир', 'Транспорт', 'Лаунж', 'Спальня', 'Гараж — интерьер', 'Гараж — свет', 'Гараж — вывески', 'Гараж — пол', 'Агенты', 'Защита автопилота', 'Гараж', 'Экраны', 'Дверь хранилища', 'Мастерская', 'Оружейный шкаф', 'Название клуба', 'Название организации', 'Цвета', 'Узоры', 'Декор', 'Оттенок']);
+  // составные группы («Гараж · освещение») — тоже выбор одного варианта
+  const isExclusive = (group) => EXCLUSIVE_GROUPS.has(group) || String(group).includes(' · ');
   const normName = (s) => String(s || '').toLowerCase().replace(/[^a-zа-яё0-9]+/gi, '');
 
   // Старые сохранения держат английские названия («Equipment Upgrade»),
@@ -777,6 +779,11 @@
     'security': 'Охрана',
     'staffupgrade': 'Персонал',
     'equipmentupgrade': 'Оборудование',
+    // старые названия групп гаража офиса
+    'интерьер1': 'Интерьер 1',
+    'освещение1': 'Освещение 1',
+    'вывески1': 'Вывески 1',
+    'пол1': 'Пол 1',
   };
   // ключ сравнения: русское название из каталога или приведённый английский алиас
   const nameKey = (s) => {
@@ -796,6 +803,9 @@
         price: st ? st.price : p.price,
         bought: st ? st.bought : false,
         group: p.group || 'Прочее',
+        // «требует» — улучшение доступно только после покупки другого
+        requires: p.requires || '',
+        requiresGroup: p.requiresGroup || '',
         fromPreset: true,
       });
     }
@@ -811,10 +821,50 @@
         price: st.price,
         bought: st.bought,
         group: st.group || 'Прочее',
+        requires: st.requires || '',
+        requiresGroup: st.requiresGroup || '',
         fromPreset: false,
       });
     }
     return rows;
+  }
+
+  /* ---- улучшения с условием: мастерская в офисе, этажи гаража и т. п. ----
+     Строка-«ворота» (Гараж 1, Автомастерская) не открывается, пока её не купили.
+     «Открыто» = строка куплена, а если она просит группу — ещё и в той группе
+     выбран хотя бы один вариант. */
+  // «открыто» ли улучшение. rows по умолчанию — текущий черновик окна улучшений;
+  // в мастере добавления объекта передаём список объекта.
+  function upOpen(row, rows) {
+    if (!row) return false;
+    const list = Array.isArray(rows) ? rows : upgradeDraft;
+    if (row.requiresGroup) {
+      return list.some((u) => u !== row && u.bought && u.group === row.requiresGroup);
+    }
+    if (row.requires) {
+      const key = nameKey(row.requires);
+      const gate = list.find((u) => nameKey(u.name) === key);
+      if (!gate) return false;
+      // «ворота» — это обычная покупка: галочка (или выбранный вариант в списке)
+      return Boolean(gate.bought);
+    }
+    return true;
+  }
+
+  // пометить как невыбранное всё, что потеряло опору (например, сняли мастерскую)
+  function closeLostRows(rows) {
+    const list = Array.isArray(rows) ? rows : upgradeDraft;
+    let changed = true;
+    while (changed) {
+      changed = false;
+      for (const u of list) {
+        if (u.bought && u.requires && !upOpen(u, list)) {
+          u.bought = false;
+          changed = true;
+        }
+      }
+    }
+    return list;
   }
 
   function openUpgrades(kind, id) {
@@ -852,6 +902,8 @@
     const order = [];
     const groups = new Map();
     for (const u of upgradeDraft) {
+      // закрытые улучшения не показываем, пока не отмечено то, от чего они зависят
+      if (u.requires && !upOpen(u)) continue;
       const g = u.group || 'Прочее';
       if (!groups.has(g)) { groups.set(g, []); order.push(g); }
       groups.get(g).push(u);
@@ -860,7 +912,7 @@
     let html = '';
     for (const g of order) {
       const items = groups.get(g);
-      if (EXCLUSIVE_GROUPS.has(g) && items.every((u) => u.fromPreset)) {
+      if (isExclusive(g) && items.every((u) => u.fromPreset)) {
         html += exclusiveBlock(g, items);
         continue;
       }
@@ -873,6 +925,7 @@
           ${u.fromPreset
             ? `<span class="up-static" title="${esc(u.name)}">${esc(u.name)}</span>`
             : `<input class="up-name" data-up-name data-up-id="${esc(u.id)}" value="${esc(u.name)}" placeholder="Название" maxlength="60">`}
+          ${u.requiresGroup || u.requires ? `<span class="up-lock" title="${esc(u.requiresGroup ? 'Открывается вместе с: ' + u.requiresGroup : 'Требует: ' + u.requires)}">после</span>` : ''}
           <input class="up-price" data-up-price data-up-id="${esc(u.id)}" value="${u.price ? moneyFmt.format(Math.round(u.price)) : ''}" inputmode="numeric" placeholder="Цена">
           <button type="button" class="icon-btn up-del" data-up-del data-up-id="${esc(u.id)}" aria-label="Удалить">
             <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
@@ -927,6 +980,7 @@
     const preset = data?.preset || [];
     if (!preset.length) { toast('Готового набора нет', { type: 'warn' }); return; }
     upgradeDraft = mergeWithPreset(preset, upgradeDraft);
+    closeLostRows();
     renderUpgradeRows();
     toast('Список обновлён из каталога', { type: 'ok', duration: 1800 });
   }
@@ -1124,13 +1178,18 @@
     const p = PROPS.find((x) => x.id === pick.propId);
     if (!p) { pick.step = 1; renderPropWizard(); return; }
     if (!pick.upgrades.length) {
-      pick.upgrades = presetOf(p).map((u) => ({ name: u.name, price: u.price, bought: false, group: u.group || 'Прочее' }));
+      pick.upgrades = presetOf(p).map((u) => ({
+        name: u.name, price: u.price, bought: false, group: u.group || 'Прочее',
+        requires: u.requires || '', requiresGroup: u.requiresGroup || '',
+      }));
     }
     $('#prop-title').textContent = p.name;
     $('#prop-kicker').textContent = `${p.type} · ${p.price ? fmtMoney(p.price) : 'цена не указана'}`;
     const ordered = [];
     const grouped = new Map();
     pick.upgrades.forEach((u, i) => {
+      // закрытые улучшения не показываем, пока не отмечено то, от чего они зависят
+      if (u.requires && !upOpen(u, pick.upgrades)) return;
       const g = u.group || 'Прочее';
       if (!grouped.has(g)) { grouped.set(g, []); ordered.push(g); }
       grouped.get(g).push({ u, i });
@@ -1139,7 +1198,7 @@
     let html = '';
     for (const g of ordered) {
       const items = grouped.get(g);
-      if (EXCLUSIVE_GROUPS.has(g)) {
+      if (isExclusive(g)) {
         const chosen = items.find((x) => x.u.bought);
         html += `<div class="up-group">
           <div class="up-group-head"><span>${esc(g)}</span><span>выберите один</span></div>
@@ -1759,13 +1818,18 @@
         upgradeDraft.forEach((u) => {
           if ((u.group || 'Прочее') === g) u.bought = u.id === sel.value;
         });
+        // сняли вариант, от которого зависят другие строки — они закрываются
+        closeLostRows();
         renderUpgradeRows();
         return;
       }
       if (event.target.matches('[data-up-bought]')) {
         const u = upById(event.target.dataset.upId);
         if (u) u.bought = event.target.checked;
-        updateUpgradeTotal();
+        // сняли «ворота» (мастерскую, этаж гаража) — зависимые строки закрываются и прячутся
+        if (u && u.bought === false) closeLostRows();
+        // перерисовываем всегда: купленное «ворота» открывает новые группы
+        renderUpgradeRows();
         return;
       }
       if (event.target.id === 'detail-move' && currentDetailId) {
@@ -1805,8 +1869,9 @@
       if (event.target.matches('[data-pick-up]')) {
         const i = Number(event.target.dataset.pickUp);
         if (pick.upgrades[i]) pick.upgrades[i].bought = event.target.checked;
-        event.target.closest('.pick-row')?.classList.toggle('is-on', event.target.checked);
-        updatePickTotal();
+        // сняли «ворота» — зависимые улучшения закрываются и прячутся
+        closeLostRows(pick.upgrades);
+        renderPropWizard();
         return;
       }
     });
