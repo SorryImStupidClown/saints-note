@@ -24,6 +24,9 @@
   const TYPE_RENAMES = new Map(window.GTA_TYPE_RENAMES || []);
   const renameType = (type) => TYPE_RENAMES.get(type) || type;
   const presetFor = (type) => UPG[type] || UPG[UPG_ALIAS[type]] || UPG[renameType(type)] || [];
+  // набор улучшений конкретного объекта (например, пентхаус в казино), если он есть в каталоге
+  const presetOf = (prop) => (Array.isArray(prop?.preset) && prop.preset.length ? prop.preset : presetFor(String(prop?.type || '')));
+  const CAT_PROP = new Map(PROPS.map((p) => [p.id, p]));
 
   const CLASS_COLORS = {
     'Open Wheel': '#ef233c', Super: '#ff4fa3', Sports: '#d946ef', 'Sports Classics': '#ffb703',
@@ -67,6 +70,8 @@
   const PROPERTY_ICONS = {
     'Дом': '<path d="M4 11 12 4l8 7v9H4z"/><path d="M9 20v-6h6v6"/>',
     'Апартаменты': '<path d="M4 11 12 4l8 7v9H4z"/><path d="M9 20v-6h6v6"/>',
+    'Пентхаус': '<path d="M3 20h18M5 20V8h14v12"/><path d="M8 20v-5h8v5"/><path d="M12 3v5M9 6h6"/>',
+    'Особняк': '<path d="M2 20h20M4 20V11l8-6 8 6v9"/><path d="M9 20v-5h6v5"/><path d="M4 11h16M7 8V6M17 8V6"/>',
     'Гараж': '<path d="M3 20V9l9-5 9 5v11"/><path d="M7 20v-7h10v7"/><path d="M7 16h10"/>',
     'Автосалон': '<path d="M4 15l2-5h12l2 5v4H4z"/><circle cx="8" cy="19" r="1.6"/><circle cx="16" cy="19" r="1.6"/>',
     'Автомастерская': '<path d="M4 15l2-5h12l2 5v4H4z"/><circle cx="8" cy="19" r="1.6"/><circle cx="16" cy="19" r="1.6"/>',
@@ -99,6 +104,8 @@
     'Офис': { labels: ['Гараж · этаж 1', 'Гараж · этаж 2', 'Гараж · этаж 3'] },
     'Ночной клуб': { labels: ['Гараж · уровень B1', 'Гараж · уровень B2', 'Гараж · уровень B3', 'Гараж · уровень B4'] },
     'Аркада': { labels: ['Гараж'] },
+    // у особняка гараж на 20 машин разбит на два подземных уровня по 10
+    'Особняк': { labels: ['Гараж · уровень B1', 'Гараж · уровень B2'] },
   };
   const floorLabels = (p) => (p && FLOOR_TYPES[p.type] ? FLOOR_TYPES[p.type].labels : []);
   // индекс этажа из сохранения: null — этаж не выбран
@@ -152,6 +159,8 @@
   function normalizeState(raw) {
     const properties = (Array.isArray(raw?.properties) ? raw.properties : []).map((p, i) => ({
       id: String(p?.id || uid('p') + i),
+      // id в каталоге недвижимости — по нему находится набор улучшений конкретного объекта
+      catalogId: p?.catalogId ? String(p.catalogId) : '',
       name: String(p?.name || 'Без названия'),
       type: renameType(String(p?.type || 'Объект')),
       location: String(p?.location || ''),
@@ -720,7 +729,7 @@
     if (kind === 'property') {
       const p = propertyById(id);
       if (!p) return null;
-      return { title: p.name, type: p.type, list: p.upgrades, preset: presetFor(p.type) };
+      return { title: p.name, type: p.type, list: p.upgrades, preset: presetOf(CAT_PROP.get(p.catalogId) || p) };
     }
     const v = vehicleById(id);
     if (!v) return null;
@@ -737,14 +746,49 @@
   let upgradeDraft = [];
 
   // группы «только один вариант»: интерьер, мурал, пол, неон, свет, вывески
-  const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Графика пола', 'Автомастерская', 'Emblem', 'Car Lift', 'Tow Truck', 'Танцоры', 'Жилые помещения', 'Личные апартаменты', 'Световое оборудование', 'Стена', 'Мебель', 'Эмблема', 'Свет', 'Тонировка', 'Искусство', 'Обои', 'Отделка', 'Тир', 'Транспорт', 'Лаунж', 'Спальня', 'Гараж — интерьер', 'Гараж — свет', 'Гараж — вывески', 'Гараж — пол', 'Агенты', 'Защита автопилота', 'Гараж', 'Экраны', 'Дверь хранилища', 'Мастерская', 'Оружейный шкаф', 'Название клуба', 'Название организации']);
+  const EXCLUSIVE_GROUPS = new Set(['Интерьер', 'Мурал', 'Пол', 'Неон', 'Освещение', 'Вывески', 'Графика', 'Графика пола', 'Автомастерская', 'Emblem', 'Car Lift', 'Tow Truck', 'Танцоры', 'Жилые помещения', 'Личные апартаменты', 'Световое оборудование', 'Стена', 'Мебель', 'Эмблема', 'Свет', 'Тонировка', 'Искусство', 'Обои', 'Отделка', 'Тир', 'Транспорт', 'Лаунж', 'Спальня', 'Гараж — интерьер', 'Гараж — свет', 'Гараж — вывески', 'Гараж — пол', 'Агенты', 'Защита автопилота', 'Гараж', 'Экраны', 'Дверь хранилища', 'Мастерская', 'Оружейный шкаф', 'Название клуба', 'Название организации', 'Цвета', 'Узоры', 'Декор', 'Оттенок']);
   const normName = (s) => String(s || '').toLowerCase().replace(/[^a-zа-яё0-9]+/gi, '');
+
+  // Старые сохранения держат английские названия («Equipment Upgrade»),
+  // а в каталоге теперь русские («Оборудование»). Сводим их, чтобы не было дублей.
+  const RU_ALIAS = {
+    'equipmentupgrade': 'Оборудование',
+    'staffupgrade': 'Персонал',
+    'securityupgrade': 'Охрана',
+    'staff': 'Персонал',
+    'moneysafe': 'Сейф для денег',
+    'gunlocker': 'Оружейный шкаф',
+    'accommodation': 'Жилые помещения',
+    'accomodation': 'Жилые помещения',
+    'organizationname': 'Название',
+    'tint': 'Тонировка',
+    'carlift': 'Подъёмник',
+    'personalquarters': 'Личные апартаменты',
+    'membership': 'Членство',
+    'gettradrates': 'Договорные тарифы',
+    'gettradeates': 'Договорные тарифы',
+    'towtruck': 'Эвакуатор',
+    'towtruckbeater': 'Эвакуатор Beater',
+    'wallsafe': 'Настенный сейф',
+    'emblem': 'Эмблема',
+    'armorplating': 'Бронирование Burrito',
+    'dryice': 'Сухой лёд',
+    'equipment': 'Оборудование',
+    'security': 'Охрана',
+    'staffupgrade': 'Персонал',
+    'equipmentupgrade': 'Оборудование',
+  };
+  // ключ сравнения: русское название из каталога или приведённый английский алиас
+  const nameKey = (s) => {
+    const n = normName(s);
+    return RU_ALIAS[n] ? normName(RU_ALIAS[n]) : n;
+  };
 
   function mergeWithPreset(preset, stored) {
     const rows = [];
     const used = new Set();
     for (const p of preset) {
-      const st = (stored || []).find((u) => normName(u.name) === normName(p.name));
+      const st = (stored || []).find((u) => nameKey(u.name) === nameKey(p.name));
       if (st) used.add(st.id);
       rows.push({
         id: st?.id || uid('up'),
@@ -756,7 +800,19 @@
       });
     }
     for (const st of stored || []) {
-      if (!used.has(st.id)) rows.push({ id: st.id, name: st.name, price: st.price, bought: st.bought, group: st.group || 'Прочее', fromPreset: false });
+      if (used.has(st.id)) continue;
+      // своя строка, но если это старый английский дубль — подписываем по-русски
+      const alias = RU_ALIAS[normName(st.name)];
+      // и не показываем, если такая позиция уже есть в наборе
+      if (alias && preset.some((p) => normName(p.name) === normName(alias))) continue;
+      rows.push({
+        id: st.id,
+        name: alias || st.name,
+        price: st.price,
+        bought: st.bought,
+        group: st.group || 'Прочее',
+        fromPreset: false,
+      });
     }
     return rows;
   }
@@ -1008,10 +1064,16 @@
     openModal('modal-propcatalog');
   }
 
+  // «Жильё» и «Бизнесы» держим рядом по смыслу: пентхаус и особняки — тоже жильё
+  const TYPE_ORDER = ['Апартаменты', 'Пентхаус', 'Особняк'];
   function typeCounts() {
     const counts = new Map();
     for (const p of PROPS) counts.set(p.type, (counts.get(p.type) || 0) + 1);
-    return [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], 'ru'));
+    const rank = (t) => {
+      const at = TYPE_ORDER.indexOf(t);
+      return at < 0 ? TYPE_ORDER.length : at;
+    };
+    return [...counts.entries()].sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0], 'ru'));
   }
 
   function renderPropWizard() {
@@ -1062,7 +1124,7 @@
     const p = PROPS.find((x) => x.id === pick.propId);
     if (!p) { pick.step = 1; renderPropWizard(); return; }
     if (!pick.upgrades.length) {
-      pick.upgrades = presetFor(p.type).map((u) => ({ name: u.name, price: u.price, bought: false, group: u.group || 'Прочее' }));
+      pick.upgrades = presetOf(p).map((u) => ({ name: u.name, price: u.price, bought: false, group: u.group || 'Прочее' }));
     }
     $('#prop-title').textContent = p.name;
     $('#prop-kicker').textContent = `${p.type} · ${p.price ? fmtMoney(p.price) : 'цена не указана'}`;
@@ -1124,7 +1186,7 @@
     const upgrades = pick.upgrades.map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: Boolean(u.bought), group: u.group || 'Прочее' }));
     const probe = { price: p.price || 0, owned: true, upgrades };
     state.properties.push({
-      id: p.id, name: p.name, type: p.type, location: p.location || '', capacity: p.capacity || 0,
+      id: p.id, catalogId: p.id, name: p.name, type: p.type, location: p.location || '', capacity: p.capacity || 0,
       image: p.image || '', note: '', price: p.price || 0, priceMax: p.priceMax || 0, owned: true, upgrades,
     });
     saveState();

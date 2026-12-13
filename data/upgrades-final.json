@@ -4,39 +4,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Style 1",
+     "name": "Стиль 1",
      "price": 90000
     },
     {
-     "name": "Style 2",
+     "name": "Стиль 2",
      "price": 100000
     },
     {
-     "name": "Style 3",
+     "name": "Стиль 3",
      "price": 133500
     },
     {
-     "name": "Style 4",
+     "name": "Стиль 4",
      "price": 167000
     },
     {
-     "name": "Style 5",
+     "name": "Стиль 5",
      "price": 200500
     },
     {
-     "name": "Style 6",
+     "name": "Стиль 6",
      "price": 234000
     },
     {
-     "name": "Style 7",
+     "name": "Стиль 7",
      "price": 267500
     },
     {
-     "name": "Style 8",
+     "name": "Стиль 8",
      "price": 301000
     },
     {
-     "name": "Style 9",
+     "name": "Стиль 9",
      "price": 320000
     }
    ]
@@ -45,11 +45,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Style 1",
+     "name": "Освещение 1",
      "price": 50000
     },
     {
-     "name": "Style 2",
+     "name": "Освещение 2",
      "price": 50000
     }
    ]
@@ -58,39 +58,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Style 1",
+     "name": "Пол 1",
      "price": 50000
     },
     {
-     "name": "Style 2",
+     "name": "Пол 2",
      "price": 95000
     },
     {
-     "name": "Style 3",
+     "name": "Пол 3",
      "price": 110000
     },
     {
-     "name": "Style 4",
+     "name": "Пол 4",
      "price": 125000
     },
     {
-     "name": "Style 5",
+     "name": "Пол 5",
      "price": 140000
     },
     {
-     "name": "Style 6",
+     "name": "Пол 6",
      "price": 155000
     },
     {
-     "name": "Style 7",
+     "name": "Пол 7",
      "price": 170000
     },
     {
-     "name": "Style 8",
+     "name": "Пол 8",
      "price": 185000
     },
     {
-     "name": "Style 9",
+     "name": "Пол 9",
      "price": 200000
     }
    ]
@@ -99,15 +99,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Standard",
+     "name": "Стандартный",
      "price": 100000
     },
     {
-     "name": "Traditional",
+     "name": "Мебель · Традиционный",
      "price": 195000
     },
     {
-     "name": "Modern",
+     "name": "Мебель · Современный",
      "price": 280000
     }
    ]
@@ -116,11 +116,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Traditional",
+     "name": "Квартира · Традиционный",
      "price": 235000
     },
     {
-     "name": "Modern",
+     "name": "Квартира · Современный",
      "price": 375000
     }
    ]
@@ -129,7 +129,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Workshop",
+     "name": "Мастерская",
      "price": 1150000
     }
    ]
@@ -140,39 +140,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Executive Rich",
+     "name": "Executive Rich (базовый)",
      "price": 0
     },
     {
-     "name": "Executive Cool",
+     "name": "Executive Cool (прохладный)",
      "price": 415000
     },
     {
-     "name": "Executive Contrast",
+     "name": "Executive Contrast (контрастный)",
      "price": 500000
     },
     {
-     "name": "Old Spice Classical",
+     "name": "Old Spice Classical (классика)",
      "price": 685000
     },
     {
-     "name": "Old Spice Vintage",
+     "name": "Old Spice Vintage (винтаж)",
      "price": 760000
     },
     {
-     "name": "Old Spice Warms",
+     "name": "Old Spice Warms (тёплый)",
      "price": 950000
     },
     {
-     "name": "Power Broker Conservative",
+     "name": "Power Broker Conservative (сдержанный)",
      "price": 835000
     },
     {
-     "name": "Power Broker Polished",
+     "name": "Power Broker Polished (полированный)",
      "price": 910000
     },
     {
-     "name": "Power Broker Ice",
+     "name": "Power Broker Ice (ледяной)",
      "price": 1000000
     }
    ]
@@ -181,19 +181,19 @@
    "single": true,
    "variants": [
     {
-     "name": "Interior 1",
+     "name": "Интерьер 1",
      "price": 150000
     },
     {
-     "name": "Interior 2",
+     "name": "Интерьер 2",
      "price": 285000
     },
     {
-     "name": "Interior 3",
+     "name": "Интерьер 3",
      "price": 415000
     },
     {
-     "name": "Interior 4",
+     "name": "Интерьер 4",
      "price": 500000
     }
    ]
@@ -202,15 +202,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Lighting 1",
+     "name": "Освещение 1",
      "price": 75000
     },
     {
-     "name": "Lighting 2",
+     "name": "Освещение 2",
      "price": 81500
     },
     {
-     "name": "Lighting 3",
+     "name": "Освещение 3",
      "price": 85000
     }
    ]
@@ -219,15 +219,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Signage 1",
+     "name": "Вывески 1",
      "price": 50000
     },
     {
-     "name": "Signage 2",
+     "name": "Вывески 2",
      "price": 62500
     },
     {
-     "name": "Signage 3",
+     "name": "Вывески 3",
      "price": 75000
     }
    ]
@@ -236,15 +236,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Floor 1",
+     "name": "Пол 1",
      "price": 100000
     },
     {
-     "name": "Floor 2",
+     "name": "Пол 2",
      "price": 120000
     },
     {
-     "name": "Floor 3",
+     "name": "Пол 3",
      "price": 132500
     }
    ]
@@ -281,39 +281,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Undressed",
+     "name": "Без отделки",
      "price": 250000
     },
     {
-     "name": "Flawless",
+     "name": "Безупречный",
      "price": 265000
     },
     {
-     "name": "Polished",
+     "name": "Полированный",
      "price": 275000
     },
     {
-     "name": "Concrete Chic",
+     "name": "Бетонный шик",
      "price": 285000
     },
     {
-     "name": "Nostalgia Trip",
+     "name": "Нстальгия",
      "price": 325000
     },
     {
-     "name": "Route 68",
+     "name": "Шоссе 68",
      "price": 340000
     },
     {
-     "name": "Super Chibi",
+     "name": "Супер-чиби",
      "price": 360000
     },
     {
-     "name": "Wildstyle",
+     "name": "Дикий стиль",
      "price": 425000
     },
     {
-     "name": "Race and Chase",
+     "name": "Гонки и погони",
      "price": 450000
     }
    ]
@@ -322,31 +322,31 @@
    "single": true,
    "variants": [
     {
-     "name": "Hot Rod",
+     "name": "Хот-род",
      "price": 25000
     },
     {
-     "name": "Americana",
+     "name": "Американа",
      "price": 62000
     },
     {
-     "name": "Euro",
+     "name": "Евро",
      "price": 68500
     },
     {
-     "name": "Modern",
+     "name": "Современный",
      "price": 75500
     },
     {
-     "name": "JPN",
+     "name": "Япония",
      "price": 85000
     },
     {
-     "name": "Wildstyle",
+     "name": "Эмблема · дикий стиль",
      "price": 94500
     },
     {
-     "name": "Joystick",
+     "name": "Джойстик",
      "price": 104500
     }
    ]
@@ -402,15 +402,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Total Focus",
+     "name": "Полная концентрация",
      "price": 175000
     },
     {
-     "name": "Take a Shine",
+     "name": "Блеск",
      "price": 290000
     },
     {
-     "name": "Exposed Hipster",
+     "name": "Открытый хипстер",
      "price": 470000
     }
    ]
@@ -419,39 +419,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Naked",
+     "name": "Пустой мурал",
      "price": 25000
     },
     {
-     "name": "Pixelated Thought",
+     "name": "Пиксельная мысль",
      "price": 50500
     },
     {
-     "name": "Racing Stripes",
+     "name": "Гоночные полосы",
      "price": 56000
     },
     {
-     "name": "Spray Forever",
+     "name": "Краска навсегда",
      "price": 61500
     },
     {
-     "name": "So Kawaii",
+     "name": "Такое кавайное",
      "price": 68000
     },
     {
-     "name": "Another Realm",
+     "name": "Другое измерение",
      "price": 76000
     },
     {
-     "name": "Wireframed",
+     "name": "Каркас",
      "price": 86000
     },
     {
-     "name": "All The Colors",
+     "name": "Все цвета",
      "price": 96000
     },
     {
-     "name": "O Edgy",
+     "name": "Дерзкий",
      "price": 107500
     }
    ]
@@ -460,39 +460,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Naked",
+     "name": "Пустой пол",
      "price": 50000
     },
     {
-     "name": "The Lab",
+     "name": "Лаборатория",
      "price": 78000
     },
     {
-     "name": "Scale Up",
+     "name": "Увеличить",
      "price": 86000
     },
     {
-     "name": "Intergalactic",
+     "name": "Межгалактический",
      "price": 94500
     },
     {
-     "name": "Yay Rainbow",
+     "name": "Радуга",
      "price": 104500
     },
     {
-     "name": "Thunderclap",
+     "name": "Раскат грома",
      "price": 117000
     },
     {
-     "name": "Understated Stars",
+     "name": "Сдержанные звёзды",
      "price": 132000
     },
     {
-     "name": "Super Fun Playthings",
+     "name": "Весёлые игрушки",
      "price": 148000
     },
     {
-     "name": "Prim and Proper",
+     "name": "Чопорный",
      "price": 165000
     }
    ]
@@ -501,39 +501,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Naked",
+     "name": "Без неона",
      "price": 50000
     },
     {
-     "name": "Emulator",
+     "name": "Эмулятор",
      "price": 107500
     },
     {
-     "name": "Crotch Rocket",
+     "name": "Спортбайк",
      "price": 128000
     },
     {
-     "name": "Game Over",
+     "name": "Игра окончена",
      "price": 149000
     },
     {
-     "name": "BFFL",
+     "name": "Лучшие друзья",
      "price": 171000
     },
     {
-     "name": "Mighty Sword",
+     "name": "Могучий меч",
      "price": 201000
     },
     {
-     "name": "LS Nights",
+     "name": "Ночи Лос-Сантоса",
      "price": 240500
     },
     {
-     "name": "Penetrator",
+     "name": "Пронзатель",
      "price": 280000
     },
     {
-     "name": "Adult Content",
+     "name": "Контент 18+",
      "price": 320000
     }
    ]
@@ -542,7 +542,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Personal Quarters",
+     "name": "Личные апартаменты",
      "price": 150000
     }
    ]
@@ -551,7 +551,7 @@
    "single": true,
    "variants": [
     {
-     "name": "High Score Screens",
+     "name": "Экраны рекордов",
      "price": 295000
     }
    ]
@@ -560,7 +560,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Garage",
+     "name": "Гараж",
      "price": 215000
     }
    ]
@@ -569,11 +569,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Door Security",
+     "name": "Защитная дверь",
      "price": 425000
     },
     {
-     "name": "Vault Door",
+     "name": "Дверь хранилища",
      "price": 900000
     }
    ]
@@ -582,7 +582,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Casino Model",
+     "name": "Макет казино",
      "price": 130000
     }
    ]
@@ -593,15 +593,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Power & Money",
+     "name": "Власть и деньги",
      "price": 195000
     },
     {
-     "name": "Pop & Hype",
+     "name": "Поп и хайп",
      "price": 265000
     },
     {
-     "name": "Loyalty & Respect",
+     "name": "Верность и уважение",
      "price": 340000
     }
    ]
@@ -610,39 +610,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Floral",
+     "name": "Цветочный",
      "price": 187500
     },
     {
-     "name": "Marble",
+     "name": "Мрамор",
      "price": 208500
     },
     {
-     "name": "Geometric",
+     "name": "Геометрический",
      "price": 232500
     },
     {
-     "name": "Designer",
+     "name": "Дизайнерский",
      "price": 259500
     },
     {
-     "name": "Presidential",
+     "name": "Президентский",
      "price": 286500
     },
     {
-     "name": "Exotic",
+     "name": "Экзотический",
      "price": 322500
     },
     {
-     "name": "Tiled",
+     "name": "Плитка",
      "price": 360000
     },
     {
-     "name": "Organic",
+     "name": "Органический",
      "price": 400500
     },
     {
-     "name": "Royal",
+     "name": "Королевский",
      "price": 442500
     }
    ]
@@ -651,39 +651,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Charcoal",
+     "name": "Угольный",
      "price": 100000
     },
     {
-     "name": "Sage",
+     "name": "Шалфей",
      "price": 100000
     },
     {
-     "name": "Green",
+     "name": "Зелёный",
      "price": 100000
     },
     {
-     "name": "Gray",
+     "name": "Серый",
      "price": 100000
     },
     {
-     "name": "Purple",
+     "name": "Фиолетовый",
      "price": 100000
     },
     {
-     "name": "Red",
+     "name": "Красный",
      "price": 100000
     },
     {
-     "name": "Brown",
+     "name": "Коричневый",
      "price": 100000
     },
     {
-     "name": "Ash",
+     "name": "Пепельный",
      "price": 100000
     },
     {
-     "name": "Moss",
+     "name": "Мшистый",
      "price": 100000
     }
    ]
@@ -692,7 +692,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Armory",
+     "name": "Арсенал",
      "price": 720000
     }
    ]
@@ -701,7 +701,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Accommodation",
+     "name": "Жилые помещения",
      "price": 275000
     }
    ]
@@ -710,7 +710,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Vehicle Workshop",
+     "name": "Мастерская для транспорта",
      "price": 800000
     }
    ]
@@ -721,15 +721,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Option 1",
+     "name": "Вариант 1",
      "price": 175000
     },
     {
-     "name": "Option 2",
+     "name": "Вариант 2",
      "price": 215000
     },
     {
-     "name": "Option 3",
+     "name": "Вариант 3",
      "price": 290000
     }
    ]
@@ -738,7 +738,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Personal Quarters",
+     "name": "Личные апартаменты",
      "price": 265000
     }
    ]
@@ -747,11 +747,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Black",
+     "name": "Чёрный",
      "price": 740000
     },
     {
-     "name": "White",
+     "name": "Белый",
      "price": 845000
     }
    ]
@@ -760,7 +760,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Gun Locker",
+     "name": "Оружейный шкаф",
      "price": 175000
     }
    ]
@@ -784,39 +784,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Utility",
+     "name": "Базовый",
      "price": 150000
     },
     {
-     "name": "Expertise",
+     "name": "Мастерство",
      "price": 187500
     },
     {
-     "name": "Altitude",
+     "name": "Высота",
      "price": 225000
     },
     {
-     "name": "Power",
+     "name": "Сила",
      "price": 262500
     },
     {
-     "name": "Authority",
+     "name": "Власть",
      "price": 300000
     },
     {
-     "name": "Influence",
+     "name": "Влияние",
      "price": 337500
     },
     {
-     "name": "Order",
+     "name": "Порядок",
      "price": 375000
     },
     {
-     "name": "Empire",
+     "name": "Империя",
      "price": 412500
     },
     {
-     "name": "Supremacy",
+     "name": "Превосходство",
      "price": 450000
     }
    ]
@@ -850,15 +850,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Utility",
+     "name": "Лаунж · Базовый",
      "price": 50000
     },
     {
-     "name": "Prestige",
+     "name": "Лаунж · Престиж",
      "price": 186500
     },
     {
-     "name": "Premier",
+     "name": "Лаунж · Премьер",
      "price": 245000
     }
    ]
@@ -867,15 +867,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Utility",
+     "name": "Спальня · Базовый",
      "price": 150000
     },
     {
-     "name": "Prestige",
+     "name": "Спальня · Престиж",
      "price": 235000
     },
     {
-     "name": "Premier",
+     "name": "Спальня · Премьер",
      "price": 290000
     }
    ]
@@ -884,7 +884,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Orbital Cannon",
+     "name": "Орбитальная пушка",
      "price": 900000
     }
    ]
@@ -893,7 +893,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Security Room",
+     "name": "Комната безопасности",
      "price": 775000
     }
    ]
@@ -904,15 +904,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Concrete",
+     "name": "Бетон",
      "price": 175000
     },
     {
-     "name": "Possibilities",
+     "name": "Возможности",
      "price": 225000
     },
     {
-     "name": "Opulence",
+     "name": "Роскошь",
      "price": 300000
     }
    ]
@@ -921,19 +921,19 @@
    "single": true,
    "variants": [
     {
-     "name": "Cathedral",
+     "name": "Собор",
      "price": 88000
     },
     {
-     "name": "Lightning Storm",
+     "name": "Гроза",
      "price": 140000
     },
     {
-     "name": "Surge",
+     "name": "Всплеск",
      "price": 217500
     },
     {
-     "name": "Dazzle",
+     "name": "Ослепление",
      "price": 295000
     }
    ]
@@ -951,15 +951,15 @@
    "single": true,
    "variants": [
     {
-     "name": "2 Girls",
+     "name": "2 девушки",
      "price": 213500
     },
     {
-     "name": "2 Boys",
+     "name": "2 парня",
      "price": 213500
     },
     {
-     "name": "1 Boy 1 Girl",
+     "name": "Парень и девушка",
      "price": 233500
     }
    ]
@@ -968,7 +968,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Dry Ice",
+     "name": "Сухой лёд",
      "price": 345000
     }
    ]
@@ -977,7 +977,7 @@
    "single": false,
    "variants": [
     {
-     "name": "B2–B5",
+     "name": "Уровни B2–B5",
      "price": 1702550
     }
    ]
@@ -986,7 +986,7 @@
    "single": false,
    "variants": [
     {
-     "name": "B2–B4",
+     "name": "Уровни B2–B4",
      "price": 441350
     }
    ]
@@ -995,7 +995,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Equipment Upgrade",
+     "name": "Улучшение оборудования",
      "price": 1425000
     }
    ]
@@ -1004,7 +1004,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Staff Upgrade",
+     "name": "Улучшение персонала",
      "price": 475000
     }
    ]
@@ -1013,7 +1013,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Security Upgrade",
+     "name": "Улучшение охраны",
      "price": 695000
     }
    ]
@@ -1107,15 +1107,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Basic",
+     "name": "Базовый",
      "price": 125000
     },
     {
-     "name": "Urban",
+     "name": "Городской",
      "price": 230000
     },
     {
-     "name": "Branded",
+     "name": "Брендированный",
      "price": 295000
     }
    ]
@@ -1126,11 +1126,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Modern",
+     "name": "Современный",
      "price": 180000
     },
     {
-     "name": "Urban",
+     "name": "Городской",
      "price": 260000
     }
    ]
@@ -1139,35 +1139,35 @@
    "single": true,
    "variants": [
     {
-     "name": "Geometry 1: Urban Camo",
+     "name": "Геометрия 1: городской камуфляж",
      "price": 120000
     },
     {
-     "name": "Geometry 2: Chevron",
+     "name": "Геометрия 2: шеврон",
      "price": 150000
     },
     {
-     "name": "Utopia 1: Le Chien",
+     "name": "Утопия 1: Le Chien",
      "price": 185000
     },
     {
-     "name": "Utopia 2: Sebastian Dix",
+     "name": "Утопия 2: Sebastian Dix",
      "price": 210000
     },
     {
-     "name": "Utopia 3: Medici",
+     "name": "Утопия 3: Medici",
      "price": 245000
     },
     {
-     "name": "Dystopia 1: Toxic Safari",
+     "name": "Антиутопия 1: токсичное сафари",
      "price": 320000
     },
     {
-     "name": "Dystopia 2: Fallen Idols",
+     "name": "Антиутопия 2: падшие идолы",
      "price": 350000
     },
     {
-     "name": "Dystopia 3: Wastebrand",
+     "name": "Антиутопия 3: мусорный бренд",
      "price": 395000
     }
    ]
@@ -1176,7 +1176,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Bright Pink/Pink w/ White",
+     "name": "Ярко-розовый с белым",
      "price": 265000
     }
    ]
@@ -1185,11 +1185,11 @@
    "single": false,
    "variants": [
     {
-     "name": "Garage Floor B1",
+     "name": "Пол гаража B1",
      "price": 195000
     },
     {
-     "name": "Garage Floor B2",
+     "name": "Пол гаража B2",
      "price": 265000
     }
    ]
@@ -1198,7 +1198,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Benny's O.M.W. Mechanic",
+     "name": "Механик Benny's",
      "price": 247500
     }
    ]
@@ -1207,7 +1207,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Weapons Expert",
+     "name": "Оружейник",
      "price": 727500
     }
    ]
@@ -1216,7 +1216,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Personal Quarters",
+     "name": "Личные апартаменты",
      "price": 220000
     }
    ]
@@ -1227,11 +1227,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Wall Style A",
+     "name": "Стиль стен A",
      "price": 74000
     },
     {
-     "name": "Wall Style B",
+     "name": "Стиль стен B",
      "price": 138000
     }
    ]
@@ -1240,11 +1240,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Wall Hanging A",
+     "name": "Настенное панно A",
      "price": 45000
     },
     {
-     "name": "Wall Hanging B",
+     "name": "Настенное панно B",
      "price": 98000
     }
    ]
@@ -1253,11 +1253,11 @@
    "single": true,
    "variants": [
     {
-     "name": "Furniture Option A",
+     "name": "Мебель A",
      "price": 81000
     },
     {
-     "name": "Furniture Option B",
+     "name": "Мебель B",
      "price": 164000
     }
    ]
@@ -1266,39 +1266,39 @@
    "single": true,
    "variants": [
     {
-     "name": "Mural 1",
+     "name": "Мурал 1",
      "price": 80000
     },
     {
-     "name": "Mural 2",
+     "name": "Мурал 2",
      "price": 86500
     },
     {
-     "name": "Mural 3",
+     "name": "Мурал 3",
      "price": 93000
     },
     {
-     "name": "Mural 4",
+     "name": "Мурал 4",
      "price": 99500
     },
     {
-     "name": "Mural 5",
+     "name": "Мурал 5",
      "price": 106000
     },
     {
-     "name": "Mural 6",
+     "name": "Мурал 6",
      "price": 112500
     },
     {
-     "name": "Mural 7",
+     "name": "Мурал 7",
      "price": 119000
     },
     {
-     "name": "Mural 8",
+     "name": "Мурал 8",
      "price": 132000
     },
     {
-     "name": "Mural 9",
+     "name": "Мурал 9",
      "price": 150000
     }
    ]
@@ -1325,7 +1325,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Gun Locker",
+     "name": "Оружейный шкаф",
      "price": 320000
     }
    ]
@@ -1334,7 +1334,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Custom Bike Shop",
+     "name": "Мастерская байков",
      "price": 530000
     }
    ]
@@ -1345,15 +1345,15 @@
    "single": true,
    "variants": [
     {
-     "name": "Penal Vintage",
+     "name": "Тюремный винтаж",
      "price": 0
     },
     {
-     "name": "Criminal Patterns",
+     "name": "Криминальные узоры",
      "price": 125000
     },
     {
-     "name": "Courtroom Teak",
+     "name": "Тиковый суд",
      "price": 145000
     }
    ]
@@ -1362,7 +1362,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Personal Quarters",
+     "name": "Личные апартаменты",
      "price": 295000
     }
    ]
@@ -1371,7 +1371,7 @@
    "single": true,
    "variants": [
     {
-     "name": "Gun Locker",
+     "name": "Оружейный шкаф",
      "price": 175000
     }
    ]
@@ -1393,7 +1393,7 @@
    "single": false,
    "variants": [
     {
-     "name": "Armor Plating",
+     "name": "Бронирование",
      "price": 125000
     }
    ]
@@ -1539,6 +1539,29 @@
     {
      "name": "Тонировка 9",
      "price": 10000
+    }
+   ]
+  }
+ },
+ "Склад": {
+  "Транспорт": {
+   "single": false,
+   "variants": [
+    {
+     "name": "Улучшение брони",
+     "price": 0
+    },
+    {
+     "name": "Пуленепробиваемые шины",
+     "price": 0
+    },
+    {
+     "name": "Улучшение глушилки",
+     "price": 0
+    },
+    {
+     "name": "Улучшение скорости",
+     "price": 0
     }
    ]
   }

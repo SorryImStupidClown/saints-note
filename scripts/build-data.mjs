@@ -43,7 +43,15 @@ const GROUPS = {
 };
 
 // фото объектов + картинка-заглушка по типу (для своих объектов без адреса)
-const catalogProps = properties.properties.map((p) => ({ ...p, image: `assets/props/${p.id}.webp` }));
+// у отдельных объектов есть свой набор улучшений (preset) — переносим его в каталог
+const catalogProps = properties.properties.map((p) => {
+  const row = { ...p, image: p.image || `assets/props/${p.id}.webp` };
+  if (Array.isArray(p.upgrades) && p.upgrades.length) {
+    row.preset = p.upgrades.map((u) => ({ name: u.name, price: Math.max(0, Number(u.price) || 0), group: u.group || 'Прочее' }));
+  }
+  delete row.upgrades;
+  return row;
+});
 
 // Русские названия типов (data/ru-names.json). Старые сохранения в localStorage
 // могут держать прежний тип («Свалка») — приводим его к новому названию.
