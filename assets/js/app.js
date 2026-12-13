@@ -154,6 +154,8 @@
     priceMax: Math.max(0, Number(u?.priceMax) || 0),
     bought: u?.bought !== false,
     group: String(u?.group || ''),
+    // этажи стилевого улучшения (пол, интерьер, стены): [0, 2]
+    floors: Array.isArray(u?.floors) ? u.floors.map(Number).filter((n) => Number.isFinite(n)).sort((a, b) => a - b) : [],
   }));
 
   function normalizeState(raw) {
@@ -788,12 +790,15 @@
   // ключ сравнения: русское название из каталога или приведённый английский алиас
   const nameKey = (s) => {
     const n = normName(s);
-    return RU_ALIAS[n] ? normName(RU_ALIAS[n]) : n;
+    // снимаем хвост «· этаж» у поэтажных групп, чтобы старые сохранения находились
+    return RU_ALIAS[n] ? normName(RU_ALIAS[n]) : n.replace(/этаж$/, '');
   };
 
   function mergeWithPreset(preset, stored) {
     const rows = [];
     const used = new Set();
+    // этажи берём из сохранённой строки, если она была
+    const takeFloors = (st) => (Array.isArray(st?.floors) ? st.floors.filter((n) => Number.isFinite(Number(n))).map(Number) : []);
     for (const p of preset) {
       const st = (stored || []).find((u) => nameKey(u.name) === nameKey(p.name));
       if (st) used.add(st.id);
@@ -803,6 +808,7 @@
         price: st ? st.price : p.price,
         bought: st ? st.bought : false,
         group: p.group || 'Прочее',
+        floors: takeFloors(st),
         // «требует» — улучшение доступно только после покупки другого
         requires: p.requires || '',
         requiresGroup: p.requiresGroup || '',
@@ -821,6 +827,7 @@
         price: st.price,
         bought: st.bought,
         group: st.group || 'Прочее',
+        floors: takeFloors(st),
         requires: st.requires || '',
         requiresGroup: st.requiresGroup || '',
         fromPreset: false,
@@ -898,6 +905,63 @@
       </div>`;
   }
 
+  /* ---- стилевые улучшения по этажам ----
+     Пол, интерьер и стены покупаются на каждый этаж отдельно, поэтому у такой
+     строки есть список этажей: отметил «1» и «3» — стиль куплен на двух этажах.
+     Если на разных этажах разный стиль, строку можно продублировать (⧉) и
+     выбрать другой вариант с другими этажами. */
+
+  const FLOOR_GROUP_RE = /^(.+?)\s*·\s*(этаж|уровень)\s*$/i;
+  // группа с этажами: «Гараж · этаж», «Гараж · уровень» → base = «Гараж»
+  const floorGroupOf = (group) => {
+    const m = FLOOR_GROUP_RE.exec(String(group || ''));
+    return m ? m[1].trim() : '';
+  };
+  const isFloorGroup = (group) => Boolean(floorGroupOf(group));
+
+  // метка этажа: индекс из общего списка этажей объекта (как у машин)
+  function floorTag(kind, id, index) {
+    const prop = kind === 'property' ? propertyById(id) : propertyById(vehicleById(id)?.propertyId);
+    const label = floorLabelOf(prop, index);
+    return label ? String(label).replace(/^Гараж\s*·\s*/i, '') : `этаж ${Number(index) + 1}`;
+  }
+
+  // список этажей для строки: [{"0":"1"},{"1":"2"},{"2":"3"}]
+  function floorOptions(kind, id) {
+    const prop = kind === 'property' ? propertyById(id) : propertyById(vehicleById(id)?.propertyId);
+    const labels = floorLabels(prop);
+    if (labels.length) return labels.map((label, i) => ({ index: i, tag: String(label).replace(/^Гараж\s*·\s*/i, '') }));
+    // у объекта нет этажей — просто три уровня на выбор
+    return [0, 1, 2].map((i) => ({ index: i, tag: String(i + 1) }));
+  }
+
+  const floorTagsOf = (u) => (Array.isArray(u?.floors) ? u.floors : []);
+
+  function floorBlock(group, items, ctx) {
+    const options = floorOptions(ctx.kind, ctx.id);
+    return `
+      <div class="up-group">
+        <div class="up-group-head"><span>${esc(group)}</span><span>цена за этаж · отметьте этажи</span></div>
+        ${items.map((u) => `
+          <div class="upgrade-row up-row-floors" data-i="${upgradeDraft.indexOf(u)}">
+            <label class="up-check"><input type="checkbox" data-up-bought data-up-id="${esc(u.id)}" ${u.bought ? 'checked' : ''}></label>
+            ${u.fromPreset
+              ? `<span class="up-static" title="${esc(u.name)}">${esc(u.name)}</span>`
+              : `<input class="up-name" data-up-name data-up-id="${esc(u.id)}" value="${esc(u.name)}" placeholder="Название" maxlength="60">`}
+            <span class="up-floors">
+              ${options.map((o) => `<label class="up-floor"><input type="checkbox" data-up-floor="${o.index}" data-up-id="${esc(u.id)}" ${floorTagsOf(u).includes(o.index) ? 'checked' : ''}><span>${esc(o.tag)}</span></label>`).join('')}
+            </span>
+            <input class="up-price" data-up-price data-up-id="${esc(u.id)}" value="${u.price ? moneyFmt.format(Math.round(u.price)) : ''}" inputmode="numeric" placeholder="Цена">
+            <button type="button" class="icon-btn" data-up-dup data-up-id="${esc(u.id)}" aria-label="Дублировать строку" title="Ещё один стиль на других этажах">
+              <svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H6a2 2 0 0 0-2 2v9"/></svg>
+            </button>
+            <button type="button" class="icon-btn up-del" data-up-del data-up-id="${esc(u.id)}" aria-label="Удалить">
+              <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </div>`).join('')}
+      </div>`;
+  }
+
   function renderUpgradeRows() {
     const order = [];
     const groups = new Map();
@@ -912,6 +976,11 @@
     let html = '';
     for (const g of order) {
       const items = groups.get(g);
+      // пол, интерьер и стены — на каждый этаж отдельно
+      if (isFloorGroup(g) && items.every((u) => u.fromPreset)) {
+        html += floorBlock(g, items, { kind: upgradeTarget?.kind || 'property', id: upgradeTarget?.id });
+        continue;
+      }
       if (isExclusive(g) && items.every((u) => u.fromPreset)) {
         html += exclusiveBlock(g, items);
         continue;
@@ -943,7 +1012,9 @@
   function updateUpgradeTotal() {
     const sum = upgradeDraft.filter((u) => u.bought).reduce((acc, u) => acc + (Number(u.price) || 0), 0);
     const bought = upgradeDraft.filter((u) => u.bought).length;
-    $('#upgrades-total').textContent = fmtCompact(sum) + (bought ? ` · ${bought} шт.` : '');
+    // этажи считаем отдельно: стиль на каждом этаже оплачивается своей ценой
+    const floors = upgradeDraft.filter((u) => u.bought && isFloorGroup(u.group)).reduce((n, u) => n + Math.max(1, floorTagsOf(u).length), 0);
+    $('#upgrades-total').textContent = fmtCompact(sum) + (bought ? ` · ${bought} шт.` : '') + (floors ? ` · этажей: ${floors}` : '');
   }
 
   function saveUpgrades() {
@@ -961,7 +1032,12 @@
     if (!upgradeTarget) return;
     const list = upgradeDraft
       .filter((u) => u.fromPreset || String(u.name || '').trim())
-      .map((u) => ({ id: u.id, name: String(u.name || '').trim() || 'Улучшение', price: Number(u.price) || 0, bought: Boolean(u.bought), group: u.group || 'Прочее' }));
+      .map((u) => {
+        const row = { id: u.id, name: String(u.name || '').trim() || 'Улучшение', price: Number(u.price) || 0, bought: Boolean(u.bought), group: u.group || 'Прочее' };
+        // этажи храним только у строк, которые к ним относятся
+        if (isFloorGroup(row.group) && floorTagsOf(u).length) row.floors = floorTagsOf(u).slice().sort((a, b) => a - b);
+        return row;
+      });
     const target = upgradeTarget.kind === 'property' ? propertyById(upgradeTarget.id) : vehicleById(upgradeTarget.id);
     if (!target) return;
     target.upgrades = list;
@@ -1180,7 +1256,7 @@
     if (!pick.upgrades.length) {
       pick.upgrades = presetOf(p).map((u) => ({
         name: u.name, price: u.price, bought: false, group: u.group || 'Прочее',
-        requires: u.requires || '', requiresGroup: u.requiresGroup || '',
+        requires: u.requires || '', requiresGroup: u.requiresGroup || '', floors: [],
       }));
     }
     $('#prop-title').textContent = p.name;
@@ -1198,6 +1274,26 @@
     let html = '';
     for (const g of ordered) {
       const items = grouped.get(g);
+      // пол, интерьер и стены — на каждый этаж отдельно
+      if (isFloorGroup(g)) {
+        const options = floorOptions('property', pick.propId);
+        html += `<div class="up-group">
+          <div class="up-group-head"><span>${esc(g)}</span><span>цена за этаж · отметьте этажи</span></div>
+          ${items.map(({ u, i }) => `
+            <div class="pick-row pick-row-floors ${u.bought ? 'is-on' : ''}">
+              <input type="checkbox" data-pick-up="${i}" ${u.bought ? 'checked' : ''}>
+              <span class="pick-name">${esc(u.name)}</span>
+              <span class="up-floors">
+                ${options.map((o) => `<label class="up-floor"><input type="checkbox" data-pick-floor="${o.index}" data-pick-index="${i}" ${floorTagsOf(u).includes(o.index) ? 'checked' : ''}><span>${esc(o.tag)}</span></label>`).join('')}
+              </span>
+              <span class="pick-price">${priceLabel(u.price)}</span>
+              <button type="button" class="icon-btn" data-pick-dup="${i}" aria-label="Дублировать строку" title="Ещё один стиль на других этажах">
+                <svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H6a2 2 0 0 0-2 2v9"/></svg>
+              </button>
+            </div>`).join('')}
+        </div>`;
+        continue;
+      }
       if (isExclusive(g)) {
         const chosen = items.find((x) => x.u.bought);
         html += `<div class="up-group">
@@ -1233,8 +1329,9 @@
     const bought = pick.upgrades.filter((u) => u.bought);
     const sum = bought.reduce((s, u) => s + (Number(u.price) || 0), 0);
     const total = (p?.price || 0) + sum;
+    const floors = bought.filter((u) => isFloorGroup(u.group)).reduce((n, u) => n + Math.max(1, floorTagsOf(u).length), 0);
     $('#prop-hint').textContent = bought.length
-      ? `Улучшений: ${bought.length} на ${fmtCompact(sum)} · итого ${fmtCompact(total)}`
+      ? `Улучшений: ${bought.length} на ${fmtCompact(sum)}${floors ? ` · этажей: ${floors}` : ''} · итого ${fmtCompact(total)}`
       : `Улучшения не выбраны · итого ${fmtCompact(p?.price || 0)}`;
   }
 
@@ -1242,7 +1339,11 @@
     const p = PROPS.find((x) => x.id === pick.propId);
     if (!p) return;
     if (state.properties.some((x) => x.id === p.id)) { toast('Этот объект уже добавлен', { type: 'warn' }); return; }
-    const upgrades = pick.upgrades.map((u) => ({ id: uid('up'), name: u.name, price: u.price, bought: Boolean(u.bought), group: u.group || 'Прочее' }));
+    const upgrades = pick.upgrades.map((u) => {
+      const row = { id: uid('up'), name: u.name, price: u.price, bought: Boolean(u.bought), group: u.group || 'Прочее' };
+      if (isFloorGroup(row.group) && floorTagsOf(u).length) row.floors = floorTagsOf(u).slice().sort((a, b) => a - b);
+      return row;
+    });
     const probe = { price: p.price || 0, owned: true, upgrades };
     state.properties.push({
       id: p.id, catalogId: p.id, name: p.name, type: p.type, location: p.location || '', capacity: p.capacity || 0,
@@ -1758,6 +1859,31 @@
         return;
       }
 
+      // ещё один стиль на других этажах — в окне улучшений
+      const upDup = event.target.closest('[data-up-dup]');
+      if (upDup) {
+        const u = upById(upDup.dataset.upId);
+        if (u) {
+          upgradeDraft.splice(upgradeDraft.indexOf(u) + 1, 0, { ...u, id: uid('up'), floors: [], bought: false });
+          renderUpgradeRows();
+          toast('Строка продублирована — выберите для неё другой стиль и этажи', { type: 'ok', duration: 2400 });
+        }
+        return;
+      }
+
+      // ещё один стиль на других этажах — в мастере добавления объекта
+      const pickDup = event.target.closest('[data-pick-dup]');
+      if (pickDup) {
+        const i = Number(pickDup.dataset.pickDup);
+        const u = pick.upgrades[i];
+        if (u) {
+          pick.upgrades.splice(i + 1, 0, { ...u, floors: [], bought: false });
+          renderPropWizard();
+          toast('Строка продублирована — выберите для неё другой стиль и этажи', { type: 'ok', duration: 2400 });
+        }
+        return;
+      }
+
       const pickType = event.target.closest('[data-pick-type]');
       if (pickType) {
         pick.type = pickType.dataset.pickType;
@@ -1832,6 +1958,19 @@
         renderUpgradeRows();
         return;
       }
+      // этаж для стилевого улучшения (пол, интерьер, стены)
+      if (event.target.matches('[data-up-floor]')) {
+        const u = upById(event.target.dataset.upId);
+        const index = Number(event.target.dataset.upFloor);
+        if (!u) return;
+        const floors = floorTagsOf(u).filter((n) => n !== index);
+        if (event.target.checked) floors.push(index);
+        u.floors = floors.sort((a, b) => a - b);
+        // этаж отмечен — значит стиль на нём куплен
+        if (u.floors.length) u.bought = true;
+        renderUpgradeRows();
+        return;
+      }
       if (event.target.id === 'detail-move' && currentDetailId) {
         const v = vehicleById(currentDetailId);
         if (!v) return;
@@ -1874,7 +2013,21 @@
         renderPropWizard();
         return;
       }
-    });
+      // этаж для стилевого улучшения в мастере добавления
+      if (event.target.matches('[data-pick-floor]')) {
+        const i = Number(event.target.dataset.pickIndex);
+        const index = Number(event.target.dataset.pickFloor);
+        const u = pick.upgrades[i];
+        if (!u) return;
+        const floors = floorTagsOf(u).filter((n) => n !== index);
+        if (event.target.checked) floors.push(index);
+        u.floors = floors.sort((a, b) => a - b);
+        // этаж отмечен — значит стиль на нём куплен
+        if (u.floors.length) u.bought = true;
+        renderPropWizard();
+        return;
+      }
+    }, true);
 
     document.addEventListener('input', (event) => {
       const id = event.target.dataset?.upId;

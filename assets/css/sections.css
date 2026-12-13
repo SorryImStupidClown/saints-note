@@ -336,6 +336,47 @@
   color: var(--text);
 }
 
+/* ---------- выбор этажей у стилевых улучшений ---------- */
+
+.up-row-floors {
+  grid-template-columns: 58px minmax(0, 1fr) minmax(120px, auto) 116px 32px 32px;
+}
+
+.up-floors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.up-floor {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 11.5px;
+  color: var(--dim);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.up-floor input {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  accent-color: var(--violet);
+  cursor: pointer;
+}
+
+.up-floor:has(input:checked) {
+  border-color: rgba(255, 79, 163, 0.6);
+  background: rgba(255, 79, 163, 0.12);
+  color: var(--text);
+}
+
 .upgrade-row:hover {
   background: rgba(255, 255, 255, 0.025);
 }
@@ -630,6 +671,11 @@
 
 .pick-name {
   font-size: 13.5px;
+}
+
+/* строка со стилем и этажами: галочка, название, чипы этажей, цена, дубль */
+.pick-row-floors {
+  grid-template-columns: 28px minmax(0, 1fr) minmax(120px, auto) 110px 30px;
 }
 
 .pick-price {
